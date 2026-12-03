@@ -37,3 +37,22 @@ function showTopic(key){
 }
 topicButtons.forEach(button=>button.addEventListener('click',()=>showTopic(button.dataset.topicTarget)));
 showTopic('overview');
+
+/* Interactive 26Al decay-path selector. */
+const decayButtons=[...document.querySelectorAll('[data-decay-path]')];
+const decayGround=document.querySelector('.route-ground');
+const decayIsomer=document.querySelector('.route-isomer');
+const decayExplanation=document.getElementById('decay-explanation');
+decayButtons.forEach(button=>button.addEventListener('click',()=>{
+  const isGround=button.dataset.decayPath==='ground';
+  decayGround.style.display=isGround?'':'none';
+  decayIsomer.style.display=isGround?'none':'';
+  decayButtons.forEach(item=>{
+    const selected=item===button;
+    item.classList.toggle('active',selected);
+    item.setAttribute('aria-pressed',String(selected));
+  });
+  decayExplanation.innerHTML=isGround
+    ?'<strong>Ground-state route:</strong> ²⁶Al undergoes β⁻ decay to the 1809 keV excited state of ²⁶Mg. The excited magnesium nucleus then emits a 1809 keV γ-ray and reaches its ground state.'
+    :'<strong>Metastable route:</strong> The 228 keV isomeric state of ²⁶Al has a half-life of about 6.34 seconds and β⁻ decays to the ground state of ²⁶Mg. The lecture notes that direct γ-ray de-excitation of this isomer is inhibited by selection rules.';
+}));
