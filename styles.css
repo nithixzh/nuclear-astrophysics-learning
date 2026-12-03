@@ -52,3 +52,24 @@
 .decay-explanation{margin-top:12px;padding:13px 15px;border-left:3px solid #79d9e8;background:#122239;color:#dce6f2;font-size:13px}
 .decay-explanation strong{color:#79d9e8}
 @media(max-width:600px){.decay-explorer{padding:10px}.decay-scheme .svg-label{font-size:16px}.decay-scheme .svg-small{font-size:13px}}
+
+
+/* Formula cards pair each equation with a compact physical picture. */
+.formula-with-physics{display:grid;grid-template-columns:minmax(180px,.72fr) minmax(260px,1.28fr);gap:14px;align-items:center;margin:14px 0 18px}
+.formula-with-physics .equation{margin:0;align-self:stretch;display:flex;align-items:center;justify-content:center}
+.formula-visual{margin:0;padding:10px 12px;border:1px solid var(--border,#334155);border-radius:8px;background:var(--panel,#101b2b);min-width:0}
+.formula-visual svg{display:block;width:100%;height:auto;max-height:145px}
+.formula-visual figcaption{font-size:.82rem;line-height:1.5;color:var(--muted,#aab7c8);margin-top:7px}
+.formula-visual figcaption strong{color:var(--text,#e8eef7)}
+.formula-visual .nucleus{fill:#1e5470;stroke:#79d9e8;stroke-width:2}
+.formula-visual .nucleus-two{fill:#704c25;stroke:#f2c77b}
+.formula-visual svg text{fill:#f1f5fb;font-size:11px;font-weight:600}
+.formula-visual .measure-line{stroke:#d7e2f0;stroke-width:1.2;fill:none}
+.formula-visual .measure-label{fill:#79d9e8;font-size:11px}
+.formula-visual .visual-caption{fill:#aab7c8;font-size:9px;font-weight:400}
+.formula-visual .repel-arrow{stroke:#f2c77b;stroke-width:1.8;fill:none}
+.formula-visual .aperture-line{stroke:#79d9e8;stroke-width:4;fill:none}
+.formula-visual .light-ray{stroke:#f2c77b;stroke-width:1.7;fill:none}
+.formula-visual .faint-ray{stroke-dasharray:4 4;opacity:.55}
+.formula-visual .angle-arc{stroke:#8de2c0;stroke-width:2;fill:none}
+@media(max-width:720px){.formula-with-physics{grid-template-columns:1fr}.formula-with-physics .equation{min-height:60px}}
