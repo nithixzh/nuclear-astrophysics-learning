@@ -1,8 +1,8 @@
 const featureText = {
-  light: "Hydrogen and helium are the most abundant elements in the abundance picture discussed in the lecture.",
-  lithium: "The lecture highlights a pronounced dip in the abundances of lithium, beryllium and boron. Their origin is taken up in the nucleosynthesis discussion.",
-  iron: "The abundance curve has a prominent iron-region feature. The lecture connects abundance patterns with nuclear properties and stellar processes.",
-  even: "Nuclides with even mass number are generally more abundant than nuclides with odd mass number in the pattern shown in the lecture."
+  light: "H and He dominate the low-mass end of the original plot. The lecturer normalizes the number abundances to silicon (Si = 10⁶).",
+  lithium: "The original plot shows a sharp abundance dip for Li, Be and B between the abundant light elements and the rise toward carbon.",
+  iron: "The lecturer identifies a prominent abundance maximum around iron and explains it through iron-group nuclear stability.",
+  even: "The second panel separates even-A and odd-A nuclides. The lecture notes that even-A nuclides are generally more abundant."
 };
 document.querySelectorAll("[data-feature]").forEach(button => {
   button.addEventListener("click", () => {
@@ -11,9 +11,9 @@ document.querySelectorAll("[data-feature]").forEach(button => {
   });
 });
 const decayText = {
-  source: "Aluminium-26 is radioactive. Its presence connects nuclear processes inside astrophysical sites with signals that can be observed from Earth.",
-  decay: "Aluminium-26 undergoes beta decay to magnesium-26. The lecture uses the excited state of magnesium-26 to explain the gamma-ray signature.",
-  gamma: "The 1809 keV gamma-ray line associated with the decay is an observable signature. Its detection helps trace recent nucleosynthesis."
+  source: "The ²⁶Al ground state has a half-life of about 7 × 10⁵ years. The 228 keV isomer is a separate state with a half-life of about six seconds.",
+  decay: "The ²⁶Al ground state undergoes β⁻ decay to the 1809 keV excited state of ²⁶Mg, as described in Lecture 5.",
+  gamma: "The excited ²⁶Mg state de-excites to its ground state by emitting a 1809 keV gamma ray. The lecture shows its all-sky detection by COMPTEL."
 };
 document.querySelectorAll("[data-decay]").forEach(button => {
   button.addEventListener("click", () => {
