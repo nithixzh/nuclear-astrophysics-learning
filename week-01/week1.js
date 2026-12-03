@@ -1,23 +1,18 @@
-const featureText = {
-  light: "H and He dominate the low-mass end of the original plot. The lecturer normalizes the number abundances to silicon (Si = 10⁶).",
-  lithium: "The original plot shows a sharp abundance dip for Li, Be and B between the abundant light elements and the rise toward carbon.",
-  iron: "The lecturer identifies a prominent abundance maximum around iron and explains it through iron-group nuclear stability.",
-  even: "The second panel separates even-A and odd-A nuclides. The lecture notes that even-A nuclides are generally more abundant."
-};
-document.querySelectorAll("[data-feature]").forEach(button => {
-  button.addEventListener("click", () => {
-    document.querySelectorAll("[data-feature]").forEach(item => item.setAttribute("aria-pressed", String(item === button)));
-    document.getElementById("feature-text").textContent = featureText[button.dataset.feature];
-  });
-});
-const decayText = {
-  source: "The ²⁶Al ground state has a half-life of about 7 × 10⁵ years. The 228 keV isomer is a separate state with a half-life of about six seconds.",
-  decay: "The ²⁶Al ground state undergoes β⁻ decay to the 1809 keV excited state of ²⁶Mg, as described in Lecture 5.",
-  gamma: "The excited ²⁶Mg state de-excites to its ground state by emitting a 1809 keV gamma ray. The lecture shows its all-sky detection by COMPTEL."
-};
-document.querySelectorAll("[data-decay]").forEach(button => {
-  button.addEventListener("click", () => {
-    document.querySelectorAll("[data-decay]").forEach(item => item.setAttribute("aria-pressed", String(item === button)));
-    document.getElementById("decay-text").textContent = decayText[button.dataset.decay];
-  });
-});
+// Digitized estimates traced from Prof. Gourishetty's Lecture 3, slide 6.
+// These are approximate visual readings, not the source's numerical table.
+const even = [[1,12],[2,11.2],[4,9.8],[6,3.1],[8,4.2],[10,5.3],[12,6.0],[16,5.5],[20,5.0],[24,4.7],[28,5.4],[32,4.9],[36,4.5],[40,4.2],[44,4.0],[48,5.5],[52,6.0],[56,5.2],[60,4.6],[64,3.9],[68,3.5],[72,3.1],[76,2.7],[80,2.3],[84,1.8],[88,1.3],[92,1.0],[96,.7],[100,.4],[104,.1],[108,-.2],[112,-.5],[116,-.7],[120,-.4],[124,-.1],[128,.2],[132,.5],[136,.7],[140,.3],[144,-.1],[148,-.4],[152,-.7],[156,-.9],[160,-.8],[164,-1.0],[168,-1.2],[172,-.9],[176,-.6],[180,-.3],[184,-.1],[188,.2],[192,.5],[196,.2],[200,-.2],[204,.1],[208,1.0]];
+const odd = [[1,12],[3,8.8],[5,2.1],[7,2.8],[9,3.6],[11,4.4],[13,4.8],[15,4.3],[19,4.2],[23,4.0],[27,4.5],[31,4.2],[35,3.8],[39,3.6],[43,3.5],[47,4.8],[51,5.1],[55,4.5],[59,4.0],[63,3.4],[67,3.0],[71,2.7],[75,2.3],[79,2.0],[83,1.5],[87,1.0],[91,.7],[95,.4],[99,.1],[103,-.3],[107,-.6],[111,-.8],[115,-1.0],[119,-.7],[123,-.4],[127,-.2],[131,.1],[135,.4],[139,.1],[143,-.3],[147,-.6],[151,-.8],[155,-1.0],[159,-1.2],[163,-1.3],[167,-1.4],[171,-1.1],[175,-.8],[179,-.5],[183,-.3],[187,-.1],[191,.1],[195,-.2],[199,-.5],[203,-.3],[207,.3]];
+const canvas=document.getElementById('abundance-chart'),tip=document.getElementById('chart-tip'),ctx=canvas.getContext('2d');
+let range='all',region='all',hover=null;
+const ranges={all:[1,210],light:[1,80],iron:[35,80],heavy:[80,210]};
+const descriptions={all:'The plotted abundance spans a wide range of mass numbers, with a steep overall decline and local peaks.',light:'The light-element end is dominated by hydrogen and helium. The lecture separately draws attention to the Li–Be–B deficiency.',lil:'The Li, Be and B region forms a pronounced abundance depression in the original curve.',iron:'The iron-group region forms a local abundance feature. The lecture relates abundance patterns to nuclear properties.',heavy:'At larger mass numbers the curve continues with local peaks and troughs; the lecture connects these patterns with nucleosynthesis mechanisms.'};
+function setup(){const dpr=window.devicePixelRatio||1,w=canvas.clientWidth,h=420;canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);draw();}
+function draw(){const w=canvas.clientWidth,h=420,L=65,R=18,T=24,B=52,plotW=w-L-R,plotH=h-T-B,[xmin,xmax]=ranges[range];ctx.clearRect(0,0,w,h);ctx.fillStyle='#08111f';ctx.fillRect(0,0,w,h);const X=a=>L+(a-xmin)/(xmax-xmin)*plotW,Y=v=>T+(12-v)/14*plotH;
+ctx.strokeStyle='#293b52';ctx.lineWidth=1;ctx.font='11px sans-serif';ctx.fillStyle='#9aa9bd';ctx.textAlign='right';for(let v=-2;v<=12;v+=2){let y=Y(v);ctx.beginPath();ctx.moveTo(L,y);ctx.lineTo(w-R,y);ctx.stroke();ctx.fillText('10'+(v<0?'⁻'+Math.abs(v):v===0?'⁰':'⁺'+v),L-10,y+4);}ctx.textAlign='center';let step=range==='all'?20:10;for(let a=Math.ceil(xmin/step)*step;a<=xmax;a+=step){let x=X(a);ctx.beginPath();ctx.moveTo(x,T);ctx.lineTo(x,h-B);ctx.stroke();ctx.fillText(a,x,h-B+20);}ctx.fillStyle='#dce6f2';ctx.fillText('Mass number A',L+plotW/2,h-9);ctx.save();ctx.translate(17,T+plotH/2);ctx.rotate(-Math.PI/2);ctx.fillText('Number abundance (Si = 10⁶)',0,0);ctx.restore();
+const bands={light:[1,10],lil:[3,12],iron:[45,65],heavy:[100,210]};if(region!=='all'){let [a,b]=bands[region];let x1=X(Math.max(a,xmin)),x2=X(Math.min(b,xmax));if(x2>x1){ctx.fillStyle='rgba(242,199,123,.12)';ctx.fillRect(x1,T,x2-x1,plotH);}}
+function series(data,color,enabled){if(!enabled)return;ctx.beginPath();let started=false;for(const [a,v] of data){if(a<xmin||a>xmax)continue;const x=X(a),y=Y(v);if(!started){ctx.moveTo(x,y);started=true;}else ctx.lineTo(x,y);}ctx.strokeStyle=color;ctx.lineWidth=2;ctx.stroke();for(const [a,v] of data){if(a<xmin||a>xmax)continue;ctx.beginPath();ctx.arc(X(a),Y(v),2.1,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();}}
+series(even,'#79d9e8',document.getElementById('show-even').checked);series(odd,'#f2c77b',document.getElementById('show-odd').checked);
+if(hover){const [a,v]=hover;ctx.beginPath();ctx.arc(X(a),Y(v),6,0,Math.PI*2);ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.stroke();}}
+canvas.addEventListener('mousemove',e=>{const r=canvas.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,[xmin,xmax]=ranges[range],L=65,R=18,T=24,B=52,px=x-L,py=y-T;if(px<0||px>r.width-L-R||py<0||py>420-T-B){tip.style.display='none';return;}const a=xmin+px/(r.width-L-R)*(xmax-xmin),v=12-py/(420-T-B)*14;const all=[...even.map(p=>[...p,'Even A']),...odd.map(p=>[...p,'Odd A'])].filter(p=>p[0]>=xmin&&p[0]<=xmax);let nearest=all.reduce((best,p)=>Math.abs(p[0]-a)<Math.abs(best[0]-a)?p:best,all[0]);hover=nearest;tip.innerHTML='<b>'+nearest[2]+'</b><br>A ≈ '+nearest[0]+'<br>log₁₀(N/Si) ≈ '+nearest[1].toFixed(1);tip.style.display='block';tip.style.left=Math.min(x+12,r.width-150)+'px';tip.style.top=Math.max(8,y-45)+'px';draw();});canvas.addEventListener('mouseleave',()=>{hover=null;tip.style.display='none';draw();});
+document.querySelectorAll('[data-region]').forEach(b=>b.addEventListener('click',()=>{region=b.dataset.region;document.querySelectorAll('[data-region]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.getElementById('feature-text').textContent=descriptions[region];if(region==='light'||region==='lil')range='light';else if(region==='iron')range='iron';else if(region==='heavy')range='heavy';else range='all';document.getElementById('mass-range').value=range;draw();}));
+document.getElementById('mass-range').addEventListener('change',e=>{range=e.target.value;draw();});['show-even','show-odd'].forEach(id=>document.getElementById(id).addEventListener('change',draw));document.getElementById('reset-chart').addEventListener('click',()=>{range='all';region='all';document.getElementById('mass-range').value='all';document.querySelectorAll('[data-region]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.region==='all')));document.getElementById('feature-text').textContent=descriptions.all;draw();});window.addEventListener('resize',setup);setup();
