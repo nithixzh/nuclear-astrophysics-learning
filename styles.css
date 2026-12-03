@@ -12,3 +12,17 @@
 /* Interactive abundance graph */
 .abundance-widget .chart-toolbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:12px 0;color:#c2ccda;font-size:12px}.chart-toolbar label{display:flex;gap:8px;align-items:center}.chart-toolbar select,.chart-toolbar button{background:#172941;color:#eef4ff;border:1px solid #38516c;border-radius:5px;padding:8px;font:inherit}.chart-toolbar button{cursor:pointer}.series-toggle input{accent-color:#79d9e8}.chart-frame{position:relative;background:#08111f;border:1px solid #293b52;border-radius:7px;overflow:hidden}.chart-frame canvas{display:block;width:100%;height:420px;cursor:crosshair}.chart-tip{display:none;position:absolute;z-index:3;pointer-events:none;background:#f3f6fb;color:#101827;padding:8px 10px;border-radius:5px;font-size:11px;line-height:1.5;box-shadow:0 4px 18px #0008;max-width:210px}.chart-legend{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:12px;color:#c2ccda;font-size:11px}.chart-legend span{display:flex;align-items:center;gap:6px}.chart-legend i{width:18px;height:3px;display:inline-block}.legend-even{background:#79d9e8}.legend-odd{background:#f2c77b}.chart-note{color:#9aa9bd}
 @media(max-width:600px){.chart-frame canvas{height:360px}.chart-toolbar label{width:100%}}
+
+/* Two-column topic browser for the Week 1 course companion */
+.lesson-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;align-items:start;max-width:1240px}
+.topic-nav{position:sticky;top:18px;align-self:start;background:#0d1828;border:1px solid #293b52;border-radius:10px;padding:15px;display:flex;flex-direction:column;gap:7px}
+.topic-nav-heading{font-size:10px;letter-spacing:1.5px;color:#f2c77b;padding:4px 8px 10px}
+.topic-button{text-align:left;background:transparent;color:#c2ccda;border:1px solid transparent;border-radius:6px;padding:11px 10px;font:inherit;font-size:13px;line-height:1.35;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.topic-button:hover{background:#172941;color:#fff}
+.topic-button.active{background:#172941;border-color:#79d9e8;color:#79d9e8}
+.topic-nav-hint{font-size:11px;color:#8798ad;line-height:1.5;padding:7px 8px 0;margin:2px 0 0;border-top:1px solid #293b52}
+.topic-content{min-width:0;max-height:calc(100vh - 34px);overflow-y:auto;overscroll-behavior:contain;padding-right:5px;scrollbar-color:#38516c #0b1422}
+.topic-panel[hidden]{display:none!important}
+.topic-content>.topic-panel{margin:0}
+.topic-content .lesson-card,.topic-content .outcomes{min-height:260px}
+@media(max-width:800px){.lesson-layout{grid-template-columns:1fr;gap:14px}.topic-nav{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.topic-nav-heading,.topic-nav-hint{grid-column:1/-1}.topic-content{max-height:none;overflow:visible;padding:0}.topic-button{font-size:12px;padding:10px 8px}}
