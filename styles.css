@@ -26,3 +26,12 @@
 .topic-content>.topic-panel{margin:0}
 .topic-content .lesson-card,.topic-content .outcomes{min-height:260px}
 @media(max-width:800px){.lesson-layout{grid-template-columns:1fr;gap:14px}.topic-nav{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.topic-nav-heading,.topic-nav-hint{grid-column:1/-1}.topic-content{max-height:none;overflow:visible;padding:0}.topic-button{font-size:12px;padding:10px 8px}}
+
+/* Keep Week 1 navigation visible immediately, without a tall hero above it */
+.lesson-wrap.lesson-layout{max-width:1440px;width:100%;margin:0 auto;padding:18px clamp(14px,3vw,42px) 32px;grid-template-columns:260px minmax(0,1fr);gap:24px;min-height:calc(100vh - 78px)}
+.topic-nav{position:sticky;top:16px;max-height:calc(100vh - 110px);overflow-y:auto}
+.topic-content{max-height:calc(100vh - 110px);overflow-y:auto}
+.module-title{font-size:clamp(26px,3vw,38px);line-height:1.2;margin:8px 0 12px}
+.module-title span{color:var(--cyan)}
+.topic-content>.topic-panel{margin:0 0 18px}
+@media(max-width:800px){.lesson-wrap.lesson-layout{display:block;padding:12px 14px}.topic-nav{max-height:none;overflow:visible}.topic-content{max-height:none;overflow:visible}.module-title{font-size:28px}}
