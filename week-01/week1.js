@@ -21,12 +21,3 @@ document.querySelectorAll("[data-decay]").forEach(button => {
     document.getElementById("decay-text").textContent = decayText[button.dataset.decay];
   });
 });
-document.getElementById("check-quiz").addEventListener("click", () => {
-  const answers = {q1:"b",q2:"a",q3:"b",q4:"b"};
-  let score = 0;
-  Object.entries(answers).forEach(([name, answer]) => {
-    const selected = document.querySelector('input[name="' + name + '"]:checked');
-    if (selected && selected.value === answer) score++;
-  });
-  document.getElementById("quiz-result").textContent = "You scored " + score + " / 4. " + (score === 4 ? "Excellent work!" : "Review the explanations above and try again.");
-});
