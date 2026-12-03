@@ -35,3 +35,20 @@
 .module-title span{color:var(--cyan)}
 .topic-content>.topic-panel{margin:0 0 18px}
 @media(max-width:800px){.lesson-wrap.lesson-layout{display:block;padding:12px 14px}.topic-nav{max-height:none;overflow:visible}.topic-content{max-height:none;overflow:visible}.module-title{font-size:28px}}
+
+
+/* Interactive aluminium-26 energy-level explorer */
+.decay-explorer{margin:18px 0 24px;padding:16px;border:1px solid #293b52;border-radius:8px;background:#0b1422}
+.decay-controls{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:12px}
+.decay-path-button{background:#172941;color:#c2ccda;border:1px solid #38516c;border-radius:5px;padding:9px 13px;cursor:pointer;font:inherit;font-size:12px}
+.decay-path-button.active{border-color:#79d9e8;color:#79d9e8;background:#172d40}
+.decay-scheme{display:block;width:100%;height:auto;background:#08111f;border:1px solid #293b52}
+.decay-scheme .level{stroke:#79d9e8;stroke-width:3}
+.decay-scheme .gamma-arrow{stroke:#f2c77b;stroke-width:2.5;fill:none;marker-end:url(#decay-arrow)}
+.decay-scheme .beta-arrow{stroke:#8de2c0;stroke-width:2.5;fill:none;stroke-dasharray:7 5;marker-end:url(#decay-arrow)}
+.decay-scheme .svg-head{fill:#79d9e8;font-size:20px;font-weight:700}
+.decay-scheme .svg-label{fill:#eef4ff;font-size:14px}
+.decay-scheme .svg-small{fill:#9aa9bd;font-size:11px}
+.decay-explanation{margin-top:12px;padding:13px 15px;border-left:3px solid #79d9e8;background:#122239;color:#dce6f2;font-size:13px}
+.decay-explanation strong{color:#79d9e8}
+@media(max-width:600px){.decay-explorer{padding:10px}.decay-scheme .svg-label{font-size:16px}.decay-scheme .svg-small{font-size:13px}}
