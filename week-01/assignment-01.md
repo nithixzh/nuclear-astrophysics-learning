@@ -35,12 +35,12 @@ Questions are designed in the style of the reference assignment, while testing t
 ## Q1. Stellar population terminology
 **5 marks · Easy · Memory-based · MCQ**
 
-Which stellar population is commonly associated with stars found in the halo of the Milky Way?
+Which statement best describes Population II stars?
 
-A. Population I  
-B. Population II  
-C. Population III  
-D. Main-sequence population
+A. They are generally metal-rich stars.  
+B. They are generally old stars with low abundances of elements heavier than helium.  
+C. They contain no elements heavier than helium.  
+D. They are defined by having the highest surface temperatures.
 
 ## Q2. Cosmic microwave background
 **5 marks · Easy · Memory-based · MCQ**
@@ -79,15 +79,15 @@ B. The isotope was produced or replenished relatively recently in an astrophysic
 C. Radioactive isotopes do not decay inside stars.  
 D. The isotope must be primordial and cannot be synthesized in stars.
 
-## Q6. Stellar spectra and composition
+## Q6. The iron abundance peak
 **7 marks · Medium · Conceptual · MCQ**
 
-Two stars have similar effective temperatures, but their spectra show noticeably different strengths of absorption lines from iron. Which explanation is most directly relevant?
+The solar-system abundance curve shows a prominent peak near iron. Which explanation is given in the Week 1 lectures for this feature?
 
-A. The stars must have identical chemical compositions.  
-B. Their iron abundances may differ, affecting the strengths of iron absorption features.  
-C. Iron absorption lines depend only on the distance to the stars.  
-D. The star with weaker iron lines must have a larger radius.
+A. Iron is the most energetically stable element.  
+B. Iron is the most abundant element in the Universe.  
+C. Iron is produced only by cosmic-ray interactions.  
+D. Iron has no nuclear binding energy.
 
 ## Q7. Solar-system abundance samples
 **6 marks · Easy · Understanding-based · MCQ**
@@ -106,40 +106,40 @@ Select all statements that correctly describe the role and nature of interstella
 
 A. Some nebulae are sites where cold gas can contract and form stars.  
 B. All nebulae are produced by supernova explosions.  
-C. Dust grains can influence the thermal and chemical properties of nebular gas.  
+C. Nebulae consist of gas and dust.  
 D. Nebulae are generally much denser than the interior of ordinary stars.  
 E. Nebulae can also consist of material expelled by evolved stars.
 
-## Q9. Thermal particle speeds
+## Q9. The origin of lithium, beryllium and boron
 **6 marks · Medium · Understanding-based · MCQ**
 
-A gas is heated while its particle number density remains unchanged. What happens to the Maxwell–Boltzmann speed distribution?
+The Week 1 lectures explain that lithium, beryllium and boron are produced mainly through which process?
 
-A. The distribution becomes narrower and shifts to lower speeds.  
-B. The distribution becomes broader, with its most probable speed shifting to a higher value.  
-C. Every particle acquires exactly the same speed.  
-D. The distribution becomes independent of particle mass.
+A. Fusion in the cores of ordinary stars  
+B. Spallation caused by high-energy cosmic rays  
+C. Radioactive decay of iron  
+D. The formation of the cosmic microwave background
 
-## Q10. Nuclear pairing and abundance
+## Q10. Reading the abundance curve
 **8 marks · Medium · Application-based · MSQ**
 
-A simplified abundance chart shows neighbouring even-mass nuclides to be more abundant than several odd-mass nuclides. Which nuclear-physics ideas can help explain this pattern?
+A student studies the solar-system abundance curve discussed in Week 1. Which statements are supported by the lecture?
 
-A. Pairing of like nucleons can increase nuclear binding.  
-B. All even-mass nuclei are stable against every decay mode.  
-C. Many even-even nuclei have enhanced binding compared with nearby nuclei.  
-D. Nuclear abundance is determined only by the temperature of the stellar surface.  
-E. Nuclear stability and the pathways of nucleosynthesis both influence the observed pattern.
+A. Nuclides with even mass numbers are generally more abundant than nuclides with odd mass numbers.  
+B. Every nuclide with an even mass number is stable.  
+C. Some abundance peaks beyond iron are associated with neutron magic numbers.  
+D. The abundance curve is completely unrelated to nuclear structure.  
+E. The abundance pattern provides clues about nuclear properties such as shell structure.
 
 ## Q11. Comparing telescope designs
 **8 marks · Hard · Application-based · MCQ**
 
-Two circular-aperture telescopes observe the same point source. Telescope A has an aperture of 1.5 m and observes at 600 nm. Telescope B has an aperture of 2.0 m and observes at 800 nm. Which telescope has the smaller Rayleigh angular-resolution limit, and by what factor?
+Two circular-aperture telescopes observe the same point source. Telescope A has an aperture of 1.5 m and observes at 600 nm. Telescope B has an aperture of 2.0 m and observes at 800 nm. Which statement correctly compares their Rayleigh angular-resolution limits?
 
-A. Telescope A, by a factor of 1.125  
-B. Telescope B, by a factor of 1.125  
-C. Both have the same angular-resolution limit  
-D. Telescope B, by a factor of 1.50
+A. Telescope A has a limit 1.125 times smaller than B.  
+B. Telescope B has a limit 1.125 times smaller than A.  
+C. Both telescopes have the same angular-resolution limit.  
+D. Telescope B has a limit 1.50 times smaller than A.
 
 ## Q12. Light-element abundance
 **4 marks · Medium · Understanding-based · MCQ**
@@ -151,15 +151,15 @@ B. Lithium, beryllium and boron
 C. Neon, sodium and magnesium  
 D. Silicon, sulfur and argon
 
-## Q13. Interpreting stellar populations
+## Q13. Comparing stellar metallicities
 **6 marks · Hard · Understanding-based · MCQ**
 
-An astronomer compares two groups of stars. Group X is concentrated in the Galactic halo and has very low iron abundance. Group Y is concentrated in the Galactic disk and has a higher iron abundance. Which interpretation is most consistent with the standard stellar-population picture?
+Two stellar groups are compared. Group X has a low abundance of elements heavier than helium, while Group Y has a substantially higher abundance of these elements. Which classification is most consistent with the Week 1 description of stellar populations?
 
-A. X is predominantly Population I, while Y is Population II.  
-B. X is predominantly Population II, while Y is Population I.  
-C. Both groups must be Population III because their iron abundances differ.  
-D. The groups cannot be classified without knowing their surface temperatures.
+A. X is Population I and Y is Population II.  
+B. X is Population II and Y is Population I.  
+C. Both groups are Population III.  
+D. Both groups must have identical chemical compositions.
 
 ## Q14. Aluminium-26 gamma-ray observation
 **8 marks · Hard · Application-based · MCQ**
@@ -193,7 +193,7 @@ E. Both observations prove that all heavy elements are synthesized in the same t
 - **Difficulty:** Easy
 - **Type:** MCQ
 
-Population II stars are commonly found in the Galactic halo and globular clusters. They are generally old and metal-poor. Population I stars are more commonly associated with the Galactic disk and are relatively metal-rich.
+Population II stars are generally old and metal-poor, meaning that they contain relatively small abundances of elements heavier than helium. Population I stars are, on average, more metal-rich.
 
 ## Q2. Cosmic microwave background
 **Correct answer: C**
@@ -249,14 +249,14 @@ The aperture and wavelength must be expressed in the same length unit before eva
 
 A short-lived radioactive isotope would not remain in its original quantity over the age of the Galaxy. If it is observed in stellar ejecta, it must have been synthesized or replenished on a much shorter timescale. Such nuclei therefore act as tracers of recent nucleosynthetic activity.
 
-## Q6. Stellar spectra and composition
-**Correct answer: B**
+## Q6. The iron abundance peak
+**Correct answer: A**
 
 - **Category:** Conceptual
 - **Difficulty:** Medium
 - **Type:** MCQ
 
-Absorption lines arise when atoms or ions absorb photons at particular energies. Their strengths depend on several factors, including elemental abundance, temperature, ionization state and atmospheric conditions. If two stars have similar effective temperatures but different iron-line strengths, a difference in iron abundance is a relevant explanation. A complete abundance analysis would also account for ionization and atmospheric effects.
+The Week 1 lecture identifies iron as the most energetically stable element and connects this stability with the prominent peak near iron in the abundance curve. The question tests that stated interpretation without requiring later reaction-rate theory.
 
 ## Q7. Solar-system abundance samples
 **Correct answer: A**
@@ -276,33 +276,33 @@ Primitive meteorites preserve information about the material from which the Sola
 
 - **A: Correct.** Cold, sufficiently dense regions of molecular clouds can contract under gravity and form stars.
 - **B: Incorrect.** Nebulae have different origins. Not all are supernova remnants.
-- **C: Correct.** Dust grains participate in chemistry, absorb and scatter radiation, and exchange energy with the gas.
+- **C: Correct.** Interstellar nebulae contain gas and dust.
 - **D: Incorrect.** Nebulae are diffuse compared with stellar interiors.
 - **E: Correct.** Evolved stars can expel gas and dust, producing nebular structures.
 
 **MSQ marking:** Partial marks are possible only if no incorrect option is selected. Any incorrect selection earns zero.
 
-## Q9. Thermal particle speeds
+## Q9. The origin of lithium, beryllium and boron
 **Correct answer: B**
 
 - **Category:** Understanding-based
 - **Difficulty:** Medium
 - **Type:** MCQ
 
-Increasing temperature increases the typical kinetic energy of particles. The speed distribution therefore spreads over a wider range and its most probable speed moves to a higher value. The particles do not all acquire an identical speed; a thermal gas continues to have a distribution of speeds.
+The lectures explain that lithium, beryllium and boron are underabundant because they are efficiently destroyed in many stellar environments. Their production is associated with galactic cosmic-ray spallation: high-energy particles strike nuclei and cause the emission of nucleons.
 
-## Q10. Nuclear pairing and abundance
+## Q10. Reading the abundance curve
 **Correct answers: A, C and E**
 
 - **Category:** Application-based
 - **Difficulty:** Medium
 - **Type:** MSQ
 
-- **A: Correct.** Pairing between like nucleons contributes to nuclear binding.
-- **B: Incorrect.** Even mass number does not guarantee stability against every possible decay.
-- **C: Correct.** Even-even nuclei often receive additional binding from pairing effects.
-- **D: Incorrect.** Nuclear abundances are not set only by stellar surface temperature. Nuclear properties, reaction rates and astrophysical conditions matter.
-- **E: Correct.** The observed abundance pattern reflects both nuclear stability and the reaction pathways that produce the nuclei.
+- **A: Correct.** The lecture explicitly notes that nuclides with even mass numbers are generally more abundant than those with odd mass numbers.
+- **B: Incorrect.** The statement is too broad. An even mass number does not mean that every nuclide is stable.
+- **C: Correct.** The lecture connects abundance peaks beyond iron with the filling of neutron shells at magic numbers.
+- **D: Incorrect.** The lecture uses the abundance curve to draw conclusions about nuclear properties.
+- **E: Correct.** The abundance peaks provide evidence supporting the nuclear shell model and the importance of neutron magic numbers.
 
 **MSQ marking:** Partial marks are possible only if no incorrect option is selected. Any incorrect selection earns zero.
 
@@ -341,7 +341,7 @@ Lithium, beryllium and boron are notably underabundant compared with many neighb
 - **Difficulty:** Hard
 - **Type:** MCQ
 
-The Galactic halo contains many old, metal-poor stars, which are commonly classified as Population II. The disk contains a larger fraction of younger, relatively metal-rich Population I stars. The combination of location and iron abundance in the question therefore supports Population II for group X and Population I for group Y.
+Population II stars are generally metal-poor, whereas Population I stars are relatively metal-rich. Since group X has the lower abundance of elements heavier than helium, it is classified as Population II; group Y is classified as Population I.
 
 ## Q14. Aluminium-26 gamma-ray observation
 **Correct answer: B**
