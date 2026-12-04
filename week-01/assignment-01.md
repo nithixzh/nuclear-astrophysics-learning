@@ -84,7 +84,7 @@ calculate the angular resolution limit in radians.
 **Enter your answer in rad.** Give three significant figures. Numerical tolerance: ±2%.
 
 ## Q5. Evidence from technetium
-**7 marks · Medium · Understanding-based · MCQ**
+**8 marks · Easy · Understanding-based · MCQ**
 
 Why was the identification of technetium in the spectrum of the star R Geminorum important evidence for ongoing nucleosynthesis?
 
@@ -114,7 +114,7 @@ C. Carbonaceous chondrites
 D. Diogenites
 
 ## Q8. Nebulae
-**6 marks · Medium · Conceptual · MSQ**
+**7 marks · Medium · Conceptual · MSQ**
 
 Select **all** statements that are consistent with the Week 1 description of nebulae.
 
@@ -156,7 +156,7 @@ C. four times the original value
 D. unchanged
 
 ## Q12. Interpreting the abundance curve
-**6 marks · Medium · Understanding-based · MCQ**
+**4 marks · Medium · Understanding-based · MCQ**
 
 The Week 1 abundance discussion identifies a pronounced deficiency of lithium, beryllium and boron compared with neighbouring light elements. Which mass-number interval is used to highlight this Li–Be–B region in the course companion's abundance plot?
 
@@ -186,7 +186,7 @@ C. It is the CMB temperature expressed in energy units.
 D. It proves that all stars produce the same amount of aluminium-26.
 
 ## Q15. Combined interpretation of stellar evidence
-**12 marks · Hard · Application-based · MSQ**
+**8 marks · Hard · Application-based · MSQ**
 
 A researcher observes (i) technetium spectral features in a star and (ii) diffuse emission associated with the 1809 keV gamma-ray line from radioactive \(^{26}\mathrm{Al}\). Which conclusions are supported by the Week 1 material?
 
