@@ -146,3 +146,6 @@ body.lightbox-open{overflow:hidden}
 .science-animation .decay-dot{fill:#79d9e8;stroke:#d8faff;stroke-width:2;filter:drop-shadow(0 0 4px #79d9e8)}
 .science-animation.is-playing .decay-dot{animation:none!important}
 .science-animation.is-playing .decay-gamma-dot{animation:none!important}
+
+.science-animation.is-playing.energy-above-barrier .classical-particle{animation:classical-escape 2.6s ease-in-out forwards}
+@keyframes classical-escape{0%{transform:translateX(0)}100%{transform:translateX(435px)}}
