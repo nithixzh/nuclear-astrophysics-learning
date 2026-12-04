@@ -187,7 +187,7 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
   const energy=widget.querySelector('[data-energy]');
   if(energy){
    const classicalLine=widget.querySelectorAll('.energy-line')[0],quantumLine=widget.querySelectorAll('.energy-line')[1];
-   const classicalParticle=widget.querySelector('.classical-particle'),incoming=widget.querySelector('.classical-incoming'),quantumParticle=widget.querySelector('.quantum-particle'),probability=widget.querySelector('.probability-curve'),energyValue=widget.querySelector('[data-energy-value]');
+   const classicalParticle=widget.querySelector('.classical-particle'),incoming=widget.querySelector('.classical-incoming'),quantumParticle=widget.querySelector('.quantum-particle'),probability=widget.querySelector('.probability-curve'),energyValue=widget.querySelector('[data-energy-value]'),barrierSymbol=widget.querySelector('[data-barrier-symbol]'),barrierStatus=widget.querySelector('[data-barrier-status]');
    const updateEnergy=()=>{
     const e=Number(energy.value),y=150-(e/130)*110,below=e<112;
     classicalLine.setAttribute('d','M48 '+y.toFixed(1)+' H710');
@@ -195,6 +195,8 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
     classicalParticle.setAttribute('cy',y);
     incoming.setAttribute('d','M85 '+y+' H280');
     widget.classList.toggle('energy-above-barrier',!below);
+    if(barrierSymbol)barrierSymbol.textContent=below?'<':'>';
+    if(barrierStatus)barrierStatus.textContent=below?'Barrier cannot be crossed':'Barrier can be crossed';
     if(energyValue)energyValue.textContent=e;
     // Illustrative wave intensity: attenuation through the forbidden region weakens as E rises.
     const attenuation=0.020+0.105*Math.pow(Math.max(0,(112-e)/112),1.25);
@@ -204,7 +206,7 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
      if(x<300)amp=22+8*Math.sin((x-65)*0.13);
      else if(x<=460)amp=(22+8*Math.sin((x-65)*0.13))*Math.exp(-attenuation*(x-300));
      else amp=(22+8*Math.sin((460-65)*0.13))*Math.exp(-attenuation*160)*Math.exp(-0.0015*(x-460));
-     const yy=330-amp;
+     const yy=330-amp*2.15;
      path+=(x===65?'M':'L')+x+' '+yy.toFixed(2)+' ';
     }
     probability.setAttribute('d',path);
