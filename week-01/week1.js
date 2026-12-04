@@ -205,7 +205,7 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
      let amp;
      if(x<300)amp=22+8*Math.sin((x-65)*0.13);
      else if(x<=460)amp=(22+8*Math.sin((x-65)*0.13))*Math.exp(-attenuation*(x-300));
-     else amp=(22+8*Math.sin((460-65)*0.13))*Math.exp(-attenuation*160)*Math.exp(-0.0015*(x-460));
+     else amp=1.35*(22+8*Math.sin((460-65)*0.13))*Math.exp(-attenuation*160)*Math.exp(-0.0015*(x-460));
      const yy=330-amp*2.15;
      path+=(x===65?'M':'L')+x+' '+yy.toFixed(2)+' ';
     }
