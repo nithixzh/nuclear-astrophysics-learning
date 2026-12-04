@@ -56,3 +56,55 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
     ?'<strong>Ground-state route:</strong> <sup class="nuclide-mass">26</sup>Al undergoes β⁻ decay to the 1809 keV excited state of <sup class="nuclide-mass">26</sup>Mg. The excited magnesium nucleus then emits a 1809 keV γ-ray and reaches its ground state.'
     :'<strong>Metastable route:</strong> The 228 keV isomeric state of <sup class="nuclide-mass">26</sup>Al has a half-life of about 6.34 seconds and β⁻ decays to the ground state of <sup class="nuclide-mass">26</sup>Mg. The lecture notes that direct γ-ray de-excitation of this isomer is inhibited by selection rules.';
 }));
+
+
+/* Original lecture-slide thumbnails open in a separate, keyboard-accessible lightbox. */
+(function setupSlideLightbox(){
+  const slides=[...document.querySelectorAll('.lecture-figure img')];
+  if(!slides.length)return;
+  const overlay=document.createElement('div');
+  overlay.className='slide-lightbox';
+  overlay.setAttribute('role','dialog');
+  overlay.setAttribute('aria-modal','true');
+  overlay.setAttribute('aria-label','Enlarged lecture slide');
+  overlay.innerHTML='<button class="slide-lightbox-close" type="button" aria-label="Close enlarged slide">×</button><img alt=""><div class="slide-lightbox-caption"></div>';
+  document.body.appendChild(overlay);
+  const largeImage=overlay.querySelector('img');
+  const caption=overlay.querySelector('.slide-lightbox-caption');
+  const closeButton=overlay.querySelector('.slide-lightbox-close');
+  let previousFocus=null;
+  function close(){
+    overlay.classList.remove('is-open');
+    document.body.classList.remove('lightbox-open');
+    largeImage.removeAttribute('src');
+    if(previousFocus)previousFocus.focus();
+  }
+  function open(image){
+    previousFocus=image;
+    largeImage.src=image.currentSrc||image.src;
+    largeImage.alt=image.alt||'Enlarged lecture slide';
+    caption.textContent=image.closest('figure')?.querySelector('figcaption')?.textContent||'';
+    overlay.classList.add('is-open');
+    document.body.classList.add('lightbox-open');
+    closeButton.focus();
+  }
+  slides.forEach((image,index)=>{
+    image.tabIndex=0;
+    image.setAttribute('role','button');
+    image.setAttribute('aria-label','Enlarge lecture slide '+(index+1)+': '+(image.alt||'lecture slide'));
+    image.addEventListener('click',()=>open(image));
+    image.addEventListener('keydown',event=>{
+      if(event.key==='Enter'||event.key===' '){event.preventDefault();open(image);}
+    });
+  });
+  closeButton.addEventListener('click',close);
+  overlay.addEventListener('click',event=>{if(event.target===overlay)close();});
+  document.addEventListener('keydown',event=>{
+    if(!overlay.classList.contains('is-open'))return;
+    if(event.key==='Escape'){close();return;}
+    if(event.key==='Tab'){
+      event.preventDefault();
+      closeButton.focus();
+    }
+  });
+})();
