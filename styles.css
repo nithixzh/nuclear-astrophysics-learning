@@ -149,3 +149,9 @@ body.lightbox-open{overflow:hidden}
 
 .science-animation.is-playing.energy-above-barrier .classical-particle{animation:classical-escape 2.6s ease-in-out forwards}
 @keyframes classical-escape{0%{transform:translateX(0)}100%{transform:translateX(435px)}}
+
+/* Static reference for the Coulomb-barrier peak in the classical diagram. */
+.science-animation .barrier-reference{stroke:#f0bd68;stroke-width:2;stroke-dasharray:8 6;opacity:.95}
+.science-animation .barrier-reference-label{fill:#f0bd68}
+.science-animation [data-barrier-symbol]{font-size:20px;font-weight:800;fill:#f0bd68}
+.science-animation [data-barrier-status]{fill:currentColor;font-weight:650}
