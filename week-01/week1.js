@@ -166,13 +166,24 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
   });
   const aperture=widget.querySelector('[data-aperture]');
   if(aperture){
-   const profileOne=widget.querySelector('.psf-one'),profileTwo=widget.querySelector('.psf-two'),resolutionReadout=widget.querySelector('[data-resolution-readout]');
+   const profileOne=widget.querySelector('[data-curve-one]'),profileTwo=widget.querySelector('[data-curve-two]'),profileSum=widget.querySelector('[data-curve-sum]'),resolutionReadout=widget.querySelector('[data-resolution-readout]');
+   const makeCurve=(fn)=>{
+    let path='';
+    for(let x=300;x<=610;x+=2){
+     const y=185-118*fn(x);
+     path+=(x===300?'M':'L')+x.toFixed(1)+' '+y.toFixed(2)+' ';
+    }
+    return path;
+   };
    const updateResolution=()=>{
-    const d=Number(aperture.value),scale=1.5-(d/100)*0.9;
-    // Narrow both smooth profiles as aperture grows, keeping their source positions fixed.
-    profileOne.setAttribute('transform','translate(420 0) scale('+scale+' 1) translate(-420 0)');
-    profileTwo.setAttribute('transform','translate(465 0) scale('+scale+' 1) translate(-465 0)');
-    resolutionReadout.textContent=d<35?'Small aperture: each star produces a broad diffraction profile. The peaks overlap strongly, so separating the two stars is difficult.':d<70?'Intermediate aperture: the profiles are narrower and the two intensity peaks become easier to identify.':'Large aperture: the profiles are narrow and the two peaks are more distinct. At fixed wavelength, θ = 1.22 λ / d decreases as d increases.';
+    const d=Number(aperture.value);
+    const sigma=34-(d/100)*25;
+    const g1=x=>Math.exp(-0.5*Math.pow((x-420)/sigma,2));
+    const g2=x=>Math.exp(-0.5*Math.pow((x-465)/sigma,2));
+    profileOne.setAttribute('d',makeCurve(g1));
+    profileTwo.setAttribute('d',makeCurve(g2));
+    profileSum.setAttribute('d',makeCurve(x=>0.5*(g1(x)+g2(x))));
+    resolutionReadout.textContent=d<30?'Small aperture: the individual profiles are broad. Their sum forms one blended mound, so the two stars cannot be distinguished in this simplified intensity-profile test.':d<72?'Intermediate aperture: the combined profile begins to develop a dip between the two maxima. The sources are becoming distinguishable.':'Large aperture: the combined profile has two clear maxima with a dip between them. The two stars can be distinguished much more easily. At fixed wavelength, θ = 1.22 λ / d decreases as aperture d increases.';
    };
    aperture.addEventListener('input',updateResolution);updateResolution();
   }
