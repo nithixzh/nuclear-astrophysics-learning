@@ -88,16 +88,17 @@
 <path d="M300 185 H635 M300 185 V24" class="profile-axis"/>
 <text x="305" y="17" class="anim-small">Relative light intensity</text>
 <text x="468" y="222" text-anchor="middle" class="anim-small">Position across the image</text>
-<path class="psf-one" d="M300 185 C340 185 350 65 420 65 C490 65 500 185 540 185"/>
-<path class="psf-two" d="M345 185 C385 185 395 65 465 65 C535 65 545 185 585 185"/>
-<text x="420" y="53" text-anchor="middle" class="anim-small">Star 1</text><text x="465" y="53" text-anchor="middle" class="anim-small">Star 2</text>
-<text x="470" y="250" text-anchor="middle" class="anim-small">Two smooth, overlapping intensity profiles</text>
+<path class="psf-one" data-curve-one d=""/>
+<path class="psf-two" data-curve-two d=""/>
+<path class="psf-sum" data-curve-sum d=""/>
+<text x="420" y="42" text-anchor="middle" class="anim-small">Star 1</text><text x="465" y="42" text-anchor="middle" class="anim-small">Star 2</text>
+<text x="470" y="250" text-anchor="middle" class="anim-small">Combined intensity = Star 1 + Star 2</text>
 </svg>
-<div class="profile-key"><span><i class="profile-dot first"></i>Star 1 intensity</span><span><i class="profile-dot second"></i>Star 2 intensity</span></div>
+<div class="profile-key"><span><i class="profile-dot first"></i>Star 1</span><span><i class="profile-dot second"></i>Star 2</span><span><i class="profile-dot combined"></i>Observed combined profile</span></div>
 <div class="animation-controls"><label>Aperture diameter <input data-aperture type="range" min="1" max="100" value="45"></label></div>
 <div class="animation-readout" data-resolution-readout>At this aperture, the two broad intensity profiles overlap. Increase d to make each profile narrower and the two peaks easier to distinguish.</div>
 <details class="physics-note" open><summary>Show physics</summary>
-<p><strong>What the profile means:</strong> Each star is a point-like source, but a telescope cannot form a perfectly sharp point image. Diffraction spreads its light into a pattern. This graph is a cross-section through that image: the horizontal axis is position on the image plane, and the vertical axis is relative light intensity. Each central peak marks the apparent position of one star. For clarity, this teaching graph uses smooth bell-shaped profiles to show how two star images overlap. It does not draw the Airy rings.</p>
+<p><strong>What the profile means:</strong> Each star is a point-like source, but a telescope cannot form a perfectly sharp point image. Diffraction spreads its light into a pattern. This graph is a cross-section through that image: the horizontal axis is position on the image plane, and the vertical axis is relative light intensity. Each coloured curve is the intensity profile from one star. The third curve is their sum, representing the light pattern the telescope records when both stars are present. If the sum has two distinct maxima, the sources are distinguishable in this simplified model; if it forms one broad maximum, they blend together. For clarity, the teaching graph uses smooth Gaussian profiles rather than full Airy patterns.</p>
 <p><strong>Why the curves overlap:</strong> If the stars are close together, their diffraction patterns overlap. When the two peaks are too broad and blended, the telescope has difficulty distinguishing the stars. Narrower profiles make the two peaks more distinct. A real circular aperture produces an Airy pattern, with a bright central disc surrounded by progressively fainter rings.</p>
 <p><strong>The lecture's resolving-power relation:</strong> θ = 1.22 λ / d, where θ is the angular resolution limit, λ is the wavelength of the incoming light, and d is the aperture diameter. θ is the angle between the two incoming directions from the stars. At fixed wavelength, increasing d decreases θ, so the telescope can distinguish sources with a smaller angular separation.</p>
 <p class="note">The profiles here are smooth illustrative bell-shaped teaching curves, not numerically calculated Airy functions or calibrated telescope data. The equation and aperture relationship follow the lecture; the profile explanation expands the physical interpretation.</p>
