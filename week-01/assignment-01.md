@@ -307,7 +307,7 @@ Increasing temperature increases the typical kinetic energy of particles. The sp
 **MSQ marking:** Partial marks are possible only if no incorrect option is selected. Any incorrect selection earns zero.
 
 ## Q11. Comparing telescope designs
-**Correct answer: B**
+**Correct answer: C**
 
 - **Category:** Application-based
 - **Difficulty:** Hard
@@ -324,8 +324,6 @@ For telescope B:
 θB is proportional to 800/2.0 = 400 nm m⁻¹.
 
 The ratios are equal, so both telescopes have the same angular-resolution limit.
-
-**Correction to answer key:** The correct option is **C**, not B. The distractors are intentionally close, so compare wavelength-to-aperture ratios rather than aperture alone.
 
 ## Q12. Light-element abundance
 **Correct answer: B**
