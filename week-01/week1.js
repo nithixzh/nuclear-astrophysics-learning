@@ -141,7 +141,7 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
   let timer=null,decayFrame=null;
   const decayDot=widget.querySelector('.decay-dot'),gammaDot=widget.querySelector('.decay-gamma-dot');
   function stop(){
-   widget.classList.remove('is-playing','energy-above-barrier');
+   widget.classList.remove('is-playing');
    if(timer){clearTimeout(timer);timer=null;}
    if(decayFrame){cancelAnimationFrame(decayFrame);decayFrame=null;}
    if(play)play.textContent=type==='tunnel'?'Play comparison':type==='spallation'?'Play collision':type==='decay'?'Play decay':'Play';
