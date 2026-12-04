@@ -134,58 +134,94 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
 })();
 
 
-/* Week 1 science animation controls. Use transform animations for reliable SVG motion. */
+/* Week 1 science animation controls. */
 (function setupScienceAnimations(){
  document.querySelectorAll('.science-animation').forEach(widget=>{
   const type=widget.dataset.animation,readout=widget.querySelector('.animation-readout'),play=widget.querySelector('[data-play]'),reset=widget.querySelector('[data-reset]');
-  let timer=null;
+  let timer=null,decayFrame=null;
+  const decayDot=widget.querySelector('.decay-dot'),gammaDot=widget.querySelector('.decay-gamma-dot');
   function stop(){
-   widget.classList.remove('is-playing');
+   widget.classList.remove('is-playing','energy-above-barrier');
    if(timer){clearTimeout(timer);timer=null;}
+   if(decayFrame){cancelAnimationFrame(decayFrame);decayFrame=null;}
    if(play)play.textContent=type==='tunnel'?'Play comparison':type==='spallation'?'Play collision':type==='decay'?'Play decay':'Play';
+  }
+  function resetDecay(){
+   if(decayDot){decayDot.setAttribute('cx','205');decayDot.setAttribute('cy','145');}
+   if(gammaDot)gammaDot.style.opacity='0';
+  }
+  function animateDecay(){
+   if(!decayDot)return;
+   const startTime=performance.now(),betaDuration=2200,gammaDuration=1300;
+   function frame(now){
+    const elapsed=now-startTime;
+    if(elapsed<=betaDuration){
+     const t=Math.min(1,elapsed/betaDuration),u=1-t;
+     const x=u*u*u*205+3*u*u*t*280+3*u*t*t*355+t*t*t*480;
+     const y=u*u*u*145+3*u*u*t*145+3*u*t*t*55+t*t*t*55;
+     decayDot.setAttribute('cx',x);decayDot.setAttribute('cy',y);
+    }else{
+     decayDot.setAttribute('cx','480');
+     const t=Math.min(1,(elapsed-betaDuration)/gammaDuration);
+     decayDot.setAttribute('cy',55+90*t);
+     if(gammaDot)gammaDot.style.opacity=String(Math.min(1,t*4));
+    }
+    if(elapsed<betaDuration+gammaDuration)decayFrame=requestAnimationFrame(frame);
+    else decayFrame=null;
+   }
+   decayFrame=requestAnimationFrame(frame);
   }
   function run(){
    stop();void widget.offsetWidth;widget.classList.add('is-playing');
    if(play)play.textContent='Replay';
-   if(type==='tunnel')readout.textContent='Classical particle: it reaches the turning point and bounces back. Quantum probability density: it decreases through the barrier, with a small transmitted tail beyond it.';
+   if(type==='tunnel')readout.textContent='Classical: '+(widget.classList.contains('energy-above-barrier')?'E is above the barrier, so the particle crosses it.':'E is below the barrier, so the particle reflects. Quantum: the transmitted tail grows as E increases.');
    if(type==='spallation')readout.textContent='Collision! The target fragments into lighter nuclei. The exact products depend on the reaction channel.';
-   if(type==='decay')readout.textContent='Step 1: β⁻ decay moves the marker from aluminium-26 to excited magnesium-26. Step 2: the 1809 keV gamma transition takes it to the ground state.';
-   timer=setTimeout(()=>{widget.classList.remove('is-playing');if(play)play.textContent='Replay';},type==='tunnel'?5000:type==='spallation'?1800:4200);
+   if(type==='decay'){readout.textContent='Step 1: β⁻ decay follows the dotted curve to excited magnesium-26. Step 2: the marker follows the 1809 keV gamma transition down to the ground state.';animateDecay();}
+   timer=setTimeout(()=>{widget.classList.remove('is-playing');if(play)play.textContent='Replay';},type==='tunnel'?5000:type==='spallation'?1800:type==='decay'?3600:4200);
   }
   if(play)play.addEventListener('click',run);
   if(reset)reset.addEventListener('click',()=>{
-   stop();
-   if(readout)readout.textContent=type==='tunnel'?'Classical: the particle reflects at its turning point. Quantum: the probability density penetrates the barrier and leaves a small transmitted tail.':type==='spallation'?'A high-energy particle travels toward the target nucleus.':'Start: radioactive aluminium-26 ground state.';
+   stop();resetDecay();
+   if(readout)readout.textContent=type==='tunnel'?'Classical: below the barrier the particle reflects; above it the particle escapes. Quantum: the transmitted probability tail grows with particle energy.':type==='spallation'?'A high-energy particle travels toward the target nucleus.':'Start: radioactive aluminium-26 ground state.';
   });
   const energy=widget.querySelector('[data-energy]');
-  if(energy)energy.addEventListener('input',()=>{
-   const e=Number(energy.value),line=widget.querySelectorAll('.energy-line');
-   // Slider changes the illustrative energy level in both comparison panels.
-   const yTop=150-(e-55)*.55,yBottom=292-(e-55)*.55;
-   if(line[0])line[0].setAttribute('d','M48 '+yTop+' H710');
-   if(line[1])line[1].setAttribute('d','M48 '+yBottom+' H710');
-   readout.textContent='Illustrative energy setting: '+e+'%. The classical particle still reflects if E is below the barrier; the quantum transmitted probability increases as the energy approaches the barrier height.';
-  });
+  if(energy){
+   const classicalLine=widget.querySelectorAll('.energy-line')[0],quantumLine=widget.querySelectorAll('.energy-line')[1];
+   const classicalParticle=widget.querySelector('.classical-particle'),incoming=widget.querySelector('.classical-incoming'),quantumParticle=widget.querySelector('.quantum-particle'),probability=widget.querySelector('.probability-curve'),energyValue=widget.querySelector('[data-energy-value]');
+   const updateEnergy=()=>{
+    const e=Number(energy.value),y=150-(e/130)*110,below=e<112;
+    classicalLine.setAttribute('d','M48 '+y.toFixed(1)+' H710');
+    quantumLine.setAttribute('d','M48 '+(y+180).toFixed(1)+' H710');
+    classicalParticle.setAttribute('cy',y);
+    incoming.setAttribute('d','M85 '+y+' H280');
+    widget.classList.toggle('energy-above-barrier',!below);
+    if(energyValue)energyValue.textContent=e;
+    // Illustrative wave intensity: attenuation through the forbidden region weakens as E rises.
+    const attenuation=0.020+0.105*Math.pow(Math.max(0,(112-e)/112),1.25);
+    let path='';
+    for(let x=65;x<=700;x+=3){
+     let amp;
+     if(x<300)amp=22+8*Math.sin((x-65)*0.13);
+     else if(x<=460)amp=(22+8*Math.sin((x-65)*0.13))*Math.exp(-attenuation*(x-300));
+     else amp=(22+8*Math.sin((460-65)*0.13))*Math.exp(-attenuation*160)*Math.exp(-0.0015*(x-460));
+     const yy=330-amp;
+     path+=(x===65?'M':'L')+x+' '+yy.toFixed(2)+' ';
+    }
+    probability.setAttribute('d',path);
+    const status=below?'below':'above';
+    readout.textContent='E = '+e+' (illustrative units), '+status+' the Coulomb-barrier peak. '+(below?'Classically the particle reflects; quantum mechanically a transmitted tail remains.':'Classically the particle has enough energy to escape over the barrier.')+' The quantum transmitted tail becomes larger as E increases.';
+   };
+   energy.addEventListener('input',updateEnergy);updateEnergy();
+  }
   const aperture=widget.querySelector('[data-aperture]');
   if(aperture){
    const profileOne=widget.querySelector('[data-curve-one]'),profileTwo=widget.querySelector('[data-curve-two]'),profileSum=widget.querySelector('[data-curve-sum]'),resolutionReadout=widget.querySelector('[data-resolution-readout]');
-   const makeCurve=(fn)=>{
-    let path='';
-    for(let x=300;x<=610;x+=2){
-     const y=185-118*fn(x);
-     path+=(x===300?'M':'L')+x.toFixed(1)+' '+y.toFixed(2)+' ';
-    }
-    return path;
-   };
+   const makeCurve=fn=>{let path='';for(let x=300;x<=610;x+=2){const y=185-118*fn(x);path+=(x===300?'M':'L')+x.toFixed(1)+' '+y.toFixed(2)+' ';}return path;};
    const updateResolution=()=>{
-    const d=Number(aperture.value);
-    const sigma=34-(d/100)*25;
-    const g1=x=>Math.exp(-0.5*Math.pow((x-420)/sigma,2));
-    const g2=x=>Math.exp(-0.5*Math.pow((x-465)/sigma,2));
-    profileOne.setAttribute('d',makeCurve(g1));
-    profileTwo.setAttribute('d',makeCurve(g2));
-    profileSum.setAttribute('d',makeCurve(x=>0.5*(g1(x)+g2(x))));
-    resolutionReadout.textContent=d<30?'Small aperture: the individual profiles are broad. Their sum forms one blended mound, so the two stars cannot be distinguished in this simplified intensity-profile test.':d<72?'Intermediate aperture: the combined profile begins to develop a dip between the two maxima. The sources are becoming distinguishable.':'Large aperture: the combined profile has two clear maxima with a dip between them. The two stars can be distinguished much more easily. At fixed wavelength, θ = 1.22 λ / d decreases as aperture d increases.';
+    const d=Number(aperture.value),sigma=34-(d/100)*25;
+    const g1=x=>Math.exp(-0.5*Math.pow((x-420)/sigma,2)),g2=x=>Math.exp(-0.5*Math.pow((x-465)/sigma,2));
+    profileOne.setAttribute('d',makeCurve(g1));profileTwo.setAttribute('d',makeCurve(g2));profileSum.setAttribute('d',makeCurve(x=>0.5*(g1(x)+g2(x))));
+    resolutionReadout.textContent=d<30?'Small aperture: broad profiles merge into one mound.':d<72?'Intermediate aperture: a dip begins to form between the maxima.':'Large aperture: two clear maxima appear. At fixed wavelength, θ = 1.22 λ / d decreases as aperture increases.';
    };
    aperture.addEventListener('input',updateResolution);updateResolution();
   }
