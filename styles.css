@@ -138,3 +138,11 @@ body.lightbox-open{overflow:hidden}
 @keyframes al-gamma-step{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:1;transform:translateY(90px)}}
 
 .science-animation .profile-dot.combined{background:#f28bd3}
+
+/* Energy-dependent Coulomb barrier teaching animation. */
+.science-animation .classical-particle{transition:cy .18s ease}
+.science-animation .classical-incoming{transition:d .18s ease}
+.science-animation .quantum-particle{transition:cy .18s ease}
+.science-animation .decay-dot{fill:#79d9e8;stroke:#d8faff;stroke-width:2;filter:drop-shadow(0 0 4px #79d9e8)}
+.science-animation.is-playing .decay-dot{animation:none!important}
+.science-animation.is-playing .decay-gamma-dot{animation:none!important}
