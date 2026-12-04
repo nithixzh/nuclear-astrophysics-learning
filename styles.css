@@ -155,3 +155,13 @@ body.lightbox-open{overflow:hidden}
 .science-animation .barrier-reference-label{fill:#f0bd68}
 .science-animation [data-barrier-symbol]{font-size:20px;font-weight:800;fill:#f0bd68}
 .science-animation [data-barrier-status]{fill:currentColor;font-weight:650}
+
+
+/* Official NPTEL course links on the homepage. */
+.resource-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:900px;margin-top:30px}
+.resource-card{padding:24px;border:1px solid var(--line);border-radius:9px;background:linear-gradient(115deg,#142238,#0d1727)}
+.resource-card h3{font-size:19px;margin:10px 0 6px}
+.resource-card p{color:var(--muted);font-size:13px;margin:0 0 16px}
+.resource-card a{color:var(--cyan);font-size:13px;font-weight:700;text-decoration:none}
+.resource-card a:hover{text-decoration:underline}
+@media(max-width:650px){.resource-links{grid-template-columns:1fr}.resource-card{padding:20px}}
