@@ -118,3 +118,21 @@ body.lightbox-open{overflow:hidden}
 .profile-key span{display:inline-flex;align-items:center;gap:6px}
 .profile-dot{width:8px;height:8px;border-radius:50%;display:inline-block}
 .profile-dot.first{background:#79d9e8}.profile-dot.second{background:#f2c77b}
+
+/* Reliable, visible SVG motion for the Coulomb-barrier and 26Al animations. */
+.science-animation .classical-particle{fill:#f2c77b;stroke:#fff0c9;stroke-width:2}
+.science-animation .quantum-particle{fill:#79d9e8;stroke:#d8faff;stroke-width:2}
+.science-animation .classical-incoming{stroke:#f2c77b;stroke-width:2.5;fill:none}
+.science-animation .turning-line{stroke:#f2c77b;stroke-width:1.5;stroke-dasharray:4 4}
+.science-animation .probability-curve{stroke:#79d9e8;stroke-width:3;fill:none;stroke-linecap:round;filter:drop-shadow(0 0 4px #79d9e8)}
+.science-animation .decay-gamma-dot{fill:#f2c77b;stroke:#fff0c9;stroke-width:2;opacity:0}
+.science-animation.is-playing .classical-particle{animation:classical-bounce 2.6s ease-in-out 2}
+.science-animation.is-playing .quantum-particle{animation:quantum-transmit 4.8s ease-in-out forwards}
+.science-animation.is-playing .probability-curve{animation:probability-pulse 2.4s ease-in-out 2}
+.science-animation.is-playing .decay-dot{animation:al-beta-step 2.2s ease-in-out forwards}
+.science-animation.is-playing .decay-gamma-dot{animation:al-gamma-step 1.5s ease-in-out 2.2s forwards}
+@keyframes classical-bounce{0%{transform:translateX(0)}42%{transform:translateX(205px)}58%{transform:translateX(205px)}100%{transform:translateX(0)}}
+@keyframes quantum-transmit{0%{transform:translateX(0);opacity:1}35%{transform:translateX(235px);opacity:1}65%{transform:translateX(365px);opacity:.55}100%{transform:translateX(520px);opacity:.25}}
+@keyframes probability-pulse{0%,100%{opacity:.55}50%{opacity:1;filter:drop-shadow(0 0 8px #79d9e8)}}
+@keyframes al-beta-step{0%{transform:translate(0,0)}75%{transform:translate(275px,-90px)}100%{transform:translate(275px,-90px)}}
+@keyframes al-gamma-step{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:1;transform:translateY(90px)}}
