@@ -110,17 +110,38 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
 })();
 
 
-/* Week 1 science animation controls. All visuals are explanatory schematics. */
+/* Week 1 science animation controls. Use transform animations for reliable SVG motion. */
 (function setupScienceAnimations(){
  document.querySelectorAll('.science-animation').forEach(widget=>{
   const type=widget.dataset.animation,readout=widget.querySelector('.animation-readout'),play=widget.querySelector('[data-play]'),reset=widget.querySelector('[data-reset]');
   let timer=null;
-  function stop(){widget.classList.remove('is-playing');if(timer){clearTimeout(timer);timer=null;}if(play)play.textContent=type==='spallation'?'Play collision':type==='decay'?'Play decay':'Play';}
-  function run(){stop();void widget.offsetWidth;widget.classList.add('is-playing');if(play)play.textContent='Replay';if(type==='tunnel')readout.textContent='The nucleus approaches the barrier, then the schematic tunnelling path crosses the classically forbidden region.';if(type==='spallation')readout.textContent='Collision! The target fragments into lighter nuclei. The exact products depend on the reaction channel.';if(type==='decay')readout.textContent='β⁻ decay populates excited magnesium-26, followed by emission of a 1809 keV gamma ray.';timer=setTimeout(()=>{widget.classList.remove('is-playing');if(play)play.textContent='Replay';},type==='spallation'?1500:3200);}
+  function stop(){
+   widget.classList.remove('is-playing');
+   if(timer){clearTimeout(timer);timer=null;}
+   if(play)play.textContent=type==='tunnel'?'Play comparison':type==='spallation'?'Play collision':type==='decay'?'Play decay':'Play';
+  }
+  function run(){
+   stop();void widget.offsetWidth;widget.classList.add('is-playing');
+   if(play)play.textContent='Replay';
+   if(type==='tunnel')readout.textContent='Classical particle: it reaches the turning point and bounces back. Quantum probability density: it decreases through the barrier, with a small transmitted tail beyond it.';
+   if(type==='spallation')readout.textContent='Collision! The target fragments into lighter nuclei. The exact products depend on the reaction channel.';
+   if(type==='decay')readout.textContent='Step 1: β⁻ decay moves the marker from aluminium-26 to excited magnesium-26. Step 2: the 1809 keV gamma transition takes it to the ground state.';
+   timer=setTimeout(()=>{widget.classList.remove('is-playing');if(play)play.textContent='Replay';},type==='tunnel'?5000:type==='spallation'?1800:4200);
+  }
   if(play)play.addEventListener('click',run);
-  if(reset)reset.addEventListener('click',()=>{stop();if(readout)readout.textContent=type==='tunnel'?'The incoming nucleus approaches the repulsive barrier.':type==='spallation'?'A high-energy particle travels toward the target nucleus.':'Start: radioactive aluminium-26 ground state.';});
+  if(reset)reset.addEventListener('click',()=>{
+   stop();
+   if(readout)readout.textContent=type==='tunnel'?'Classical: the particle reflects at its turning point. Quantum: the probability density penetrates the barrier and leaves a small transmitted tail.':type==='spallation'?'A high-energy particle travels toward the target nucleus.':'Start: radioactive aluminium-26 ground state.';
+  });
   const energy=widget.querySelector('[data-energy]');
-  if(energy)energy.addEventListener('input',()=>{const e=Number(energy.value);const particle=widget.querySelector('.tunnel-particle');particle.setAttribute('cy',180-e*1.0);readout.textContent='Illustrative particle energy: '+e+'% of the barrier height. Tunnelling probability depends on the full barrier shape and particle energy.';});
+  if(energy)energy.addEventListener('input',()=>{
+   const e=Number(energy.value),line=widget.querySelectorAll('.energy-line');
+   // Slider changes the illustrative energy level in both comparison panels.
+   const yTop=150-(e-55)*.55,yBottom=292-(e-55)*.55;
+   if(line[0])line[0].setAttribute('d','M48 '+yTop+' H710');
+   if(line[1])line[1].setAttribute('d','M48 '+yBottom+' H710');
+   readout.textContent='Illustrative energy setting: '+e+'%. The classical particle still reflects if E is below the barrier; the quantum transmitted probability increases as the energy approaches the barrier height.';
+  });
   const aperture=widget.querySelector('[data-aperture]');
   if(aperture){
    const profileOne=widget.querySelector('.psf-one'),profileTwo=widget.querySelector('.psf-two'),resolutionReadout=widget.querySelector('[data-resolution-readout]');
@@ -128,14 +149,9 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
     const d=Number(aperture.value),scale=1.85-(d/100)*1.45;
     profileOne.setAttribute('transform','translate(400 0) scale('+scale+' 1) translate(-400 0)');
     profileTwo.setAttribute('transform','translate(475 0) scale('+scale+' 1) translate(-400 0)');
-    resolutionReadout.textContent=d<35
-      ?'Small aperture: each star produces a broad diffraction profile. The peaks overlap strongly, so separating the two stars is difficult.'
-      :d<70
-      ?'Intermediate aperture: the profiles are narrower and the two intensity peaks become easier to identify.'
-      :'Large aperture: the profiles are narrow and the two peaks are more distinct. At fixed wavelength, θ = 1.22 λ / d decreases as d increases.';
+    resolutionReadout.textContent=d<35?'Small aperture: each star produces a broad diffraction profile. The peaks overlap strongly, so separating the two stars is difficult.':d<70?'Intermediate aperture: the profiles are narrower and the two intensity peaks become easier to identify.':'Large aperture: the profiles are narrow and the two peaks are more distinct. At fixed wavelength, θ = 1.22 λ / d decreases as d increases.';
    };
-   aperture.addEventListener('input',updateResolution);
-   updateResolution();
+   aperture.addEventListener('input',updateResolution);updateResolution();
   }
  });
 })();
