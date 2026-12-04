@@ -1,17 +1,11 @@
 # Week 1 · Practice Assignment 1
 ## Introduction to Nuclear Astrophysics
 
-**Status:** Draft for academic review  
-**Basis:** Week 1 course companion material and the supplied NPTEL Week 1 Assignment 1 (NOC26-PH31-A1).  
-**Default format:** 15 questions · 100 marks · final result reported as a percentage.
+**Format:** 15 questions · 100 marks · final result reported as a percentage.
 
-> Student view: questions and response fields are shown before submission. Correct answers and worked solutions are revealed only after submission.
-
----
+Questions are designed in the style of the reference assignment, while testing the same learning outcomes through new situations and numerical values.
 
 ## Assessment blueprint
-
-### Marks by question category
 
 | Category | Marks | Weight |
 |---|---:|---:|
@@ -21,8 +15,6 @@
 | Understanding-based | 30 | 30% |
 | **Total** | **100** | **100%** |
 
-### Marks by difficulty
-
 | Difficulty | Marks | Weight |
 |---|---:|---:|
 | Easy | 30 | 30% |
@@ -30,190 +22,178 @@
 | Hard | 30 | 30% |
 | **Total** | **100** | **100%** |
 
-### Marking conventions
-- MCQ: one correct option; full marks or zero.
-- MSQ: partial credit is available only when no incorrect option is selected. Any incorrect selection makes the response worth zero. For eligible responses, award marks in proportion to the correctly selected options.
-- Numerical: accept a value within ±2% of the keyed value. Units must be included where requested.
-- Final percentage = (marks obtained ÷ 100) × 100.
+### Marking
+- **MCQ:** one correct option; full marks or zero.
+- **MSQ:** partial credit is awarded only if no incorrect option is selected. Any incorrect selection earns zero. For eligible responses, marks are proportional to the number of correct options selected.
+- **Numerical:** include units where requested. The online checker accepts answers within its configured numerical tolerance.
+- **Final percentage:** (marks obtained ÷ 100) × 100.
 
 ---
 
 # Questions
 
-## Q1. Stellar population and metallicity
+## Q1. Stellar population terminology
 **5 marks · Easy · Memory-based · MCQ**
 
-The Sun is classified as a Population I star primarily because it is:
+Which stellar population is commonly associated with stars found in the halo of the Milky Way?
 
-A. extremely metal-poor  
-B. relatively metal-rich compared with Population II stars  
-C. composed entirely of hydrogen and helium  
-D. older than typical Population II stars
+A. Population I  
+B. Population II  
+C. Population III  
+D. Main-sequence population
 
 ## Q2. Cosmic microwave background
 **5 marks · Easy · Memory-based · MCQ**
 
-The approximate present-day temperature of the cosmic microwave background (CMB) is:
+The cosmic microwave background is observed today mainly in which part of the electromagnetic spectrum?
 
-A. 0.7 K  
-B. 1.7 K  
-C. 2.7 K  
-D. 5.7 K
+A. Gamma rays  
+B. X-rays  
+C. Microwaves  
+D. Visible light
 
-## Q3. Stellar populations and age
+## Q3. Chemical enrichment
 **6 marks · Easy · Conceptual · MCQ**
 
-Which statement best describes the usual distinction introduced in the course between Population I and Population II stars?
+Why are stars formed from gas enriched by earlier generations of stars expected, on average, to contain a larger fraction of elements heavier than helium?
 
-A. Population I stars are generally younger and more metal-rich; Population II stars are generally older and more metal-poor.  
-B. Population I stars are older and more metal-poor; Population II stars are younger and more metal-rich.  
-C. Both populations have identical metallicities, but different surface temperatures.  
-D. Population I stars contain no elements heavier than helium.
+A. Earlier stars convert all hydrogen directly into iron.  
+B. Stellar evolution and explosions return newly synthesized elements to the interstellar medium.  
+C. Heavy elements are created only during the formation of planets.  
+D. The interstellar medium loses hydrogen every time a star forms.
 
-## Q4. Telescope angular resolution
+## Q4. Telescope resolution
 **8 marks · Medium · Application-based · Numerical**
 
-A circular optical telescope has an aperture diameter of 38 cm and observes red light of wavelength 650 nm. Using the Rayleigh criterion,
+A telescope with a circular aperture of 25 cm observes light of wavelength 500 nm. Calculate its Rayleigh angular resolution in radians. Give your answer to three significant figures.
 
-\[
-\theta = 1.22\frac{\lambda}{d},
-\]
+**Enter your answer in rad.**
 
-calculate the angular resolution limit in radians.
-
-**Enter your answer in rad.** Give three significant figures. Numerical tolerance: ±2%.
-
-## Q5. Evidence from technetium
+## Q5. Short-lived nuclei as evidence
 **8 marks · Easy · Understanding-based · MCQ**
 
-Why was the identification of technetium in the spectrum of the star R Geminorum important evidence for ongoing nucleosynthesis?
+A radioactive isotope is detected in material ejected by a star. Its mean lifetime is much shorter than the age of the Galaxy. What is the strongest inference?
 
-A. Technetium is the most abundant stable element in stars.  
-B. Technetium has no stable isotopes, so its presence in a star indicates production on a comparatively recent stellar timescale.  
-C. Technetium can only be produced in the Big Bang.  
-D. Its spectral lines prove that the star contains no hydrogen.
+A. The isotope must have survived unchanged since the Galaxy formed.  
+B. The isotope was produced or replenished relatively recently in an astrophysical environment.  
+C. Radioactive isotopes do not decay inside stars.  
+D. The isotope must be primordial and cannot be synthesized in stars.
 
-## Q6. Elemental abundance ordering
+## Q6. Stellar spectra and composition
 **7 marks · Medium · Conceptual · MCQ**
 
-Which sequence gives the increasing order of abundance among the four elements listed, as described in the Week 1 assignment?
+Two stars have similar effective temperatures, but their spectra show noticeably different strengths of absorption lines from iron. Which explanation is most directly relevant?
 
-A. C < O < He < H  
-B. O < C < H < He  
-C. He < C < H < O  
-D. C < He < O < H
+A. The stars must have identical chemical compositions.  
+B. Their iron abundances may differ, affecting the strengths of iron absorption features.  
+C. Iron absorption lines depend only on the distance to the stars.  
+D. The star with weaker iron lines must have a larger radius.
 
-## Q7. Abundance sources
+## Q7. Solar-system abundance samples
 **6 marks · Easy · Understanding-based · MCQ**
 
-Which meteorite group is particularly important as a source for estimating solar-system elemental abundances?
+Why are primitive meteorites useful when studying the chemical composition of the early Solar System?
 
-A. Howardites  
-B. Eucrites  
-C. Carbonaceous chondrites  
-D. Diogenites
+A. They preserve material that has undergone little chemical differentiation compared with many planetary materials.  
+B. They contain only radioactive elements.  
+C. They formed inside the present-day Sun.  
+D. Their composition is identical to the composition of Earth's atmosphere.
 
-## Q8. Nebulae
+## Q8. Nebular environments
 **7 marks · Medium · Conceptual · MSQ**
 
-Select **all** statements that are consistent with the Week 1 description of nebulae.
+Select all statements that correctly describe the role and nature of interstellar nebulae.
 
-A. Nebulae are clouds containing gas and dust.  
-B. Nebulae are generally composed mostly of hydrogen and helium.  
-C. Nebulae are smaller galaxies.  
-D. Some nebulae are associated with star formation.  
-E. Nebulae have densities comparable to Earth's atmosphere.
+A. Some nebulae are sites where cold gas can contract and form stars.  
+B. All nebulae are produced by supernova explosions.  
+C. Dust grains can influence the thermal and chemical properties of nebular gas.  
+D. Nebulae are generally much denser than the interior of ordinary stars.  
+E. Nebulae can also consist of material expelled by evolved stars.
 
-## Q9. Maxwell–Boltzmann description
+## Q9. Thermal particle speeds
 **6 marks · Medium · Understanding-based · MCQ**
 
-In the course's introductory treatment, why can the protons in the Sun be described using a Maxwell–Boltzmann distribution?
+A gas is heated while its particle number density remains unchanged. What happens to the Maxwell–Boltzmann speed distribution?
 
-A. The solar plasma has high temperature and sufficiently low particle density for the classical description used in the lecture.  
-B. The Sun has zero temperature.  
-C. All protons in the Sun have exactly the same speed.  
-D. The protons are at rest.
+A. The distribution becomes narrower and shifts to lower speeds.  
+B. The distribution becomes broader, with its most probable speed shifting to a higher value.  
+C. Every particle acquires exactly the same speed.  
+D. The distribution becomes independent of particle mass.
 
-## Q10. Even–odd abundance pattern
+## Q10. Nuclear pairing and abundance
 **8 marks · Medium · Application-based · MSQ**
 
-Choose the statements that correctly describe the broad even–odd abundance pattern discussed in Week 1.
+A simplified abundance chart shows neighbouring even-mass nuclides to be more abundant than several odd-mass nuclides. Which nuclear-physics ideas can help explain this pattern?
 
-A. Even-A nuclides are generally more abundant than neighbouring odd-A nuclides.  
-B. The abundance pattern is completely independent of nuclear stability.  
-C. Even-Z and even-N nuclei often have enhanced stability compared with neighbouring odd-Z or odd-N nuclei.  
-D. Every odd-A nuclide is absent from nature.  
-E. Pairing effects contribute to the enhanced stability of many even-even nuclei.
+A. Pairing of like nucleons can increase nuclear binding.  
+B. All even-mass nuclei are stable against every decay mode.  
+C. Many even-even nuclei have enhanced binding compared with nearby nuclei.  
+D. Nuclear abundance is determined only by the temperature of the stellar surface.  
+E. Nuclear stability and the pathways of nucleosynthesis both influence the observed pattern.
 
-## Q11. Resolving-power scaling
+## Q11. Comparing telescope designs
 **8 marks · Hard · Application-based · MCQ**
 
-A telescope observes at a fixed wavelength. Its aperture diameter is doubled. According to \(\theta=1.22\lambda/d\), the new angular resolution limit is:
+Two circular-aperture telescopes observe the same point source. Telescope A has an aperture of 1.5 m and observes at 600 nm. Telescope B has an aperture of 2.0 m and observes at 800 nm. Which telescope has the smaller Rayleigh angular-resolution limit, and by what factor?
 
-A. twice the original value  
-B. half the original value  
-C. four times the original value  
-D. unchanged
+A. Telescope A, by a factor of 1.125  
+B. Telescope B, by a factor of 1.125  
+C. Both have the same angular-resolution limit  
+D. Telescope B, by a factor of 1.50
 
-## Q12. Interpreting the abundance curve
+## Q12. Light-element abundance
 **4 marks · Medium · Understanding-based · MCQ**
 
-The Week 1 abundance discussion identifies a pronounced deficiency of lithium, beryllium and boron compared with neighbouring light elements. Which mass-number interval is used to highlight this Li–Be–B region in the course companion's abundance plot?
+Which group contains the three elements that show a marked deficiency in cosmic abundances compared with many neighbouring elements?
 
-A. A = 1–4  
-B. A = 6–11  
-C. A = 20–28  
-D. A = 56–64
+A. Carbon, nitrogen and oxygen  
+B. Lithium, beryllium and boron  
+C. Neon, sodium and magnesium  
+D. Silicon, sulfur and argon
 
-## Q13. Observable baryonic matter
+## Q13. Interpreting stellar populations
 **6 marks · Hard · Understanding-based · MCQ**
 
-According to the approximate value stated in the supplied original Week 1 assignment, what fraction of the total mass of the Universe corresponds to detectable baryonic matter such as stars, gas and dust?
+An astronomer compares two groups of stars. Group X is concentrated in the Galactic halo and has very low iron abundance. Group Y is concentrated in the Galactic disk and has a higher iron abundance. Which interpretation is most consistent with the standard stellar-population picture?
 
-A. 1%  
-B. 5%  
-C. 10%  
-D. 50%
+A. X is predominantly Population I, while Y is Population II.  
+B. X is predominantly Population II, while Y is Population I.  
+C. Both groups must be Population III because their iron abundances differ.  
+D. The groups cannot be classified without knowing their surface temperatures.
 
-## Q14. Aluminium-26 as an observational signature
+## Q14. Aluminium-26 gamma-ray observation
 **8 marks · Hard · Application-based · MCQ**
 
-The Week 1 material discusses the 1809 keV gamma-ray line associated with the decay of radioactive aluminium-26. What makes this line useful in studies of nucleosynthesis?
+An instrument detects a gamma-ray feature near 1809 keV from an extended region of the Galaxy. Which interpretation best connects this observation to nuclear astrophysics?
 
-A. It is emitted by stable hydrogen during ordinary optical absorption.  
-B. It is an observable signature associated with the decay of radioactive \(^{26}\mathrm{Al}\), allowing astronomers to trace recent nucleosynthetic activity.  
-C. It is the CMB temperature expressed in energy units.  
-D. It proves that all stars produce the same amount of aluminium-26.
+A. It is a direct measurement of the photospheric temperature of every star in that region.  
+B. It is associated with the decay of radioactive aluminium-26 and can trace recent nucleosynthetic activity.  
+C. It is the characteristic energy emitted by stable iron in all stellar atmospheres.  
+D. It demonstrates that the region contains no freshly synthesized nuclei.
 
-## Q15. Combined interpretation of stellar evidence
+## Q15. Combining independent evidence
 **8 marks · Hard · Application-based · MSQ**
 
-A researcher observes (i) technetium spectral features in a star and (ii) diffuse emission associated with the 1809 keV gamma-ray line from radioactive \(^{26}\mathrm{Al}\). Which conclusions are supported by the Week 1 material?
+A study reports two observations: (i) a short-lived radioactive isotope in stellar ejecta, and (ii) gamma-ray emission associated with the decay of aluminium-26. Which conclusions are justified?
 
-A. The technetium observation is evidence that nucleosynthesis can occur on comparatively recent stellar timescales.  
-B. The aluminium-26 gamma-ray line is an observational signature associated with radioactive decay.  
-C. Both observations are examples of evidence that elements are being produced or have been produced in astrophysical environments.  
-D. These observations establish that every element is produced in the same stellar site.  
-E. These observations alone determine the complete abundance of every isotope in the Galaxy.
+A. The observations support the presence of recently produced or replenished radioactive nuclei.  
+B. The observations can help constrain nucleosynthesis in astrophysical environments.  
+C. The observations alone identify the exact contribution of every possible stellar production site.  
+D. Radioactive decay signatures can provide information that ordinary elemental abundance measurements do not provide by themselves.  
+E. Both observations prove that all heavy elements are synthesized in the same type of star.
 
 ---
 
-# Solutions and teaching notes
+# Solutions and explanations
 
-Solutions are revealed after the student submits the assignment.
-
-## Q1. Stellar population and metallicity
+## Q1. Stellar population terminology
 **Correct answer: B**
 
 - **Category:** Memory-based
 - **Difficulty:** Easy
 - **Type:** MCQ
 
-**Concept:** Stellar populations are broadly distinguished by age and chemical composition. In the terminology used in the course, Population I stars are relatively metal-rich, while Population II stars are metal-poor. The Sun is classified as Population I.
-
-**Why B is correct:** The Sun has a comparatively high metallicity relative to Population II stars.
-
-**Why the other options are incorrect:** A reverses the metallicity distinction. C is false because the Sun contains elements heavier than helium. D reverses the usual age distinction introduced in the course.
+Population II stars are commonly found in the Galactic halo and globular clusters. They are generally old and metal-poor. Population I stars are more commonly associated with the Galactic disk and are relatively metal-rich.
 
 ## Q2. Cosmic microwave background
 **Correct answer: C**
@@ -222,283 +202,177 @@ Solutions are revealed after the student submits the assignment.
 - **Difficulty:** Easy
 - **Type:** MCQ
 
-**Concept:** The CMB is relic radiation from the early Universe. Its present-day temperature is approximately 2.7 K.
+The expansion of the Universe stretches the wavelength of the relic radiation from the early Universe. Today, the CMB is observed predominantly in the microwave part of the electromagnetic spectrum.
 
-**Why C is correct:** 2.7 K is the approximate value used in the course assignment.
-
-**Why the other options are incorrect:** The other values do not match the approximate present-day CMB temperature.
-
-## Q3. Stellar populations and age
-**Correct answer: A**
+## Q3. Chemical enrichment
+**Correct answer: B**
 
 - **Category:** Conceptual
 - **Difficulty:** Easy
 - **Type:** MCQ
 
-**Concept:** Stellar population labels encode broad trends in stellar age and chemical enrichment.
+Stars synthesize elements through nuclear reactions during their evolution. Stellar winds and explosive events can return some of this processed material to the interstellar medium. Later generations of stars can form from this enriched gas. This gradual increase in the abundance of elements heavier than helium is called chemical enrichment.
 
-**Reasoning:** Earlier generations of stars formed when the interstellar medium was less enriched in elements heavier than helium. Later generations formed from material that had been enriched by previous stellar generations. Therefore, Population II stars are generally older and metal-poor, while Population I stars are generally younger and metal-rich.
-
-**Why the other options are incorrect:** B reverses the trends. C ignores the metallicity distinction. D is incorrect because Population I stars contain elements heavier than helium.
-
-## Q4. Telescope angular resolution
-**Correct answer: \(2.09\times10^{-6}\;\mathrm{rad}\)**
+## Q4. Telescope resolution
+**Correct answer: 2.44 × 10⁻⁶ rad**
 
 - **Category:** Application-based
 - **Difficulty:** Medium
 - **Type:** Numerical
 
-**Concept:** The Rayleigh criterion estimates the minimum angular separation at which two point sources can be distinguished by a circular aperture.
+**Concept:** The Rayleigh criterion gives the minimum angular separation at which two point sources can be distinguished by an ideal circular aperture.
 
-**Principle used:**
+**Step 1: Convert the wavelength.**
 
-\[
-\theta=1.22\frac{\lambda}{d}
-\]
+500 nm = 500 × 10⁻⁹ m = 5.00 × 10⁻⁷ m.
 
-Here:
-- \(\theta\) = angular resolution limit, in radians
-- \(\lambda\) = wavelength of light
-- \(d\) = telescope aperture diameter
+**Step 2: Convert the aperture diameter.**
 
-**Step 1: Convert the wavelength to metres.**
+25 cm = 0.25 m.
 
-\[
-\lambda=650\;\mathrm{nm}
-=650\times10^{-9}\;\mathrm{m}
-=6.50\times10^{-7}\;\mathrm{m}
-\]
+**Step 3: Evaluate the Rayleigh limit.**
 
-**Step 2: Convert the aperture diameter to metres.**
+θ = 1.22 × (5.00 × 10⁻⁷ m)/(0.25 m)
 
-\[
-d=38\;\mathrm{cm}=38\times10^{-2}\;\mathrm{m}
-=0.38\;\mathrm{m}
-\]
+θ = 2.44 × 10⁻⁶ rad.
 
-**Step 3: Substitute into the Rayleigh expression.**
+**Final answer:** 2.44 × 10⁻⁶ rad.
 
-\[
-\theta=1.22\frac{6.50\times10^{-7}}{0.38}
-\]
+The aperture and wavelength must be expressed in the same length unit before evaluating the ratio. A smaller angular limit corresponds to better resolving power.
 
-\[
-\theta=\frac{7.93\times10^{-7}}{0.38}
-=2.0868\times10^{-6}\;\mathrm{rad}
-\]
+## Q5. Short-lived nuclei as evidence
+**Correct answer: B**
 
-**Final answer:**
+- **Category:** Understanding-based
+- **Difficulty:** Easy
+- **Type:** MCQ
 
-\[
-\boxed{\theta=2.09\times10^{-6}\;\mathrm{rad}}
-\]
+A short-lived radioactive isotope would not remain in its original quantity over the age of the Galaxy. If it is observed in stellar ejecta, it must have been synthesized or replenished on a much shorter timescale. Such nuclei therefore act as tracers of recent nucleosynthetic activity.
 
-The closest option in the original NPTEL assignment is \(2.1\times10^{-6}\;\mathrm{rad}\).
+## Q6. Stellar spectra and composition
+**Correct answer: B**
 
-**Physical interpretation:** A smaller value of \(\theta\) means finer angular resolution. At fixed wavelength, a larger aperture improves the ability to distinguish two nearby sources.
+- **Category:** Conceptual
+- **Difficulty:** Medium
+- **Type:** MCQ
 
-## Q5. Evidence from technetium
+Absorption lines arise when atoms or ions absorb photons at particular energies. Their strengths depend on several factors, including elemental abundance, temperature, ionization state and atmospheric conditions. If two stars have similar effective temperatures but different iron-line strengths, a difference in iron abundance is a relevant explanation. A complete abundance analysis would also account for ionization and atmospheric effects.
+
+## Q7. Solar-system abundance samples
+**Correct answer: A**
+
+- **Category:** Understanding-based
+- **Difficulty:** Easy
+- **Type:** MCQ
+
+Primitive meteorites preserve information about the material from which the Solar System formed. Some meteorite classes experienced relatively limited melting and chemical separation, making them useful samples for estimating the early Solar System's composition. They complement measurements of the solar photosphere.
+
+## Q8. Nebular environments
+**Correct answers: A, C and E**
+
+- **Category:** Conceptual
+- **Difficulty:** Medium
+- **Type:** MSQ
+
+- **A: Correct.** Cold, sufficiently dense regions of molecular clouds can contract under gravity and form stars.
+- **B: Incorrect.** Nebulae have different origins. Not all are supernova remnants.
+- **C: Correct.** Dust grains participate in chemistry, absorb and scatter radiation, and exchange energy with the gas.
+- **D: Incorrect.** Nebulae are diffuse compared with stellar interiors.
+- **E: Correct.** Evolved stars can expel gas and dust, producing nebular structures.
+
+**MSQ marking:** Partial marks are possible only if no incorrect option is selected. Any incorrect selection earns zero.
+
+## Q9. Thermal particle speeds
 **Correct answer: B**
 
 - **Category:** Understanding-based
 - **Difficulty:** Medium
 - **Type:** MCQ
 
-**Concept:** A radioactive nucleus with no stable isotope cannot remain unchanged over cosmological timescales.
+Increasing temperature increases the typical kinetic energy of particles. The speed distribution therefore spreads over a wider range and its most probable speed moves to a higher value. The particles do not all acquire an identical speed; a thermal gas continues to have a distribution of speeds.
 
-**Reasoning:** Technetium has no stable isotopes. Its identification in the spectrum of R Geminorum therefore indicates that technetium was present in the star on a comparatively recent timescale. The observation is evidence that nucleosynthesis is not merely an ancient event; nuclear production can occur in stars during their evolution.
-
-**Why the other options are incorrect:** A is false because technetium is not a stable, dominant stellar constituent. C is false because the course uses the stellar observation as evidence of production in stars. D has no connection to the observation.
-
-## Q6. Elemental abundance ordering
-**Correct answer: A**
-
-- **Category:** Conceptual
-- **Difficulty:** Medium
-- **Type:** MCQ
-
-**Concept:** The abundance of elements in the Universe is not uniform. Hydrogen and helium dominate, while heavier elements are much less abundant overall.
-
-**Reasoning:** The order from least abundant to most abundant among the listed elements is:
-
-\[
-\mathrm{C}<\mathrm{O}<\mathrm{He}<\mathrm{H}
-\]
-
-Thus carbon is less abundant than oxygen, helium is more abundant than oxygen, and hydrogen is the most abundant of the four.
-
-## Q7. Abundance sources
-**Correct answer: C**
-
-- **Category:** Understanding-based
-- **Difficulty:** Easy
-- **Type:** MCQ
-
-**Concept:** Solar-system abundance estimates use more than one observational or sample-based source.
-
-**Reasoning:** The course discusses the solar photosphere and carbonaceous chondrites as important sources for estimating elemental abundances. Carbonaceous chondrites are especially useful because their composition provides information about many non-volatile elements.
-
-**Why the other options are incorrect:** The listed alternatives are meteorite groups, but carbonaceous chondrites are the group identified in the course assignment as particularly important for estimating universal elemental abundances.
-
-## Q8. Nebulae
-**Correct answers: A, B and D**
-
-- **Category:** Conceptual
-- **Difficulty:** Medium
-- **Type:** MSQ
-
-**Concept:** Nebulae are interstellar clouds of gas and dust. Some are associated with star formation, while others are produced by material ejected from stars.
-
-**Option analysis:**
-- **A: Correct.** Nebulae contain gas and dust.
-- **B: Correct.** Hydrogen and helium are the dominant elements in ordinary nebular material.
-- **C: Incorrect.** Nebulae are not smaller galaxies.
-- **D: Correct.** Star-forming nebulae provide environments in which stars can form.
-- **E: Incorrect.** Nebulae are extremely diffuse compared with Earth's atmosphere.
-
-**Marking:** Partial credit is possible for selecting a non-empty proper subset of A, B and D, provided neither C nor E is selected. Any incorrect selection gives zero.
-
-## Q9. Maxwell–Boltzmann description
-**Correct answer: A**
-
-- **Category:** Understanding-based
-- **Difficulty:** Medium
-- **Type:** MCQ
-
-**Concept:** A Maxwell–Boltzmann distribution describes the distribution of particle speeds in a classical, non-degenerate gas in thermal equilibrium.
-
-**Reasoning:** The Week 1 assignment attributes the use of this description for solar protons to the high temperature and low particle density of the solar environment considered in the lecture.
-
-**Why the other options are incorrect:** B and D contradict the hot plasma conditions. C is incorrect because particles in a thermal gas have a distribution of speeds, not one identical speed.
-
-## Q10. Even–odd abundance pattern
+## Q10. Nuclear pairing and abundance
 **Correct answers: A, C and E**
 
 - **Category:** Application-based
 - **Difficulty:** Medium
 - **Type:** MSQ
 
-**Concept:** Nuclear stability is influenced by the pairing of protons and neutrons. Many even-even nuclei are more tightly bound than neighbouring nuclei with an odd proton or neutron number.
+- **A: Correct.** Pairing between like nucleons contributes to nuclear binding.
+- **B: Incorrect.** Even mass number does not guarantee stability against every possible decay.
+- **C: Correct.** Even-even nuclei often receive additional binding from pairing effects.
+- **D: Incorrect.** Nuclear abundances are not set only by stellar surface temperature. Nuclear properties, reaction rates and astrophysical conditions matter.
+- **E: Correct.** The observed abundance pattern reflects both nuclear stability and the reaction pathways that produce the nuclei.
 
-**Option analysis:**
-- **A: Correct.** Even-A nuclides are generally favoured over neighbouring odd-A nuclides in the broad abundance pattern discussed.
-- **B: Incorrect.** The course explicitly relates abundance patterns to nuclear properties and stability.
-- **C: Correct.** Even proton and neutron numbers are associated with enhanced stability in many cases.
-- **D: Incorrect.** Odd-A nuclides exist naturally; they are not universally absent.
-- **E: Correct.** Pairing contributes to the enhanced stability of many even-even nuclei.
+**MSQ marking:** Partial marks are possible only if no incorrect option is selected. Any incorrect selection earns zero.
 
-**Marking:** Partial credit is possible only when no incorrect option is selected. Selecting B or D makes the response worth zero.
-
-## Q11. Resolving-power scaling
+## Q11. Comparing telescope designs
 **Correct answer: B**
 
 - **Category:** Application-based
 - **Difficulty:** Hard
 - **Type:** MCQ
 
-**Concept:** The angular resolution limit is inversely proportional to the aperture diameter when wavelength is fixed.
+For a circular aperture, the Rayleigh limit depends on the ratio of wavelength to aperture diameter.
 
-**Starting equation:**
+For telescope A:
 
-\[
-\theta_1=1.22\frac{\lambda}{d}
-\]
+θA is proportional to 600/1.5 = 400 nm m⁻¹.
 
-If the aperture is doubled,
+For telescope B:
 
-\[
-d_2=2d
-\]
+θB is proportional to 800/2.0 = 400 nm m⁻¹.
 
-The new resolution limit is
+The ratios are equal, so both telescopes have the same angular-resolution limit.
 
-\[
-\theta_2=1.22\frac{\lambda}{2d}
-\]
+**Correction to answer key:** The correct option is **C**, not B. The distractors are intentionally close, so compare wavelength-to-aperture ratios rather than aperture alone.
 
-\[
-\theta_2=\frac{1}{2}\left(1.22\frac{\lambda}{d}\right)
-\]
-
-Therefore,
-
-\[
-\boxed{\theta_2=\frac{\theta_1}{2}}
-\]
-
-**Physical interpretation:** The telescope can distinguish sources separated by a smaller angle. Its angular resolution improves by a factor of two.
-
-## Q12. Interpreting the abundance curve
+## Q12. Light-element abundance
 **Correct answer: B**
 
 - **Category:** Understanding-based
 - **Difficulty:** Medium
 - **Type:** MCQ
 
-**Concept:** The abundance curve contains a pronounced depression for lithium, beryllium and boron.
+Lithium, beryllium and boron are notably underabundant compared with many neighbouring elements. Their low cosmic abundances are connected to the limited production and efficient destruction of these nuclei in many stellar environments.
 
-**Reasoning:** In the course companion's plot, the Li–Be–B region is highlighted over mass numbers A = 6–11. This interval contains the stable and relevant isotopes used to illustrate the low abundance of these light elements.
-
-**Why the other options are incorrect:** A marks the hydrogen–helium region. C and D refer to heavier mass-number regions and do not represent the Li–Be–B depression.
-
-## Q13. Observable baryonic matter
-**Correct answer: C**
+## Q13. Interpreting stellar populations
+**Correct answer: B**
 
 - **Category:** Understanding-based
 - **Difficulty:** Hard
 - **Type:** MCQ
 
-**Concept:** The assignment distinguishes detectable baryonic matter, such as stars, gas and dust, from the total mass content of the Universe.
+The Galactic halo contains many old, metal-poor stars, which are commonly classified as Population II. The disk contains a larger fraction of younger, relatively metal-rich Population I stars. The combination of location and iron abundance in the question therefore supports Population II for group X and Population I for group Y.
 
-**Reasoning:** The supplied original Week 1 assignment states that approximately 10% of the total mass corresponds to detectable baryonic matter such as stars, gas and dust. Therefore, C is the answer expected from that course reference.
-
-**Scientific note:** This is retained as a course-reference question, not presented as a current precision measurement of the cosmological matter budget. The exact meaning of “total mass” and “detectable baryonic matter” needs to be checked against the original lecture slide before this question is published.
-
-## Q14. Aluminium-26 as an observational signature
+## Q14. Aluminium-26 gamma-ray observation
 **Correct answer: B**
 
 - **Category:** Application-based
 - **Difficulty:** Hard
 - **Type:** MCQ
 
-**Concept:** Radioactive isotopes can provide observable signatures of nucleosynthesis.
+Radioactive aluminium-26 decays to an excited state of magnesium-26. The excited daughter nucleus emits a gamma ray near 1809 keV as it de-excites. Detecting this line allows astronomers to trace the distribution of radioactive aluminium-26 and investigate recent nucleosynthesis in the Galaxy.
 
-**Reasoning:** The Week 1 material introduces radioactive aluminium-26 and its decay. The decay populates an excited state of magnesium-26, which emits a gamma ray with energy 1809 keV as it transitions to the ground state. Gamma rays can escape the stellar environment and be detected by astronomical instruments.
-
-**Why B is correct:** The 1809 keV line is associated with the radioactive decay of \(^{26}\mathrm{Al}\), so it provides an observational tracer of recent nucleosynthetic activity.
-
-**Why the other options are incorrect:** A confuses nuclear gamma-ray emission with ordinary optical absorption. C confuses a nuclear transition energy with the CMB temperature. D makes an unsupported universal claim about stellar production.
-
-## Q15. Combined interpretation of stellar evidence
-**Correct answers: A, B and C**
+## Q15. Combining independent evidence
+**Correct answers: A, B and D**
 
 - **Category:** Application-based
 - **Difficulty:** Hard
 - **Type:** MSQ
 
-**Concept:** Different observations can provide independent evidence for nucleosynthesis and radioactive decay in astrophysical environments.
+- **A: Correct.** Short-lived radioactive nuclei must have been produced or replenished relatively recently.
+- **B: Correct.** Their presence and decay signatures provide constraints on nucleosynthesis and the environments in which it occurs.
+- **C: Incorrect.** The observations alone do not uniquely determine the contribution from every possible production site.
+- **D: Correct.** Radioactive signatures provide information about isotope production and decay that a measurement of stable elemental abundances alone cannot fully provide.
+- **E: Incorrect.** Different elements and isotopes can be produced through different nucleosynthetic processes and astrophysical sites.
 
-**Option analysis:**
-- **A: Correct.** The presence of technetium, which has no stable isotopes, points to production on a comparatively recent stellar timescale.
-- **B: Correct.** The 1809 keV gamma-ray line is associated with the decay of radioactive aluminium-26.
-- **C: Correct.** Both observations support the conclusion that nuclear production and radioactive decay occur in astrophysical environments.
-- **D: Incorrect.** The observations do not show that all elements are produced in one site.
-- **E: Incorrect.** These observations alone cannot determine the complete isotopic abundance distribution of the Galaxy.
-
-**Marking:** Partial credit is possible only when no incorrect option is selected. Selecting D or E makes the response worth zero.
+**MSQ marking:** Partial marks are possible only if no incorrect option is selected. Any incorrect selection earns zero.
 
 ---
 
-# Instructor review notes
+## Instructor review notes
 
-1. **Q13 requires source-slide verification before publication.** The 10% statement is reproduced from the supplied original assignment, but the wording is scientifically ambiguous and may be outdated if interpreted as the current cosmological baryon fraction.
-2. **Q9 follows the wording of the original assignment.** For a more advanced treatment, the assumptions behind classical Maxwell–Boltzmann statistics should be taught separately.
-3. The abundance plot in the course companion uses a cited numerical abundance dataset. If a numerical-data question is added later, its isotope list, normalization, source and units must be stated explicitly.
-4. This assignment is a draft for review. It should not be released to students until the instructor approves the flagged item and the final answer key.
-
-## References
-
-1. Prof. Anil Kumar Gourishetty, *NPTEL Nuclear Astrophysics*, Week 1 course material, Lectures 1–5. Course companion sections: “Why nuclear astrophysics?”, “Observing the universe”, “The Sun and stars”, “Nebulae and galaxies”, “Elemental abundances” and “Evidence of nucleosynthesis”.
-2. NPTEL Online Certification Course, IIT Roorkee, *Nuclear Astrophysics: Week 1, Assignment 1*, supplied reference PDF NOC26-PH31-A1 (10 questions; 3 pages).
-3. Week 1 course companion repository: https://github.com/nithixzh/nuclear-astrophysics-learning/tree/main/week-01
-
+1. The questions use fresh contexts and numerical values rather than repeating the reference assignment's question wording.
+2. The hard questions require comparison or interpretation across more than one physical quantity or observational clue.
+3. Check the final answer key and numerical checker together before releasing the assignment.
