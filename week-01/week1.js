@@ -146,9 +146,10 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
   if(aperture){
    const profileOne=widget.querySelector('.psf-one'),profileTwo=widget.querySelector('.psf-two'),resolutionReadout=widget.querySelector('[data-resolution-readout]');
    const updateResolution=()=>{
-    const d=Number(aperture.value),scale=1.85-(d/100)*1.45;
-    profileOne.setAttribute('transform','translate(400 0) scale('+scale+' 1) translate(-400 0)');
-    profileTwo.setAttribute('transform','translate(475 0) scale('+scale+' 1) translate(-400 0)');
+    const d=Number(aperture.value),scale=1.5-(d/100)*0.9;
+    // Narrow both smooth profiles as aperture grows, keeping their source positions fixed.
+    profileOne.setAttribute('transform','translate(420 0) scale('+scale+' 1) translate(-420 0)');
+    profileTwo.setAttribute('transform','translate(465 0) scale('+scale+' 1) translate(-465 0)');
     resolutionReadout.textContent=d<35?'Small aperture: each star produces a broad diffraction profile. The peaks overlap strongly, so separating the two stars is difficult.':d<70?'Intermediate aperture: the profiles are narrower and the two intensity peaks become easier to identify.':'Large aperture: the profiles are narrow and the two peaks are more distinct. At fixed wavelength, θ = 1.22 λ / d decreases as d increases.';
    };
    aperture.addEventListener('input',updateResolution);updateResolution();
