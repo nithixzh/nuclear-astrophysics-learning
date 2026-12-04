@@ -34,18 +34,33 @@
 <figcaption><strong>Physical meaning:</strong> z₁ and z₂ are the proton (charge) numbers of the two nuclei; r is the distance between their centres, measured in femtometres (fm). V(r) is the electrostatic repulsion energy.</figcaption>
 </figure>
 </div><p>Here, z₁ and z₂ are the nuclear charge numbers and r is the separation in femtometres. The available stellar energy is often below this barrier. Gamow's explanation was quantum-mechanical tunnelling: a particle can have a non-zero probability of passing through a barrier even when its energy is below the barrier height.</p><div class="science-animation" data-animation="tunnel">
-<div class="animation-heading"><strong>Watch: approaching the Coulomb barrier</strong><span>SCHEMATIC · NOT TO SCALE</span></div>
-<p>Move the projectile toward the target. Classically it cannot pass the barrier when its energy is below the barrier height; quantum tunnelling gives a non-zero transmission probability.</p>
-<svg viewBox="0 0 620 220" role="img" aria-label="Schematic Coulomb barrier with an incoming nucleus and a tunnelling path">
-<defs><linearGradient id="barrierFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f2c77b" stop-opacity=".38"/><stop offset="1" stop-color="#f2c77b" stop-opacity=".03"/></linearGradient></defs>
-<path d="M38 180 H590" class="anim-axis"/><path d="M210 180 C235 180 245 38 310 38 C375 38 385 180 410 180" class="barrier-line"/><path d="M210 180 C235 180 245 38 310 38 C375 38 385 180 410 180 L210 180Z" fill="url(#barrierFill)"/>
-<path d="M38 125 H580" class="energy-line"/><text x="45" y="115" class="anim-label">Particle energy (below barrier)</text><text x="310" y="24" text-anchor="middle" class="anim-label">Coulomb barrier</text>
-<circle class="tunnel-particle" cx="80" cy="125" r="10"/><path class="tunnel-path" d="M80 125 Q250 125 390 125" />
-<text x="500" y="202" class="anim-small">Separation →</text>
+<div class="animation-heading"><strong>Watch: classical reflection vs quantum tunnelling</strong><span>SCHEMATIC · NOT TO SCALE</span></div>
+<p>Press Play to compare two descriptions of a particle with energy below the Coulomb barrier.</p>
+<svg viewBox="0 0 760 360" role="img" aria-label="Classical particle approaches a Coulomb barrier and reflects; quantum probability density decays through the barrier and has a small transmitted part beyond it">
+<defs><linearGradient id="tunnelBarrier" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f2c77b" stop-opacity=".35"/><stop offset="1" stop-color="#f2c77b" stop-opacity=".04"/></linearGradient></defs>
+<text x="24" y="24" class="anim-label">1. CLASSICAL PICTURE</text>
+<path d="M48 150 H710" class="anim-axis"/><path d="M300 150 C320 150 332 55 380 55 C428 55 440 150 460 150 L300 150Z" fill="url(#tunnelBarrier)"/><path d="M300 150 C320 150 332 55 380 55 C428 55 440 150 460 150" class="barrier-line"/>
+<path d="M48 112 H710" class="energy-line"/><text x="52" y="102" class="anim-small">Particle energy E (below barrier height)</text>
+<path d="M300 112 V150" class="turning-line"/><text x="300" y="170" text-anchor="middle" class="anim-small">Classical turning point</text>
+<circle cx="85" cy="112" r="8" class="classical-particle"/>
+<path d="M85 112 H280" class="classical-incoming"/><path d="M280 112 L250 98 M280 112 L250 126" class="classical-incoming"/>
+<text x="500" y="139" class="anim-small">Barrier cannot be crossed</text>
+<text x="24" y="205" class="anim-label">2. QUANTUM PICTURE</text>
+<path d="M48 330 H710" class="anim-axis"/><path d="M300 330 C320 330 332 235 380 235 C428 235 440 330 460 330 L300 330Z" fill="url(#tunnelBarrier)"/><path d="M300 330 C320 330 332 235 380 235 C428 235 440 330 460 330" class="barrier-line"/>
+<path d="M48 292 H710" class="energy-line"/><text x="52" y="282" class="anim-small">Same energy E: classically forbidden inside barrier</text>
+<path d="M65 292 C120 250 170 334 225 292 S275 292 300 292 C330 292 350 305 380 314 S430 325 460 326 C510 326 550 319 600 326 S660 326 700 326" class="probability-curve"/>
+<text x="150" y="345" class="anim-small">Incoming probability density</text><text x="355" y="345" class="anim-small">Decays through barrier</text><text x="570" y="345" class="anim-small">Small transmitted part</text>
+<circle cx="65" cy="292" r="7" class="quantum-particle"/>
+<path d="M300 225 V335" class="turning-line"/>
 </svg>
-<div class="animation-controls"><button type="button" data-play>Play</button><button type="button" data-reset>Reset</button><label>Particle energy <input data-energy type="range" min="25" max="95" value="55"></label></div>
-<div class="animation-readout" aria-live="polite">The incoming nucleus approaches the repulsive barrier.</div>
-<details class="physics-note"><summary>Show physics</summary><p>The Coulomb potential between two nuclei is positive and rises as their separation decreases. Tunnelling is a quantum-mechanical effect: the wavefunction can extend through a classically forbidden region, giving a finite probability of transmission. This animation illustrates the idea, not a calculated transmission coefficient.</p></details>
+<div class="animation-controls"><button type="button" data-play>Play comparison</button><button type="button" data-reset>Reset</button><label>Particle energy <input data-energy type="range" min="25" max="85" value="55"></label></div>
+<div class="animation-readout" aria-live="polite">Classical: the particle reaches its turning point and reflects. Quantum: the probability density penetrates the barrier and leaves a small transmitted tail.</div>
+<details class="physics-note" open><summary>Show physics</summary>
+<p><strong>Classical picture:</strong> If the particle energy E is below the barrier height V(r), it cannot enter the classically forbidden region. It approaches the turning point, where V(r) = E, then reflects. There is no transmitted classical particle in this picture.</p>
+<p><strong>Quantum picture:</strong> A particle is described by a wavefunction. Inside a classically forbidden region, the wavefunction decreases rather than abruptly becoming zero. Its probability density, |ψ|², therefore becomes smaller through the barrier but can remain non-zero beyond it. That small transmitted component represents the possibility of tunnelling.</p>
+<p><strong>Read the lower curve:</strong> The horizontal direction is separation between the nuclei. The vertical height is a schematic representation of probability density, not the Coulomb potential. The curve falls inside the barrier and has a small tail on the far side. The actual transmission probability depends on the particle energy and the full barrier shape.</p>
+<p class="note">This is a conceptual teaching sketch, not a numerical solution of the Schrödinger equation. The lecture introduces the Coulomb barrier and Gamow tunnelling; this graphic makes the classical-versus-quantum contrast explicit.</p>
+</details>
 </div><p class="note">The lecturer distinguishes astronomy, the observation of the universe, from astrophysics, the physical explanation of those observations.</p></section>
 <section class="lesson-card topic-panel" data-topic="observations"><div class="source-tag">LECTURES 01–02 · OBSERVATIONAL ASTRONOMY</div><h2>2. How do we observe the universe?</h2><h3>Optical astronomy</h3><p>Telescopes collect and focus light. Prisms and gratings disperse light into spectra, whose analysis provides information about the chemical composition of emitting objects. The lecture introduces the resolving-power expression:</p><div class="formula-with-physics">
 <div class="equation">θ = 1.22 λ / d</div>
@@ -171,7 +186,7 @@
 <text x="480" y="42" text-anchor="middle" class="anim-label">Excited <tspan baseline-shift="super" font-size="10">26</tspan>Mg</text><text x="480" y="168" text-anchor="middle" class="anim-label">Ground state</text>
 <path d="M205 145 C280 145 300 55 405 55" class="beta-transition"/><text x="300" y="100" text-anchor="middle" class="anim-small">β⁻ decay</text>
 <path d="M480 55 V145" class="gamma-transition"/><text x="495" y="105" class="anim-small">1809 keV γ</text>
-<circle class="decay-dot" cx="205" cy="145" r="7"/>
+<circle class="decay-dot" cx="205" cy="145" r="7"/><circle class="decay-gamma-dot" cx="480" cy="55" r="6"/>
 </svg>
 <div class="animation-controls"><button type="button" data-play>Play decay</button><button type="button" data-reset>Reset</button></div>
 <div class="animation-readout" aria-live="polite">Start: radioactive aluminium-26 ground state.</div>
