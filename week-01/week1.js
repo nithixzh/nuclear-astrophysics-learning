@@ -122,6 +122,20 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
   const energy=widget.querySelector('[data-energy]');
   if(energy)energy.addEventListener('input',()=>{const e=Number(energy.value);const particle=widget.querySelector('.tunnel-particle');particle.setAttribute('cy',180-e*1.0);readout.textContent='Illustrative particle energy: '+e+'% of the barrier height. Tunnelling probability depends on the full barrier shape and particle energy.';});
   const aperture=widget.querySelector('[data-aperture]');
-  if(aperture)aperture.addEventListener('input',()=>{const d=Number(aperture.value);const spread=65-(d*.48);widget.querySelector('.psf-one').setAttribute('transform','translate(0 0) scale(1 '+(spread/65)+')');widget.querySelector('.psf-two').setAttribute('transform','translate(28 0) scale(1 '+(spread/65)+')');widget.querySelector('[data-resolution-readout]').textContent='Aperture setting: '+d+'%. Larger d gives a smaller θ = 1.22 λ / d at fixed wavelength.';});
+  if(aperture){
+   const profileOne=widget.querySelector('.psf-one'),profileTwo=widget.querySelector('.psf-two'),resolutionReadout=widget.querySelector('[data-resolution-readout]');
+   const updateResolution=()=>{
+    const d=Number(aperture.value),scale=1.85-(d/100)*1.45;
+    profileOne.setAttribute('transform','translate(400 0) scale('+scale+' 1) translate(-400 0)');
+    profileTwo.setAttribute('transform','translate(475 0) scale('+scale+' 1) translate(-400 0)');
+    resolutionReadout.textContent=d<35
+      ?'Small aperture: each star produces a broad diffraction profile. The peaks overlap strongly, so separating the two stars is difficult.'
+      :d<70
+      ?'Intermediate aperture: the profiles are narrower and the two intensity peaks become easier to identify.'
+      :'Large aperture: the profiles are narrow and the two peaks are more distinct. At fixed wavelength, θ = 1.22 λ / d decreases as d increases.';
+   };
+   aperture.addEventListener('input',updateResolution);
+   updateResolution();
+  }
  });
 })();
