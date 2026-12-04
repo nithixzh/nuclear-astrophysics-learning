@@ -108,3 +108,20 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
     }
   });
 })();
+
+
+/* Week 1 science animation controls. All visuals are explanatory schematics. */
+(function setupScienceAnimations(){
+ document.querySelectorAll('.science-animation').forEach(widget=>{
+  const type=widget.dataset.animation,readout=widget.querySelector('.animation-readout'),play=widget.querySelector('[data-play]'),reset=widget.querySelector('[data-reset]');
+  let timer=null;
+  function stop(){widget.classList.remove('is-playing');if(timer){clearTimeout(timer);timer=null;}if(play)play.textContent=type==='spallation'?'Play collision':type==='decay'?'Play decay':'Play';}
+  function run(){stop();void widget.offsetWidth;widget.classList.add('is-playing');if(play)play.textContent='Replay';if(type==='tunnel')readout.textContent='The nucleus approaches the barrier, then the schematic tunnelling path crosses the classically forbidden region.';if(type==='spallation')readout.textContent='Collision! The target fragments into lighter nuclei. The exact products depend on the reaction channel.';if(type==='decay')readout.textContent='β⁻ decay populates excited magnesium-26, followed by emission of a 1809 keV gamma ray.';timer=setTimeout(()=>{widget.classList.remove('is-playing');if(play)play.textContent='Replay';},type==='spallation'?1500:3200);}
+  if(play)play.addEventListener('click',run);
+  if(reset)reset.addEventListener('click',()=>{stop();if(readout)readout.textContent=type==='tunnel'?'The incoming nucleus approaches the repulsive barrier.':type==='spallation'?'A high-energy particle travels toward the target nucleus.':'Start: radioactive aluminium-26 ground state.';});
+  const energy=widget.querySelector('[data-energy]');
+  if(energy)energy.addEventListener('input',()=>{const e=Number(energy.value);const particle=widget.querySelector('.tunnel-particle');particle.setAttribute('cy',180-e*1.0);readout.textContent='Illustrative particle energy: '+e+'% of the barrier height. Tunnelling probability depends on the full barrier shape and particle energy.';});
+  const aperture=widget.querySelector('[data-aperture]');
+  if(aperture)aperture.addEventListener('input',()=>{const d=Number(aperture.value);const spread=65-(d*.48);widget.querySelector('.psf-one').setAttribute('transform','translate(0 0) scale(1 '+(spread/65)+')');widget.querySelector('.psf-two').setAttribute('transform','translate(28 0) scale(1 '+(spread/65)+')');widget.querySelector('[data-resolution-readout]').textContent='Aperture setting: '+d+'%. Larger d gives a smaller θ = 1.22 λ / d at fixed wavelength.';});
+ });
+})();
