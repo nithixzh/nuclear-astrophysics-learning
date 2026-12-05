@@ -178,28 +178,28 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
     widget.classList.add(stage===1?'spall-stage-one':'spall-stage-two');
     tabs.forEach(tab=>{const selected=Number(tab.dataset.spallStage)===stage;tab.classList.toggle('active',selected);tab.setAttribute('aria-pressed',String(selected));});
     if(stage===1){
-     title.textContent='STAGE 1 · FAST COLLISION / CASCADE';
-     subtitle.textContent='The incoming cosmic-ray proton transfers energy to nucleons in a C/O target.';
-     footer.textContent='Energy is deposited in the nucleus; the residual system is left highly excited.';
-     products.textContent='Fast nucleons knocked out';
+     title.textContent='STAGE 1 · IMPACT AND NUCLEAR EXCITATION';
+     subtitle.textContent='The proton hits the C/O nucleus; the nucleons begin a rapid collective vibration.';
+     footer.textContent='The impact deposits energy: the nucleus is now in an excited, vibrating state.';
+     products.textContent='Excited nucleus: nucleons vibrate';
      targetLabel.textContent='Carbon / oxygen target';
      residueLabel.textContent='Excited remnant';
-     readout.textContent='Stage 1: the incoming high-energy proton strikes the C/O nucleus. Rapid collisions knock out fast protons and neutrons, leaving an excited residual nucleus.';
+     readout.textContent='Stage 1: the incoming proton hits the target. Energy is transferred to its nucleons, leaving the nuclear system highly excited. Watch the nucleus vibrate before it emits particles.';
     }else{
-     title.textContent='STAGE 2 · EVAPORATION / DE-EXCITATION';
-     subtitle.textContent='The excited remnant sheds additional particles and settles into a lighter residual nucleus.';
-     footer.textContent='Statistical evaporation removes excitation energy; the residue may include a Li, Be or B isotope.';
-     products.textContent='Additional n, p and light clusters';
-     targetLabel.textContent='Excited residual nucleus';
-     residueLabel.textContent='De-excited residue';
-     readout.textContent='Stage 2: the excited remnant redistributes its energy and emits additional neutrons, protons and sometimes light clusters. The remaining nucleus is lighter and less excited.';
+     title.textContent='STAGE 2 · PARTICLE EMISSION / DE-EXCITATION';
+     subtitle.textContent='The excited nucleus sheds particles; the remaining nucleus is smaller and less excited.';
+     footer.textContent='Emitted nucleons carry away energy; a cooler residual nucleus remains.';
+     products.textContent='Neutrons and protons emitted';
+     targetLabel.textContent='Excited target nucleus';
+     residueLabel.textContent='Lighter residual nucleus';
+     readout.textContent='Stage 2: the excited nucleus emits neutrons and protons. These particles carry away energy, leaving a lighter, less excited residual nucleus. This statistical emission is called nuclear evaporation.';
     }
     if(animate){widget.classList.add('is-playing');}
    }
    tabs.forEach(tab=>tab.addEventListener('click',()=>{stop();setStage(Number(tab.dataset.spallStage));}));
    playBoth.addEventListener('click',()=>{
-    stop();setStage(1,true);playBoth.textContent='Playing stage 1…';
-    timer=setTimeout(()=>{setStage(2,true);playBoth.textContent='Playing stage 2…';timer=setTimeout(()=>{widget.classList.remove('is-playing');playBoth.textContent='Replay both stages';timer=null;},2600);},2600);
+    stop();setStage(1,true);playBoth.textContent='Impact → excitation…';
+    timer=setTimeout(()=>{setStage(2,true);playBoth.textContent='Particle emission…';timer=setTimeout(()=>{widget.classList.remove('is-playing');playBoth.textContent='Replay both stages';timer=null;},3000);},3600);
    });
    resetBoth.addEventListener('click',()=>{stop();setStage(1);playBoth.textContent='Play both stages';});
    setStage(1);
