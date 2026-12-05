@@ -255,6 +255,4 @@ body.lightbox-open{overflow:hidden}
  .spallation-animation.spall-stage-two .emission-two{opacity:1!important;transform:translate(450px,48px)!important}
  .spallation-animation.spall-stage-two .emission-three{opacity:1!important;transform:translate(460px,240px)!important}
  .spallation-animation.spall-stage-two .emission-four{opacity:1!important;transform:translate(250px,235px)!important}
- .spallation-animation.spall-stage-two .spall-ejection-arrows{opacity:1!important}
- .spallation-animation.spall-stage-two .eject-arrow{animation:none!important;stroke-dashoffset:0!important}
 }
