@@ -256,3 +256,26 @@ body.lightbox-open{overflow:hidden}
  .spallation-animation.spall-stage-two .emission-three{opacity:1!important;transform:translate(460px,240px)!important}
  .spallation-animation.spall-stage-two .emission-four{opacity:1!important;transform:translate(250px,235px)!important}
 }
+
+
+/* Spallation residue refinement: emitted nucleons leave the cluster before it contracts. */
+.spallation-animation.spall-stage-two .spall-emissions circle{opacity:0}
+.spallation-animation.is-playing.spall-stage-two .spall-emissions circle{animation-duration:2s;animation-timing-function:cubic-bezier(.2,.7,.25,1);animation-fill-mode:both}
+.spallation-animation.is-playing.spall-stage-two .emission-one{animation-name:spall-v2-out-one;animation-delay:0s}
+.spallation-animation.is-playing.spall-stage-two .emission-two{animation-name:spall-v2-out-two;animation-delay:.15s}
+.spallation-animation.is-playing.spall-stage-two .emission-three{animation-name:spall-v2-out-three;animation-delay:.3s}
+.spallation-animation.is-playing.spall-stage-two .emission-four{animation-name:spall-v2-out-four;animation-delay:.45s}
+.spallation-animation.is-playing.spall-stage-two .spall-target{animation:spall-residue-after-emission .8s ease-out .7s both}
+.spallation-animation .spall-ejected-nucleon{transition:opacity .22s ease-out}
+.spallation-animation.is-playing.spall-stage-two .spall-ejected-nucleon{animation:spall-nucleon-ejected .28s ease-out both}
+.spallation-animation.is-playing.spall-stage-two .spall-ejected-nucleon.eject-one{animation-delay:0s}
+.spallation-animation.is-playing.spall-stage-two .spall-ejected-nucleon.eject-two{animation-delay:.15s}
+.spallation-animation.is-playing.spall-stage-two .spall-ejected-nucleon.eject-three{animation-delay:.3s}
+.spallation-animation.is-playing.spall-stage-two .spall-ejected-nucleon.eject-four{animation-delay:.45s}
+@keyframes spall-nucleon-ejected{0%{opacity:1}55%,100%{opacity:0}}
+@keyframes spall-residue-after-emission{0%{transform:translate(350px,145px) scale(1)}100%{transform:translate(350px,145px) scale(.78)}}
+@media(prefers-reduced-motion:reduce){
+ .spallation-animation.spall-stage-two .spall-target{transform:translate(350px,145px) scale(.78)!important;animation:none!important}
+ .spallation-animation.spall-stage-two .spall-ejected-nucleon{opacity:0!important;animation:none!important}
+ .spallation-animation.spall-stage-two .spall-emissions circle{opacity:1!important;animation:none!important}
+}
