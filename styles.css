@@ -256,10 +256,12 @@ body.lightbox-open{overflow:hidden}
 .spallation-animation.spall-stage-two .arrow-four{animation-delay:.36s}
 @keyframes spall-arrow-draw{to{stroke-dashoffset:0}}
 
-/* Reduced-motion fallback: keep Stage 2 ejecta visible at their final positions. */
+/* Reduced-motion fallback: show the ejection paths and particles without motion. */
 @media(prefers-reduced-motion:reduce){
- .spallation-animation.spall-stage-two .emission-one{opacity:1!important;transform:translate(-105px,-100px)!important}
- .spallation-animation.spall-stage-two .emission-two{opacity:1!important;transform:translate(105px,-117px)!important}
- .spallation-animation.spall-stage-two .emission-three{opacity:1!important;transform:translate(115px,100px)!important}
- .spallation-animation.spall-stage-two .emission-four{opacity:1!important;transform:translate(-100px,90px)!important}
+ .spallation-animation.spall-stage-two .emission-one{opacity:1!important;transform:translate(255px,55px)!important}
+ .spallation-animation.spall-stage-two .emission-two{opacity:1!important;transform:translate(450px,48px)!important}
+ .spallation-animation.spall-stage-two .emission-three{opacity:1!important;transform:translate(460px,240px)!important}
+ .spallation-animation.spall-stage-two .emission-four{opacity:1!important;transform:translate(250px,235px)!important}
+ .spallation-animation.spall-stage-two .spall-ejection-arrows{opacity:1!important}
+ .spallation-animation.spall-stage-two .eject-arrow{animation:none!important;stroke-dashoffset:0!important}
 }
