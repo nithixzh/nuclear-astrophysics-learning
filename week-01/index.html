@@ -126,18 +126,63 @@
 <figure class="lecture-figure"><img src="05-solar-system-abundance-graph.jpg" alt="Original two-panel solar-system elemental abundance graph from Lecture 3 slide 6" loading="lazy"><figcaption>Original lecture abundance graph for direct comparison with the interactive reconstruction. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 3, slide 6.</span></figcaption></figure>
 <figure class="lecture-figure"><img src="06-even-odd-abundance-explanation.jpg" alt="Lecture slide explaining even and odd mass-number abundance patterns" loading="lazy"><figcaption>Even-A and odd-A abundance discussion. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 3, slide 7.</span></figcaption></figure>
 <figure class="lecture-figure"><img src="07-cosmic-ray-spallation.jpg" alt="Lecture slide illustrating cosmic-ray spallation and light-element production" loading="lazy"><figcaption>Cosmic-ray spallation and the Li-Be-B discussion. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 3, slide 9.</span></figcaption></figure>
-<div class="science-animation" data-animation="spallation">
-<div class="animation-heading"><strong>Watch: cosmic-ray spallation</strong><span>SCHEMATIC · NOT TO SCALE</span></div>
-<p>A fast cosmic-ray particle strikes a heavier nucleus. The collision can fragment the target and produce lighter nuclei, helping explain the Li-Be-B abundance pattern discussed in the lecture.</p>
-<svg viewBox="0 0 620 190" role="img" aria-label="Cosmic ray collides with a heavier nucleus and fragments into lighter nuclei">
-<path d="M40 95 H225" class="cosmic-ray"/><path d="M210 85 L225 95 L210 105" class="cosmic-ray"/>
-<circle cx="300" cy="95" r="37" class="target-nucleus"/><text x="300" y="100" text-anchor="middle" class="anim-label">C / O</text>
-<g class="spall-fragments"><circle cx="390" cy="55" r="13"/><circle cx="430" cy="95" r="10"/><circle cx="390" cy="135" r="12"/><circle cx="470" cy="48" r="8"/></g>
-<text x="85" y="78" class="anim-small">Cosmic ray</text><text x="300" y="155" text-anchor="middle" class="anim-small">Heavier target nucleus</text><text x="445" y="170" text-anchor="middle" class="anim-small">Lighter fragments</text>
+<div class="spallation-explainer">
+<h3>Why are lithium, beryllium and boron so scarce?</h3>
+<p>The abundance curve has a pronounced dip at Li, Be and B. The lecture points out that these nuclei have relatively large proton-capture cross sections. In hot stellar interiors, once they are made, they can capture protons and be destroyed. Ordinary stellar burning therefore does not allow them to accumulate in the same way as many neighbouring elements.</p>
+<p>Their important alternative source is <strong>galactic cosmic-ray spallation</strong>. Galactic cosmic rays are energetic particles, mainly protons and alpha particles, with a smaller component of energetic heavier nuclei. When these particles strike nuclei in the interstellar medium, a heavier nucleus can be broken into lighter pieces. Some of those fragments are Li, Be and B.</p>
+<div class="spallation-modes">
+<div><strong>Direct (forward) spallation</strong><p>Energetic protons or alpha particles strike interstellar carbon, nitrogen or oxygen nuclei. The CNO target is fragmented.</p></div>
+<div><strong>Inverse spallation</strong><p>Energetic cosmic-ray carbon, nitrogen or oxygen nuclei strike the much more abundant hydrogen or helium in interstellar gas.</p></div>
+</div>
+<p>Both routes can make the light elements. The two-stage animation below follows the nuclear event itself, using the lecture's sequence: energy transfer and nucleon emission first, followed by evaporation from the excited remnant.</p>
+<h3>The two stages inside a spallation event</h3>
+<div class="spallation-stage-notes">
+<div><span>STAGE 1</span><strong>Fast collision and intranuclear cascade</strong><p>The incoming high-energy hadron enters the target nucleus and undergoes one or more energetic collisions with its constituent nucleons. Energy and momentum are transferred rapidly. Fast protons and neutrons may be knocked out, while the remaining nucleus is left excited and often unbalanced in both energy and composition.</p></div>
+<div><span>STAGE 2</span><strong>Evaporation and nuclear de-excitation</strong><p>The excited remnant redistributes its energy among its constituents. It can then shed additional neutrons, protons and sometimes light nuclear clusters. This statistical emission is called <em>evaporation</em>. The residue left behind is a lighter nucleus. Across many cosmic-ray collisions, the collection of residual fragments includes Li, Be and B isotopes.</p></div>
+</div>
+<p class="note">“Evaporation” is a nuclear de-excitation term: it does not mean the nucleus is boiling like a liquid. The exact fragments are not fixed. They depend on the projectile, target, collision energy and reaction channel, and every event obeys conservation of energy, momentum, charge and nucleon number.</p>
+</div>
+<div class="science-animation spallation-animation" data-animation="spallation">
+<div class="animation-heading"><strong>Watch: the two stages of cosmic-ray spallation</strong><span>SCHEMATIC · NOT TO SCALE</span></div>
+<p>Play the complete sequence or inspect either stage. The target nucleus is shown as a cluster of nucleons so you can see what the collision does to it.</p>
+<div class="spallation-stage-tabs" role="group" aria-label="Choose spallation stage">
+<button type="button" class="active" data-spall-stage="1" aria-pressed="true">Stage 1 · Fast collision</button>
+<button type="button" data-spall-stage="2" aria-pressed="false">Stage 2 · Evaporation</button>
+</div>
+<svg viewBox="0 0 760 300" role="img" aria-label="Two-stage cosmic-ray spallation. First a fast incoming proton collides with a carbon or oxygen nucleus and knocks out nucleons. Then the excited residual nucleus emits additional nucleons and light fragments as it de-excites.">
+<defs><marker id="spallArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#79d9e8"/></marker></defs>
+<text x="26" y="28" class="anim-label" data-spall-title>STAGE 1 · FAST COLLISION / CASCADE</text>
+<text x="26" y="49" class="anim-small" data-spall-subtitle>Incoming cosmic-ray proton transfers energy to nucleons in a C/O target.</text>
+<path class="spall-projectile" d="M55 145 H240" marker-end="url(#spallArrow)"/>
+<circle class="spall-projectile-dot" cx="55" cy="145" r="9"/>
+<text x="58" y="126" class="anim-small">High-energy p</text>
+<g class="spall-target" transform="translate(350 145)">
+<circle r="67" class="spall-nucleus-outline"/>
+<g class="spall-nucleons">
+<circle cx="-31" cy="-28" r="13" class="spall-proton"/><circle cx="0" cy="-37" r="13" class="spall-neutron"/><circle cx="31" cy="-25" r="13" class="spall-proton"/>
+<circle cx="-42" cy="3" r="13" class="spall-neutron"/><circle cx="-12" cy="-3" r="13" class="spall-proton"/><circle cx="19" cy="5" r="13" class="spall-neutron"/><circle cx="43" cy="11" r="13" class="spall-proton"/>
+<circle cx="-27" cy="34" r="13" class="spall-proton"/><circle cx="6" cy="36" r="13" class="spall-neutron"/><circle cx="34" cy="37" r="13" class="spall-neutron"/>
+</g></g>
+<text x="350" y="235" text-anchor="middle" class="anim-small" data-spall-target-label>Carbon / oxygen target</text>
+<g class="spall-ejected">
+<circle cx="490" cy="72" r="9" class="spall-proton"/><circle cx="535" cy="115" r="9" class="spall-neutron"/><circle cx="500" cy="202" r="9" class="spall-neutron"/>
+<path d="M405 110 L480 76 M412 145 L525 116 M405 177 L490 199" class="spall-ejecta-path"/>
+</g>
+<g class="spall-residue">
+<circle cx="635" cy="145" r="42" class="spall-residue-outline"/>
+<circle cx="619" cy="132" r="10" class="spall-proton"/><circle cx="643" cy="128" r="10" class="spall-neutron"/><circle cx="631" cy="151" r="10" class="spall-proton"/><circle cx="650" cy="160" r="10" class="spall-neutron"/><circle cx="615" cy="168" r="10" class="spall-neutron"/>
+</g>
+<text x="635" y="213" text-anchor="middle" class="anim-small" data-spall-residue-label>Excited remnant</text>
+<text x="510" y="255" text-anchor="middle" class="anim-small" data-spall-products>Fast nucleons knocked out</text>
+<text x="26" y="285" class="anim-small" data-spall-footer>Energy is deposited in the nucleus; the residual system is left highly excited.</text>
 </svg>
-<div class="animation-controls"><button type="button" data-play>Play collision</button><button type="button" data-reset>Reset</button></div>
-<div class="animation-readout" aria-live="polite">A high-energy particle travels toward the target nucleus.</div>
-<details class="physics-note"><summary>Show physics</summary><p>Cosmic-ray spallation is the fragmentation of heavier nuclei by energetic particle collisions. The lecture connects this mechanism with the production of light elements, particularly lithium, beryllium and boron. The animation does not specify a particular reaction channel or branching ratio.</p></details>
+<div class="animation-controls"><button type="button" data-spall-play>Play both stages</button><button type="button" data-spall-reset>Reset</button></div>
+<div class="animation-readout" data-spall-readout aria-live="polite">Stage 1: the incoming high-energy proton strikes the C/O nucleus. The collision knocks out fast nucleons and leaves an excited remnant.</div>
+<details class="physics-note"><summary>What to watch for</summary>
+<p><strong>Stage 1:</strong> The projectile does not simply chip one neat piece off the nucleus. It can collide with several nucleons in a rapid cascade. Some nucleons escape with substantial kinetic energy. The remaining nucleus is excited.</p>
+<p><strong>Stage 2:</strong> The remnant de-excites by statistical emission, often called evaporation. It may emit further neutrons, protons or light clusters. The final residual nucleus is lighter than the original target.</p>
+<p><strong>Connection to the abundance dip:</strong> Spallation supplies Li, Be and B outside hot stellar interiors, where these fragile nuclei are readily destroyed by proton captures. It therefore helps explain why their cosmic abundances are low but not vanishingly small.</p>
+</details>
 </div>
 </div></section>
 <section class="lesson-card topic-panel" data-topic="evidence" hidden><div class="source-tag">LECTURES 03–05 · EVIDENCE OF NUCLEOSYNTHESIS</div><h2>6. Evidence that elements are being made</h2><h3>Technetium in stars</h3><figure class="lecture-figure"><img src="08-technetium-stellar-evidence.jpg" alt="Original lecture slide showing technetium evidence in stellar spectra" loading="lazy"><figcaption>Technetium in stellar spectra. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 4, slide 4.</span></figcaption></figure><p>The lecture describes the identification of technetium in stellar spectra as evidence that nucleosynthesis is not only an ancient event. Because technetium has no stable isotopes, its presence in a star points to production on a relatively recent stellar timescale. The lecture discusses this in connection with Paul Merrill's work.</p><h3>Aluminium-26</h3><p>The final lecture introduces the discrete energy levels of <sup class="nuclide-mass">26</sup>Al and its radioactive decay. The ground state undergoes β⁻ decay to the 1809 keV excited state of <sup class="nuclide-mass">26</sup>Mg, which de-excites by emitting a 1809 keV gamma ray. The lecture explains why the long <sup class="nuclide-mass">26</sup>Al ground-state half-life allows this signal to escape the stellar environment and be detected.</p><h3>Interactive energy-level illustration</h3>
