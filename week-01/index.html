@@ -149,33 +149,18 @@
 <button type="button" class="active" data-spall-stage="1" aria-pressed="true">Stage 1 · Fast collision</button>
 <button type="button" data-spall-stage="2" aria-pressed="false">Stage 2 · Evaporation</button>
 </div>
-<svg viewBox="0 0 760 300" role="img" aria-label="Two-stage cosmic-ray spallation. First a fast incoming proton collides with a carbon or oxygen nucleus and knocks out nucleons. Then the excited residual nucleus emits additional nucleons and light fragments as it de-excites.">
-<defs><marker id="spallArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#79d9e8"/></marker></defs>
-<text x="26" y="28" class="anim-label" data-spall-title>STAGE 1 · FAST COLLISION / CASCADE</text>
-<text x="26" y="49" class="anim-small" data-spall-subtitle>Incoming cosmic-ray proton transfers energy to nucleons in a C/O target.</text>
-<path class="spall-projectile" d="M55 145 H240" marker-end="url(#spallArrow)"/>
-<circle class="spall-projectile-dot" cx="55" cy="145" r="9"/>
-<text x="58" y="126" class="anim-small">High-energy p</text>
-<g class="spall-target" transform="translate(350 145)">
-<circle r="67" class="spall-nucleus-outline"/>
-<g class="spall-nucleons">
+<svg viewBox="0 0 760 300" role="img" aria-label="A cosmic-ray proton strikes a carbon or oxygen nucleus. The nucleus vibrates in an excited state, then emits nucleons and settles into a smaller residual nucleus.">
+<defs><marker id="spallArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#79d9e8"/></marker><radialGradient id="spallGlow"><stop offset="0" stop-color="#f2c77b" stop-opacity=".5"/><stop offset="1" stop-color="#f2c77b" stop-opacity="0"/></radialGradient></defs>
+<text x="26" y="28" class="anim-label" data-spall-title>STAGE 1 · IMPACT AND EXCITATION</text>
+<text x="26" y="49" class="anim-small" data-spall-subtitle>A high-energy cosmic-ray proton approaches the C/O target.</text>
+<path d="M55 145 H260" class="spall-projectile" marker-end="url(#spallArrow)"/><circle class="spall-projectile-dot" cx="55" cy="145" r="9"/><text x="58" y="126" class="anim-small">Incoming proton (p)</text>
+<circle class="spall-excitation-glow" cx="350" cy="145" r="91" fill="url(#spallGlow)"/>
+<g class="spall-target" transform="translate(350 145)"><circle r="67" class="spall-nucleus-outline"/><g class="spall-nucleons">
 <circle cx="-31" cy="-28" r="13" class="spall-proton"/><circle cx="0" cy="-37" r="13" class="spall-neutron"/><circle cx="31" cy="-25" r="13" class="spall-proton"/>
 <circle cx="-42" cy="3" r="13" class="spall-neutron"/><circle cx="-12" cy="-3" r="13" class="spall-proton"/><circle cx="19" cy="5" r="13" class="spall-neutron"/><circle cx="43" cy="11" r="13" class="spall-proton"/>
-<circle cx="-27" cy="34" r="13" class="spall-proton"/><circle cx="6" cy="36" r="13" class="spall-neutron"/><circle cx="34" cy="37" r="13" class="spall-neutron"/>
-</g></g>
-<text x="350" y="235" text-anchor="middle" class="anim-small" data-spall-target-label>Carbon / oxygen target</text>
-<g class="spall-ejected">
-<circle cx="490" cy="72" r="9" class="spall-proton"/><circle cx="535" cy="115" r="9" class="spall-neutron"/><circle cx="500" cy="202" r="9" class="spall-neutron"/>
-<path d="M405 110 L480 76 M412 145 L525 116 M405 177 L490 199" class="spall-ejecta-path"/>
-</g>
-<g class="spall-residue">
-<circle cx="635" cy="145" r="42" class="spall-residue-outline"/>
-<circle cx="619" cy="132" r="10" class="spall-proton"/><circle cx="643" cy="128" r="10" class="spall-neutron"/><circle cx="631" cy="151" r="10" class="spall-proton"/><circle cx="650" cy="160" r="10" class="spall-neutron"/><circle cx="615" cy="168" r="10" class="spall-neutron"/>
-</g>
-<text x="635" y="213" text-anchor="middle" class="anim-small" data-spall-residue-label>Excited remnant</text>
-<text x="510" y="255" text-anchor="middle" class="anim-small" data-spall-products>Fast nucleons knocked out</text>
-<text x="26" y="285" class="anim-small" data-spall-footer>Energy is deposited in the nucleus; the residual system is left highly excited.</text>
-</svg>
+<circle cx="-27" cy="34" r="13" class="spall-proton"/><circle cx="6" cy="36" r="13" class="spall-neutron"/><circle cx="34" cy="37" r="13" class="spall-neutron"/></g></g>
+<g class="spall-emissions"><circle cx="0" cy="0" r="10" class="spall-proton emission-one"/><circle cx="0" cy="0" r="10" class="spall-neutron emission-two"/><circle cx="0" cy="0" r="10" class="spall-neutron emission-three"/><circle cx="0" cy="0" r="10" class="spall-proton emission-four"/></g>
+<text x="350" y="235" text-anchor="middle" class="anim-small" data-spall-target-label>Carbon / oxygen nucleus</text><text x="350" y="263" text-anchor="middle" class="anim-small" data-spall-products>Target nucleus before impact</text><text x="26" y="285" class="anim-small" data-spall-footer>Impact transfers energy to the nucleus, exciting its nucleons.</text></svg>
 <div class="animation-controls"><button type="button" data-spall-play>Play both stages</button><button type="button" data-spall-reset>Reset</button></div>
 <div class="animation-readout" data-spall-readout aria-live="polite">Stage 1: the incoming high-energy proton strikes the C/O nucleus. The collision knocks out fast nucleons and leaves an excited remnant.</div>
 <details class="physics-note"><summary>What to watch for</summary>
