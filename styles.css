@@ -199,3 +199,27 @@ body.lightbox-open{overflow:hidden}
 @keyframes spall-evaporate{0%{opacity:.2;transform:translate(0,0) scale(.7)}100%{opacity:1;transform:translate(35px,-12px) scale(1.08)}}
 @media(max-width:700px){.spallation-modes,.spallation-stage-notes{grid-template-columns:1fr}.spallation-explainer{padding:13px}}
 @media(prefers-reduced-motion:reduce){.spallation-animation *{animation:none!important;transition:none!important}}
+
+/* Spallation animation: impact, collective nuclear excitation, then evaporation. */
+.spallation-animation .spall-projectile-dot{fill:#79d9e8;stroke:#e4fbff;stroke-width:2;filter:drop-shadow(0 0 6px #79d9e8)}
+.spallation-animation .spall-target{transform-box:view-box;transform-origin:350px 145px}
+.spallation-animation .spall-excitation-glow,.spallation-animation .spall-emissions{opacity:0}
+.spallation-animation.spall-stage-one .spall-excitation-glow{opacity:.35}
+.spallation-animation.spall-stage-two .spall-excitation-glow{opacity:.12}
+.spallation-animation.spall-stage-two .spall-emissions{opacity:1}
+.spallation-animation.is-playing.spall-stage-one .spall-projectile-dot{animation:spall-proton-impact 1.25s cubic-bezier(.3,.7,.3,1) forwards}
+.spallation-animation.is-playing.spall-stage-one .spall-target{animation:spall-nuclear-vibration .16s linear 1.2s 15}
+.spallation-animation.is-playing.spall-stage-one .spall-excitation-glow{animation:spall-glow-pulse .45s ease-in-out 1.2s 5 alternate}
+.spallation-animation.is-playing.spall-stage-two .spall-target{animation:spall-cool-settle .8s ease-out forwards}
+.spallation-animation.is-playing.spall-stage-two .emission-one{animation:spall-emit-one 1.8s ease-out forwards}
+.spallation-animation.is-playing.spall-stage-two .emission-two{animation:spall-emit-two 1.8s ease-out .18s forwards}
+.spallation-animation.is-playing.spall-stage-two .emission-three{animation:spall-emit-three 1.8s ease-out .35s forwards}
+.spallation-animation.is-playing.spall-stage-two .emission-four{animation:spall-emit-four 1.8s ease-out .5s forwards}
+@keyframes spall-proton-impact{0%{transform:translateX(0)}82%{transform:translateX(225px)}100%{transform:translateX(225px);opacity:.1}}
+@keyframes spall-nuclear-vibration{0%{transform:translate(350px,145px) scale(1) rotate(0)}25%{transform:translate(353px,142px) scale(1.045) rotate(2deg)}50%{transform:translate(347px,148px) scale(.97) rotate(-2deg)}75%{transform:translate(352px,146px) scale(1.035) rotate(1deg)}100%{transform:translate(350px,145px) scale(1) rotate(0)}}
+@keyframes spall-glow-pulse{from{opacity:.2}to{opacity:.75}}
+@keyframes spall-cool-settle{from{transform:translate(350px,145px) scale(1.04)}to{transform:translate(350px,145px) scale(.83)}}
+@keyframes spall-emit-one{0%{transform:translate(350px,145px)}100%{transform:translate(255px,45px)}}
+@keyframes spall-emit-two{0%{transform:translate(350px,145px)}100%{transform:translate(455px,28px)}}
+@keyframes spall-emit-three{0%{transform:translate(350px,145px)}100%{transform:translate(465px,245px)}}
+@keyframes spall-emit-four{0%{transform:translate(350px,145px)}100%{transform:translate(250px,235px)}}
