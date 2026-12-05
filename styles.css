@@ -595,3 +595,9 @@ body.lightbox-open{overflow:hidden}
   font-size:.58rem;
   font-weight:500;
 }
+
+
+/* Stage 2 static view: the emitted nucleons must no longer remain inside the residue. */
+.spallation-animation.spall-stage-two .spall-ejected-nucleon {
+  opacity:0;
+}
