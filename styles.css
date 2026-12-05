@@ -230,7 +230,6 @@ body.lightbox-open{overflow:hidden}
 .spallation-animation.spall-stage-two .emission-four{transform:translate(250px,235px)}
 
 /* Spallation playback v2: CSS owns visible motion; JS only selects stages. */
-.spallation-animation.spall-stage-one .spall-projectile-dot{animation:spall-v2-proton 1.25s cubic-bezier(.2,.75,.25,1) forwards}
 .spallation-animation.spall-stage-one.is-playing .spall-target{animation:spall-v2-vibrate .18s linear 1.25s 14}
 .spallation-animation.spall-stage-one.is-playing .spall-excitation-glow{animation:spall-v2-glow .4s ease-in-out 1.2s 6 alternate}
 .spallation-animation.spall-stage-two .spall-emissions{opacity:1}
@@ -298,4 +297,307 @@ body.lightbox-open{overflow:hidden}
  .spallation-animation.spall-stage-two .spall-target{transform:translate(350px,145px) scale(.78)!important;animation:none!important}
  .spallation-animation.spall-stage-two .spall-ejected-nucleon{opacity:0!important;animation:none!important}
  .spallation-animation.spall-stage-two .spall-emissions circle{opacity:1!important;animation:none!important}
+}
+
+
+/* Week 1 completion: responsive, accessible styles for the added learning widgets. */
+.week1-page .three-card-grid,
+.week1-page .nebula-type-grid,
+.week1-page .cosmic-scale-grid,
+.week1-page .four-signposts-grid,
+.week1-page .half-life-cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(185px,1fr));
+  gap:12px;
+  margin:16px 0;
+}
+.week1-page .mini-card {
+  padding:14px;
+  border:1px solid #2b405b;
+  border-radius:14px;
+  background:rgba(16,31,51,.78);
+}
+.week1-page .mini-card strong {
+  display:block;
+  margin-bottom:7px;
+  color:#f2d4a1;
+}
+.week1-page .mini-card p {
+  margin:0;
+  color:#b9c7d8;
+  line-height:1.5;
+}
+.week1-page .binary-orbit-widget,
+.week1-page .collapse-widget,
+.week1-page .origin-map,
+.week1-page .matter-cycle {
+  margin:24px 0;
+  padding:18px;
+  border:1px solid #2c405b;
+  border-radius:16px;
+  background:#0d1a2b;
+}
+.week1-page .widget-heading {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:10px;
+}
+.week1-page .widget-heading strong {
+  color:#f2d4a1;
+}
+.week1-page .widget-heading span {
+  color:#8ea3bd;
+  font-size:.72rem;
+  letter-spacing:.08em;
+}
+.week1-page .binary-orbit-svg,
+.week1-page .nebula-figure svg,
+.week1-page .milky-way-figure svg,
+.week1-page .collapse-widget svg,
+.week1-page .matter-cycle svg {
+  display:block;
+  width:100%;
+  height:auto;
+}
+.week1-page .binary-orbit-guide {
+  fill:none;
+  stroke:#8aa1c0;
+  stroke-width:1.5;
+  stroke-dasharray:5 7;
+  opacity:.72;
+}
+.week1-page .binary-orbit-guide-alt {
+  stroke:#b79bd9;
+  opacity:.55;
+}
+.week1-page .binary-star-one {
+  fill:#f2c77b;
+  stroke:#fff0c7;
+  stroke-width:2;
+}
+.week1-page .binary-star-two {
+  fill:#79d9e8;
+  stroke:#e2fbff;
+  stroke-width:2;
+}
+.week1-page .binary-barycentre {
+  fill:#fff;
+  stroke:#f2c77b;
+  stroke-width:1.5;
+}
+.week1-page .binary-barycentre-label,
+.week1-page .binary-star-label {
+  fill:#dce6f2;
+  font-size:12px;
+}
+.week1-page .binary-separation {
+  stroke:#60748e;
+  stroke-width:1.2;
+  stroke-dasharray:3 4;
+}
+.week1-page .binary-controls {
+  display:grid;
+  grid-template-columns:auto minmax(120px,1fr) auto auto;
+  align-items:center;
+  gap:12px;
+  margin:8px 0;
+}
+.week1-page .binary-controls label,
+.week1-page .collapse-slider-label {
+  color:#cbd8e8;
+  font-weight:600;
+}
+.week1-page .binary-controls input,
+.week1-page .collapse-widget input {
+  width:100%;
+  accent-color:#79d9e8;
+}
+.week1-page .binary-controls output {
+  min-width:3.2em;
+  padding:5px 8px;
+  border:1px solid #405674;
+  border-radius:8px;
+  color:#f2d4a1;
+  text-align:center;
+}
+.week1-page .binary-controls button,
+.week1-page .origin-tabs button {
+  padding:8px 12px;
+  border:1px solid #46617f;
+  border-radius:9px;
+  background:#142943;
+  color:#e2edf8;
+  cursor:pointer;
+}
+.week1-page .binary-controls button:hover,
+.week1-page .origin-tabs button:hover {
+  border-color:#79d9e8;
+}
+.week1-page .binary-status {
+  min-height:1.4em;
+  margin:10px 0;
+  color:#8ed8e6;
+}
+.week1-page .nebula-figure,
+.week1-page .milky-way-figure {
+  margin:20px 0;
+}
+.week1-page .nebula-figure figcaption,
+.week1-page .milky-way-figure figcaption {
+  margin-top:8px;
+  color:#9fb1c7;
+  font-size:.9rem;
+}
+.week1-page .collapse-slider-label {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  margin:12px 0 6px;
+}
+.week1-page .collapse-slider-label output {
+  color:#9fdbe4;
+  font-weight:400;
+  text-align:right;
+}
+.week1-page .origin-tabs {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:14px 0;
+}
+.week1-page .origin-tabs button.active {
+  border-color:#79d9e8;
+  background:#1a3a50;
+  color:#f5fbff;
+}
+.week1-page .origin-panel[hidden] {
+  display:none!important;
+}
+.week1-page .element-tiles {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin:12px 0;
+}
+.week1-page .element-tile {
+  display:grid;
+  min-width:58px;
+  min-height:58px;
+  place-items:center;
+  padding:6px;
+  border:1px solid #627c9a;
+  border-radius:10px;
+  color:#f4f7fb;
+  font-size:1.05rem;
+  font-weight:700;
+}
+.week1-page .element-tile.primordial {background:#244c68;border-color:#5e9fc0}
+.week1-page .element-tile.trace {background:#51452c;border-color:#b89c58}
+.week1-page .element-tile.spallation {background:#3c315a;border-color:#a994d2}
+.week1-page .element-tile.stellar {background:#31504b;border-color:#7fc1a7}
+.week1-page .half-life-value {
+  display:block;
+  margin:6px 0;
+  color:#8ed8e6;
+  font-weight:700;
+}
+.week1-page .matter-cycle svg text {
+  fill:#dce6f2;
+  font-size:12px;
+}
+.week1-page .cycle-particle {
+  animation:week1-cycle-flow 4.8s linear infinite;
+}
+.week1-page .cycle-particle-two {
+  animation-delay:-2.4s;
+}
+@keyframes week1-cycle-flow {
+  from {transform:translateX(0)}
+  to {transform:translateX(180px)}
+}
+.week1-page .correction-note {
+  margin:14px 0;
+  padding:12px 14px;
+  border-left:3px solid #d9b36d;
+  border-radius:6px;
+  background:rgba(217,179,109,.08);
+  color:#e4d7bd;
+}
+.week1-page #chart-tip {
+  max-width:280px;
+  white-space:normal;
+  line-height:1.4;
+  overflow-wrap:anywhere;
+}
+.week1-page :focus-visible {
+  outline:3px solid #79d9e8;
+  outline-offset:3px;
+}
+@media(max-width:700px) {
+  .week1-page .binary-controls {
+    grid-template-columns:1fr auto;
+  }
+  .week1-page .binary-controls label {
+    grid-column:1 / -1;
+  }
+  .week1-page .collapse-slider-label {
+    display:block;
+  }
+  .week1-page .collapse-slider-label output {
+    display:block;
+    text-align:left;
+    margin-top:4px;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .week1-page .cycle-particle {
+    animation:none!important;
+  }
+  .week1-page .binary-orbit-svg,
+  .week1-page .collapse-widget svg {
+    transition:none!important;
+  }
+}
+
+/* Spallation: keep the projectile still until the learner starts playback. */
+.spallation-animation.spall-stage-one .spall-projectile-dot {
+  animation:none;
+}
+.spallation-animation.is-playing.spall-stage-one .spall-projectile-dot {
+  animation:spall-proton-impact 1.25s cubic-bezier(.3,.7,.3,1) forwards;
+}
+
+.week1-page .origin-panel {
+  overflow-x:auto;
+}
+.week1-page .mini-periodic-table {
+  display:grid;
+  grid-template-columns:repeat(18,minmax(34px,1fr));
+  gap:5px;
+  min-width:690px;
+  padding:8px 0 12px;
+}
+.week1-page .mini-periodic-table .element-tile {
+  min-width:0;
+  min-height:50px;
+  aspect-ratio:1;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:2px;
+  padding:3px;
+  font-size:.9rem;
+}
+.week1-page .mini-periodic-table .element-tile small {
+  font-size:.58rem;
+  font-weight:500;
+}
+
+
+/* Stage 2 static view: the emitted nucleons must no longer remain inside the residue. */
+.spallation-animation.spall-stage-two .spall-ejected-nucleon {
+  opacity:0;
 }
