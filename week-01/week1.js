@@ -188,9 +188,9 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
     tabs.forEach(tab=>{const selected=Number(tab.dataset.spallStage)===stage;tab.classList.toggle('active',selected);tab.setAttribute('aria-pressed',String(selected));});
     if(stage===1){
      title.textContent='STAGE 1 · IMPACT AND NUCLEAR EXCITATION';
-     subtitle.textContent='The incoming proton strikes the C/O nucleus, then the excited nucleus vibrates.';
+     subtitle.textContent='The incoming proton strikes the target nucleus, then the excited nucleus vibrates.';
      footer.textContent='Energy is transferred to the nucleus, leaving an excited remnant.';
-     products.textContent='Excited nucleus: nucleons vibrate';targetLabel.textContent='Carbon / oxygen target';
+     products.textContent='Excited nucleus: nucleons vibrate';targetLabel.textContent='Illustrative target nucleus';
      stageReadout.textContent='Watch the proton travel into the target. The nucleus then vibrates to represent the energy deposited by the collision.';
     }else{
      title.textContent='STAGE 2 · PARTICLE EMISSION / DE-EXCITATION';
