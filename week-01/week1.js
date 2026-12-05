@@ -229,11 +229,11 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
    }
    tabs.forEach(tab=>tab.addEventListener('click',()=>{stop();setStage(Number(tab.dataset.spallStage));}));
    playBoth.addEventListener('click',()=>{
-    stop();setStage(1);widget.classList.add('is-playing');playBoth.textContent='Proton impact…';
+    stop();setStage(1);playBoth.textContent='Proton impact…';
     animateStage(1,1250,()=>{
      playBoth.textContent='Nuclear excitation…';
      animateStage(1,2350,()=>{
-      setStage(2);widget.classList.add('is-playing');playBoth.textContent='Particle emission…';
+      setStage(2);playBoth.textContent='Particle emission…';
       animateStage(2,2200,()=>{widget.classList.remove('is-playing');playBoth.textContent='Replay both stages';});
      });
     });
