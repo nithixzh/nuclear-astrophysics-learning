@@ -72,7 +72,7 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
   });
   decayExplanation.innerHTML=isGround
     ?'<strong>Ground-state route:</strong> <sup class="nuclide-mass">26</sup>Al undergoes β⁺ emission and electron capture (EC) to the 1809 keV excited state of <sup class="nuclide-mass">26</sup>Mg. The excited magnesium nucleus then emits a 1809 keV γ-ray and reaches its ground state.'
-    :'<strong>Metastable route:</strong> The 228 keV isomeric state of <sup class="nuclide-mass">26</sup>Al has a half-life of about 6.34 seconds and β⁺ decays to the ground state of <sup class="nuclide-mass">26</sup>Mg. The lecture notes that direct γ-ray de-excitation of this isomer is inhibited by selection rules.';
+    :'<strong>Metastable route:</strong> The 228 keV isomeric state of <sup class="nuclide-mass">26</sup>Al has a half-life of about 6.35 seconds and β⁺ decays to the ground state of <sup class="nuclide-mass">26</sup>Mg. The lecture notes that direct γ-ray de-excitation of this isomer is inhibited by selection rules.';
 }));
 
 
@@ -294,7 +294,7 @@ document.addEventListener('DOMContentLoaded', () => {
       };
       const tick = now => {
         if (!running) return;
-        if (lastTime) angle += (now - lastTime) * 0.00045;
+        if (lastTime) angle += (now - lastTime) * 0.00045 * Math.sqrt(1 + q);
         lastTime = now;
         position();
         frame = requestAnimationFrame(tick);
