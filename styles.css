@@ -248,3 +248,11 @@ body.lightbox-open{overflow:hidden}
 @keyframes spall-v2-out-two{0%{transform:translate(0,0);opacity:0}12%{opacity:1}100%{transform:translate(105px,-117px);opacity:1}}
 @keyframes spall-v2-out-three{0%{transform:translate(0,0);opacity:0}12%{opacity:1}100%{transform:translate(115px,100px);opacity:1}}
 @keyframes spall-v2-out-four{0%{transform:translate(0,0);opacity:0}12%{opacity:1}100%{transform:translate(-100px,90px);opacity:1}}
+
+/* Reduced-motion fallback: keep Stage 2 ejecta visible at their final positions. */
+@media(prefers-reduced-motion:reduce){
+ .spallation-animation.spall-stage-two .emission-one{opacity:1!important;transform:translate(-105px,-100px)!important}
+ .spallation-animation.spall-stage-two .emission-two{opacity:1!important;transform:translate(105px,-117px)!important}
+ .spallation-animation.spall-stage-two .emission-three{opacity:1!important;transform:translate(115px,100px)!important}
+ .spallation-animation.spall-stage-two .emission-four{opacity:1!important;transform:translate(-100px,90px)!important}
+}
