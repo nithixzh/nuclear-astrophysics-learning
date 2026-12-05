@@ -279,3 +279,23 @@ body.lightbox-open{overflow:hidden}
  .spallation-animation.spall-stage-two .spall-ejected-nucleon{opacity:0!important;animation:none!important}
  .spallation-animation.spall-stage-two .spall-emissions circle{opacity:1!important;animation:none!important}
 }
+
+
+/* Final Stage 2 state: keep one residual nucleus; never replay its contraction. */
+.spallation-animation.spall-stage-two .spall-target{transform:translate(350px,145px) scale(.78);animation:none}
+.spallation-animation.spall-stage-two .spall-emissions circle{opacity:1;animation:none}
+.spallation-animation.spall-stage-two .emission-one{transform:translate(245px,35px)}
+.spallation-animation.spall-stage-two .emission-two{transform:translate(455px,35px)}
+.spallation-animation.spall-stage-two .emission-three{transform:translate(465px,260px)}
+.spallation-animation.spall-stage-two .emission-four{transform:translate(235px,260px)}
+.spallation-animation.is-playing.spall-stage-two .spall-target{animation:spall-residue-after-emission .8s ease-out .7s both}
+.spallation-animation.is-playing.spall-stage-two .spall-emissions circle{opacity:0;animation-duration:2s;animation-timing-function:cubic-bezier(.2,.7,.25,1);animation-fill-mode:forwards}
+.spallation-animation.is-playing.spall-stage-two .emission-one{animation-name:spall-v2-out-one;animation-delay:0s}
+.spallation-animation.is-playing.spall-stage-two .emission-two{animation-name:spall-v2-out-two;animation-delay:.15s}
+.spallation-animation.is-playing.spall-stage-two .emission-three{animation-name:spall-v2-out-three;animation-delay:.3s}
+.spallation-animation.is-playing.spall-stage-two .emission-four{animation-name:spall-v2-out-four;animation-delay:.45s}
+@media(prefers-reduced-motion:reduce){
+ .spallation-animation.spall-stage-two .spall-target{transform:translate(350px,145px) scale(.78)!important;animation:none!important}
+ .spallation-animation.spall-stage-two .spall-ejected-nucleon{opacity:0!important;animation:none!important}
+ .spallation-animation.spall-stage-two .spall-emissions circle{opacity:1!important;animation:none!important}
+}
