@@ -228,3 +228,23 @@ body.lightbox-open{overflow:hidden}
 .spallation-animation.spall-stage-two .emission-two{transform:translate(455px,28px)}
 .spallation-animation.spall-stage-two .emission-three{transform:translate(465px,245px)}
 .spallation-animation.spall-stage-two .emission-four{transform:translate(250px,235px)}
+
+/* Spallation playback v2: CSS owns visible motion; JS only selects stages. */
+.spallation-animation.spall-stage-one .spall-projectile-dot{animation:spall-v2-proton 1.25s cubic-bezier(.2,.75,.25,1) forwards}
+.spallation-animation.spall-stage-one.is-playing .spall-target{animation:spall-v2-vibrate .18s linear 1.25s 14}
+.spallation-animation.spall-stage-one.is-playing .spall-excitation-glow{animation:spall-v2-glow .4s ease-in-out 1.2s 6 alternate}
+.spallation-animation.spall-stage-two .spall-emissions{opacity:1}
+.spallation-animation.spall-stage-two .spall-emissions circle{animation-duration:2s;animation-timing-function:cubic-bezier(.2,.7,.25,1);animation-fill-mode:forwards}
+.spallation-animation.spall-stage-two .emission-one{animation-name:spall-v2-out-one}
+.spallation-animation.spall-stage-two .emission-two{animation-name:spall-v2-out-two;animation-delay:.15s}
+.spallation-animation.spall-stage-two .emission-three{animation-name:spall-v2-out-three;animation-delay:.3s}
+.spallation-animation.spall-stage-two .emission-four{animation-name:spall-v2-out-four;animation-delay:.45s}
+.spallation-animation.spall-stage-two .spall-target{animation:spall-v2-residue .8s ease-out forwards}
+@keyframes spall-v2-proton{0%{transform:translateX(0);opacity:1}82%{transform:translateX(225px);opacity:1}100%{transform:translateX(225px);opacity:0}}
+@keyframes spall-v2-vibrate{0%{transform:translate(350px,145px) scale(1) rotate(0)}25%{transform:translate(354px,142px) scale(1.07) rotate(3deg)}50%{transform:translate(346px,148px) scale(.96) rotate(-3deg)}75%{transform:translate(353px,146px) scale(1.05) rotate(2deg)}100%{transform:translate(350px,145px) scale(1) rotate(0)}}
+@keyframes spall-v2-glow{from{opacity:.15}to{opacity:.85}}
+@keyframes spall-v2-residue{from{transform:translate(350px,145px) scale(1)}to{transform:translate(350px,145px) scale(.78)}}
+@keyframes spall-v2-out-one{0%{transform:translate(0,0);opacity:0}12%{opacity:1}100%{transform:translate(-105px,-100px);opacity:1}}
+@keyframes spall-v2-out-two{0%{transform:translate(0,0);opacity:0}12%{opacity:1}100%{transform:translate(105px,-117px);opacity:1}}
+@keyframes spall-v2-out-three{0%{transform:translate(0,0);opacity:0}12%{opacity:1}100%{transform:translate(115px,100px);opacity:1}}
+@keyframes spall-v2-out-four{0%{transform:translate(0,0);opacity:0}12%{opacity:1}100%{transform:translate(-100px,90px);opacity:1}}
