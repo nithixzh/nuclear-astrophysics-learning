@@ -109,7 +109,7 @@
 <p>The lecture gives approximate solar properties: radius about 7 × 10⁵ km, mass about 10³³ g, mean density about 1.4 g cm⁻³, surface temperature about 5800 K and luminosity about 10³³ erg s⁻¹.</p><p>For stars, the lecture introduces broad ranges: mass from about 0.1 to 100 solar masses, temperature from about 3000 to 50,000 K, and luminosity from about 10⁻⁴ to 10⁶ solar luminosities. It notes that most observed stars have masses comparable to or below the Sun's mass.</p><h3>Composition and metallicity</h3><figure class="lecture-figure"><img src="02-stellar-populations.jpg" alt="Lecture slide showing stellar populations and metallicity" loading="lazy"><figcaption>Stellar populations and metallicity. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 2, slide 3.</span></figcaption></figure><p>Hydrogen is the most abundant element in stars, followed by helium. In the terminology used in the lecture, elements from carbon onward are referred to as metals. Population I stars are described as younger and metal-rich; Population II stars as older and metal-poor. The Sun is classified as Population I.</p><p>Stars may occur in binary systems and in clusters. The lectures introduce interstellar space and the interstellar medium as the environment between stars.</p><figure class="lecture-figure"><img src="03-binary-stars-clusters.jpg" alt="Lecture slide showing binary stars and star clusters" loading="lazy"><figcaption>Binary stars and star clusters. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 2, slide 4.</span></figcaption></figure>
 <div class="star-variability-block">
   <h3>Variable and unusual stars</h3>
-  <p>The lecture also introduces stars whose observed brightness changes with time. The cause of the variation matters:</p>
+  <p>Examples of stellar variability include several different physical mechanisms:</p>
   <div class="three-card-grid">
     <article class="mini-card"><strong>Eclipsing binaries</strong><p>Two stars orbit one another; the measured light falls when one passes in front of the other.</p></article>
     <article class="mini-card"><strong>Pulsating stars</strong><p>The star's outer layers expand and contract, changing its radius, temperature and luminosity.</p></article>
@@ -136,7 +136,7 @@
     <button type="button" data-binary-toggle aria-pressed="false">Play orbit</button>
   </div>
   <p class="binary-status" data-binary-status aria-live="polite">Equal masses: both stars orbit at the same radius.</p>
-  <p class="note">The centre of mass remains fixed and M₁r₁ = M₂r₂. The separation is held fixed; this illustrates orbital geometry, not a full binary-star evolution model.</p>
+  <p class="note">The centre of mass remains fixed and M₁r₁ = M₂r₂. At fixed separation, the angular rate scales with √(M₁ + M₂) for circular Keplerian orbits; the displayed time unit is schematic, not calibrated to a real binary period.</p>
 </div>
 
 <div class="nebula-type-grid">
@@ -208,7 +208,7 @@
 </figure>
 <div class="cosmic-scale-grid">
   <article class="mini-card"><strong>Solar system</strong><p>Planetary distances are measured in astronomical units (AU).</p></article>
-  <article class="mini-card"><strong>Milky Way</strong><p>Roughly 100,000 light-years across in the lecture's order-of-magnitude picture.</p></article>
+  <article class="mini-card"><strong>Milky Way</strong><p>Roughly 100,000 light-years across as an approximate reference scale; the drawing is not to scale.</p></article>
   <article class="mini-card"><strong>Observable universe</strong><p>Contains vast numbers of galaxies separated by expanding cosmic space.</p></article>
 </div>
 <h3>Four observational signposts</h3>
@@ -237,7 +237,7 @@
 <div class="chart-legend"><span><i class="legend-even"></i>Even-A series</span><span><i class="legend-odd"></i>Odd-A series</span><span class="chart-note">Hover over a curve for details. Feature buttons highlight regions without zooming.</span></div>
 <p id="feature-text" class="feedback" aria-live="polite">The plotted abundance spans a wide range of mass numbers, with a steep overall decline and local peaks.</p>
 <p class="note"><strong>How to read the graph:</strong> The horizontal coordinate is mass number A, not atomic number Z. Each point is N(A) = Σ<sub>Z</sub> N(Z,A). The tooltip lists every isotope that contributes to that sum, so an isobar can include more than one element.</p>
-<p class="note"><strong>Data source and method:</strong> The reconstruction uses all 287 isotope entries across 83 elements in Table A13 of Lodders, Bergemann &amp; Palme (2025), normalized to ΣSi = 10⁶. These entries produce 211 distinct mass numbers; 210 positive values are plotted on the logarithmic axis. The zero-abundance <sup>147</sup>Sm entry is retained in the CSV but cannot appear on a log axis. Table A13 has no entries for A = 210–231, so the gap is left blank. No interpolation is used. The source markers * and ^ are preserved.</p><p class="note"><strong>Research references:</strong> <a href="https://doi.org/10.1007/s11214-025-01146-w" target="_blank" rel="noopener noreferrer">Lodders, Bergemann &amp; Palme (2025), Table A13</a>; <a href="https://ntrs.nasa.gov/api/citations/20250008646/downloads/AbundancesLodders_suppl.pdf?attachment=true" target="_blank" rel="noopener noreferrer">official supplementary PDF</a>; <a href="https://arxiv.org/abs/2503.05402" target="_blank" rel="noopener noreferrer">Bergemann, Lodders &amp; Palme (2025), Fig. 8</a>. <a href="isotope-abundances-lodders-2025.csv" download>Download the complete isotope table (CSV)</a>.</p>
+<p class="note"><strong>Data source and method:</strong> The reconstruction uses all 287 isotope entries across 83 elements in Table A13 of Lodders, Bergemann &amp; Palme (2025), normalized to ΣSi = 10⁶. These entries produce 211 distinct mass numbers; 210 positive values are plotted on the logarithmic axis. The zero-abundance <sup>147</sup>Sm entry is retained in the CSV but cannot appear on a log axis. Table A13 has no entries for A = 210–231, so the gap is left blank. No interpolation is used. The source markers are preserved: * denotes long-lived radioactive nuclides (half-lives up to 10¹² years); ^ denotes nuclides with half-lives above 10¹² years, treated as stable for this purpose.</p><p class="note"><strong>Research references:</strong> <a href="https://doi.org/10.1007/s11214-025-01146-w" target="_blank" rel="noopener noreferrer">Lodders, Bergemann &amp; Palme (2025), Table A13</a>; <a href="https://ntrs.nasa.gov/api/citations/20250008646/downloads/AbundancesLodders_suppl.pdf?attachment=true" target="_blank" rel="noopener noreferrer">official supplementary PDF</a>; <a href="https://arxiv.org/abs/2503.05402" target="_blank" rel="noopener noreferrer">Bergemann, Lodders &amp; Palme (2025), Fig. 8</a>. <a href="isotope-abundances-lodders-2025.csv" download>Download the complete isotope table (CSV)</a>.</p>
 <figure class="lecture-figure"><img src="05-solar-system-abundance-graph.jpg" alt="Original two-panel solar-system elemental abundance graph from Lecture 3 slide 6" loading="lazy"><figcaption>Original lecture abundance graph for direct comparison with the interactive reconstruction. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 3, slide 6.</span></figcaption></figure>
 <figure class="lecture-figure"><img src="06-even-odd-abundance-explanation.jpg" alt="Lecture slide explaining even and odd mass-number abundance patterns" loading="lazy"><figcaption>Even-A and odd-A abundance discussion. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 3, slide 7.</span></figcaption></figure>
 <figure class="lecture-figure"><img src="07-cosmic-ray-spallation.jpg" alt="Lecture slide illustrating cosmic-ray spallation and light-element production" loading="lazy"><figcaption>Cosmic-ray spallation and the Li-Be-B discussion. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 3, slide 9.</span></figcaption></figure>
@@ -338,7 +338,7 @@
     <article class="mini-card"><strong>⁹⁹Tc</strong><span class="half-life-value">≈ 2.1 × 10⁵ years</span><p>Short enough that its presence points to relatively recent nucleosynthesis and transport.</p></article>
   </div>
   <p class="note">Technetium has no stable isotopes. Detecting it in a stellar atmosphere is evidence that the star can make and bring newly synthesized material to its surface.</p>
-</div><h3>Aluminium-26</h3><p>The final lecture introduces the discrete energy levels of <sup class="nuclide-mass">26</sup>Al and its radioactive decay. The ground state (half-life ≈ 7.17 × 10⁵ years) decays by β⁺ emission and electron capture (EC), feeding an excited state of <sup class="nuclide-mass">26</sup>Mg. That daughter state emits the 1809 keV gamma ray as it de-excites. The long half-life allows <sup class="nuclide-mass">26</sup>Al to be transported from its production site into the interstellar medium before it decays.</p><p class="correction-note"><strong>Physics correction:</strong> The course transcript labels the transition as β⁺ / EC. That sign is inconsistent with <sup class="nuclide-mass">26</sup>Al (Z = 13) → <sup class="nuclide-mass">26</sup>Mg (Z = 12). The ground state decays by β⁺ emission and electron capture (EC); the 228 keV isomer decays predominantly by β⁺ emission to the <sup class="nuclide-mass">26</sup>Mg ground state.</p><h3>Interactive energy-level illustration</h3>
+</div><h3>Aluminium-26</h3><p>The final lecture introduces the discrete energy levels of <sup class="nuclide-mass">26</sup>Al and its radioactive decay. The ground state (half-life ≈ 7.17 × 10⁵ years) decays by β⁺ emission and electron capture (EC), feeding an excited state of <sup class="nuclide-mass">26</sup>Mg. That daughter state emits the 1809 keV gamma ray as it de-excites. The long half-life allows <sup class="nuclide-mass">26</sup>Al to be transported from its production site into the interstellar medium before it decays.</p><p class="correction-note"><strong>Physics correction:</strong> The course transcript labels the transition as β⁻. That sign is inconsistent with <sup class="nuclide-mass">26</sup>Al (Z = 13) → <sup class="nuclide-mass">26</sup>Mg (Z = 12). The ground state decays by β⁺ emission and electron capture (EC); the 228 keV isomer decays predominantly by β⁺ emission to the <sup class="nuclide-mass">26</sup>Mg ground state.</p><h3>Interactive energy-level illustration</h3>
 <p>The diagram separates the two <sup class="nuclide-mass">26</sup>Al decay paths discussed in the lecture. Select a path to highlight the transitions and read the corresponding half-life.</p>
 <div class="decay-explorer">
 <div class="decay-controls" role="group" aria-label="Select aluminium-26 decay path">
@@ -347,7 +347,7 @@
 </div>
 <svg class="decay-scheme" viewBox="0 0 760 410" role="img" aria-labelledby="decay-title decay-desc">
 <title id="decay-title">Simplified aluminium-26 energy-level and decay scheme</title>
-<desc id="decay-desc">The ground state of aluminium-26 beta decays to the 1809 keV excited state of magnesium-26, which emits an 1809 keV gamma ray to its ground state. A separate metastable aluminium-26 state at 228 keV beta decays to the magnesium-26 ground state.</desc>
+<desc id="decay-desc">The ground state of aluminium-26 decays by β⁺ emission and electron capture to the 1809 keV excited state of magnesium-26, which emits an 1809 keV gamma ray to its ground state. A separate metastable aluminium-26 state at 228 keV decays by β⁺ emission to the magnesium-26 ground state.</desc>
 <defs><marker id="decay-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="context-stroke" stroke-width="1.2"/></marker></defs>
 <text x="190" y="38" text-anchor="middle" class="svg-head"><tspan baseline-shift="super" font-size="13">26</tspan>Al</text><text x="570" y="38" text-anchor="middle" class="svg-head"><tspan baseline-shift="super" font-size="13">26</tspan>Mg</text>
 <text x="190" y="58" text-anchor="middle" class="svg-small">Aluminium-26 states</text><text x="570" y="58" text-anchor="middle" class="svg-small">Magnesium-26 states</text>
@@ -367,10 +367,10 @@
 </g>
 <g class="decay-route route-isomer" style="display:none">
 <path d="M290 286 C365 286 390 330 470 330" class="beta-arrow" marker-end="url(#decay-arrow)"/>
-<text x="380" y="292" class="svg-label" text-anchor="middle">β⁺ / EC decay</text>
+<text x="380" y="292" class="svg-label" text-anchor="middle">β⁺ decay</text>
 <path d="M190 298 L190 318" class="gamma-arrow"/>
 <text x="204" y="310" class="svg-small">Direct γ transition inhibited</text>
-<text x="380" y="383" text-anchor="middle" class="svg-small">Metastable-state half-life: approximately 6.34 seconds</text>
+<text x="380" y="383" text-anchor="middle" class="svg-small">Metastable-state half-life: approximately 6.35 seconds</text>
 </g>
 </svg>
 <div id="decay-explanation" class="decay-explanation" aria-live="polite"><strong>Ground-state route:</strong> <sup class="nuclide-mass">26</sup>Al undergoes β⁺ / EC decay to the 1809 keV excited state of <sup class="nuclide-mass">26</sup>Mg. The excited magnesium nucleus then emits a 1809 keV γ-ray and reaches its ground state.</div>
@@ -400,7 +400,7 @@
     <li><strong>E. M. Burbidge, G. R. Burbidge, W. A. Fowler &amp; F. Hoyle (1957).</strong> “Synthesis of the Elements in Stars.” <em>Reviews of Modern Physics</em>, 29, 547–650. <a href="https://doi.org/10.1103/RevModPhys.29.547" target="_blank" rel="noopener noreferrer">DOI: 10.1103/RevModPhys.29.547</a>.</li>
     <li><strong>A. G. W. Cameron (1957).</strong> “Nuclear Reactions in Stars and Nucleogenesis.” <em>Publications of the Astronomical Society of the Pacific</em>, 69, 201–222. <a href="https://doi.org/10.1086/127051" target="_blank" rel="noopener noreferrer">DOI: 10.1086/127051</a>.</li>
     <li><strong>J. A. Johnson (2019).</strong> “Populating the periodic table: Nucleosynthesis of the elements.” <em>Science</em>, 363(6426), 474–478. <a href="https://doi.org/10.1126/science.aau9540" target="_blank" rel="noopener noreferrer">DOI: 10.1126/science.aau9540</a>.</li>
-    <li><strong>J. N. Goswami.</strong> “Stellar Nucleosynthesis.” This is the title/name given in the course discussion; the course material available here does not provide enough bibliographic information to verify a journal, year or DOI, so those details are intentionally not guessed.</li>
+    <li><strong>J. N. Goswami, course-mentioned reading on stellar nucleosynthesis.</strong> A likely related publication is “Short-lived nuclides in the early solar system: the stellar connection,” <em>New Astronomy Reviews</em>, 48(1–4), 125–132 (2004), <a href="https://doi.org/10.1016/j.newar.2003.11.018" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.newar.2003.11.018</a>. This is a provisional match; the original course reference must be checked before treating it as confirmed.</li>
   </ul>
   <h3>Books mentioned in the course</h3>
   <ul class="reference-list">
@@ -419,7 +419,6 @@
     <li>Lecture 2, slide 3: stellar populations.</li>
     <li>Lecture 2, slide 4: binary stars and clusters.</li>
     <li>Lecture 3, slide 6: solar-system abundance curve and even/odd-A comparison. The interactive graph is reconstructed from Table A13, summing all isotope entries at each mass number; the lecture slide is retained as the visual reference.</li>
-    <li>Lecture 3, slide 7: even-A abundance pattern and neutron-magic-number discussion.</li>
     <li>Lecture 4, slide 4: technetium evidence in stellar spectra.</li>
     <li>Lecture 5, slides 4–5: <sup>26</sup>Al decay-level scheme and the 1809 keV observation.</li>
   </ul></section>
