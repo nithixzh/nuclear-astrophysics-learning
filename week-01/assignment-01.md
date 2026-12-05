@@ -84,7 +84,9 @@ D. The isotope must be primordial and cannot be synthesized in stars.
 
 The solar-system abundance curve shows a prominent peak near iron. Which explanation is given in the Week 1 lectures for this feature?
 
-A. Iron is the most energetically stable element.  
+The lecture calls this the iron peak. More precisely, the binding-energy-per-nucleon maximum lies in the iron/nickel region, with ⁶²Ni slightly above ⁵⁶Fe.
+
+A. Iron-group nuclei lie near the maximum in binding energy per nucleon.  
 B. Iron is the most abundant element in the Universe.  
 C. Iron is produced only by cosmic-ray interactions.  
 D. Iron has no nuclear binding energy.
