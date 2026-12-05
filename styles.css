@@ -223,3 +223,8 @@ body.lightbox-open{overflow:hidden}
 @keyframes spall-emit-two{0%{transform:translate(350px,145px)}100%{transform:translate(455px,28px)}}
 @keyframes spall-emit-three{0%{transform:translate(350px,145px)}100%{transform:translate(465px,245px)}}
 @keyframes spall-emit-four{0%{transform:translate(350px,145px)}100%{transform:translate(250px,235px)}}
+
+.spallation-animation.spall-stage-two .emission-one{transform:translate(255px,45px)}
+.spallation-animation.spall-stage-two .emission-two{transform:translate(455px,28px)}
+.spallation-animation.spall-stage-two .emission-three{transform:translate(465px,245px)}
+.spallation-animation.spall-stage-two .emission-four{transform:translate(250px,235px)}
