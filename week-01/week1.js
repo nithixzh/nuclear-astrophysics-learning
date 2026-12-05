@@ -184,7 +184,7 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
    function resetVisuals(){
     if(projectile){projectile.setAttribute('cx','55');projectile.setAttribute('cy','145');projectile.style.opacity='1';}
     if(target)target.setAttribute('transform','translate(350 145)');
-    emissions.forEach(p=>{p.setAttribute('cx','350');p.setAttribute('cy','145');p.style.removeProperty('opacity');p.style.removeProperty('transform');});
+    emissions.forEach(p=>{p.setAttribute('cx','0');p.setAttribute('cy','0');p.style.removeProperty('opacity');p.style.removeProperty('transform');});
    }
    function setStage(stage,playAnimation=true){
     if(sequenceTimer){clearTimeout(sequenceTimer);sequenceTimer=null;}
