@@ -234,7 +234,7 @@ body.lightbox-open{overflow:hidden}
 .spallation-animation.spall-stage-one.is-playing .spall-target{animation:spall-v2-vibrate .18s linear 1.25s 14}
 .spallation-animation.spall-stage-one.is-playing .spall-excitation-glow{animation:spall-v2-glow .4s ease-in-out 1.2s 6 alternate}
 .spallation-animation.spall-stage-two .spall-emissions{opacity:1}
-.spallation-animation.spall-stage-two .spall-emissions circle{animation-duration:2s;animation-timing-function:cubic-bezier(.2,.7,.25,1);animation-fill-mode:forwards}
+.spallation-animation.spall-stage-two .spall-emissions circle{transform-box:view-box;transform-origin:0 0;animation-duration:2s;animation-timing-function:cubic-bezier(.2,.7,.25,1);animation-fill-mode:forwards}
 .spallation-animation.spall-stage-two .emission-one{animation-name:spall-v2-out-one}
 .spallation-animation.spall-stage-two .emission-two{animation-name:spall-v2-out-two;animation-delay:.15s}
 .spallation-animation.spall-stage-two .emission-three{animation-name:spall-v2-out-three;animation-delay:.3s}
@@ -244,19 +244,12 @@ body.lightbox-open{overflow:hidden}
 @keyframes spall-v2-vibrate{0%{transform:translate(350px,145px) scale(1) rotate(0)}25%{transform:translate(354px,142px) scale(1.07) rotate(3deg)}50%{transform:translate(346px,148px) scale(.96) rotate(-3deg)}75%{transform:translate(353px,146px) scale(1.05) rotate(2deg)}100%{transform:translate(350px,145px) scale(1) rotate(0)}}
 @keyframes spall-v2-glow{from{opacity:.15}to{opacity:.85}}
 @keyframes spall-v2-residue{from{transform:translate(350px,145px) scale(1)}to{transform:translate(350px,145px) scale(.78)}}
-@keyframes spall-v2-out-one{0%{transform:translate(320px,120px);opacity:0}12%{opacity:1}100%{transform:translate(255px,55px);opacity:1}}
-@keyframes spall-v2-out-two{0%{transform:translate(382px,119px);opacity:0}12%{opacity:1}100%{transform:translate(450px,48px);opacity:1}}
-@keyframes spall-v2-out-three{0%{transform:translate(390px,177px);opacity:0}12%{opacity:1}100%{transform:translate(460px,240px);opacity:1}}
-@keyframes spall-v2-out-four{0%{transform:translate(315px,178px);opacity:0}12%{opacity:1}100%{transform:translate(250px,235px);opacity:1}}
-.spallation-animation .spall-ejection-arrows{opacity:0;pointer-events:none}
-.spallation-animation.spall-stage-two .spall-ejection-arrows{opacity:1}
-.spallation-animation.spall-stage-two .eject-arrow{stroke-dasharray:100;stroke-dashoffset:100;animation:spall-arrow-draw .9s ease-out forwards}
-.spallation-animation.spall-stage-two .arrow-two{animation-delay:.12s}
-.spallation-animation.spall-stage-two .arrow-three{animation-delay:.24s}
-.spallation-animation.spall-stage-two .arrow-four{animation-delay:.36s}
-@keyframes spall-arrow-draw{to{stroke-dashoffset:0}}
+@keyframes spall-v2-out-one{0%{transform:translate(305px,95px);opacity:0}12%{opacity:1}100%{transform:translate(245px,35px);opacity:1}}
+@keyframes spall-v2-out-two{0%{transform:translate(395px,95px);opacity:0}12%{opacity:1}100%{transform:translate(455px,35px);opacity:1}}
+@keyframes spall-v2-out-three{0%{transform:translate(400px,195px);opacity:0}12%{opacity:1}100%{transform:translate(465px,260px);opacity:1}}
+@keyframes spall-v2-out-four{0%{transform:translate(300px,195px);opacity:0}12%{opacity:1}100%{transform:translate(235px,260px);opacity:1}}
 
-/* Reduced-motion fallback: show the ejection paths and particles without motion. */
+/* Reduced-motion fallback: show particles at their final positions without motion. */
 @media(prefers-reduced-motion:reduce){
  .spallation-animation.spall-stage-two .emission-one{opacity:1!important;transform:translate(255px,55px)!important}
  .spallation-animation.spall-stage-two .emission-two{opacity:1!important;transform:translate(450px,48px)!important}
