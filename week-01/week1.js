@@ -138,12 +138,13 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
 (function setupScienceAnimations(){
  document.querySelectorAll('.science-animation').forEach(widget=>{
   const type=widget.dataset.animation,readout=widget.querySelector('.animation-readout'),play=widget.querySelector('[data-play]'),reset=widget.querySelector('[data-reset]');
-  let timer=null,decayFrame=null;
+  let timer=null,decayFrame=null,spallFrame=null;
   const decayDot=widget.querySelector('.decay-dot'),gammaDot=widget.querySelector('.decay-gamma-dot');
   function stop(){
    widget.classList.remove('is-playing','spall-stage-one','spall-stage-two');
    if(timer){clearTimeout(timer);timer=null;}
    if(decayFrame){cancelAnimationFrame(decayFrame);decayFrame=null;}
+   if(spallFrame){cancelAnimationFrame(spallFrame);spallFrame=null;}
    if(play)play.textContent=type==='tunnel'?'Play comparison':type==='spallation'?'Play collision':type==='decay'?'Play decay':'Play';
   }
   function resetDecay(){
@@ -172,8 +173,33 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
    decayFrame=requestAnimationFrame(frame);
   }
   if(type==='spallation'){
-   const tabs=[...widget.querySelectorAll('[data-spall-stage]')],title=widget.querySelector('[data-spall-title]'),subtitle=widget.querySelector('[data-spall-subtitle]'),footer=widget.querySelector('[data-spall-footer]'),products=widget.querySelector('[data-spall-products]'),targetLabel=widget.querySelector('[data-spall-target-label]'),residueLabel=widget.querySelector('[data-spall-residue-label]'),playBoth=widget.querySelector('[data-spall-play]'),resetBoth=widget.querySelector('[data-spall-reset]');
-   function setStage(stage,animate=false){
+   const tabs=[...widget.querySelectorAll('[data-spall-stage]')];
+   const title=widget.querySelector('[data-spall-title]'),subtitle=widget.querySelector('[data-spall-subtitle]');
+   const footer=widget.querySelector('[data-spall-footer]'),products=widget.querySelector('[data-spall-products]');
+   const targetLabel=widget.querySelector('[data-spall-target-label]'),readout=widget.querySelector('[data-spall-readout]');
+   const playBoth=widget.querySelector('[data-spall-play]'),resetBoth=widget.querySelector('[data-spall-reset]');
+   const projectile=widget.querySelector('.spall-projectile-dot'),target=widget.querySelector('.spall-target');
+   const glow=widget.querySelector('.spall-excitation-glow'),emissions=[...widget.querySelectorAll('.spall-emissions circle')];
+   const destinations=[[255,45],[455,28],[465,245],[250,235]];
+   const startPositions=[[350,145],[350,145],[350,145],[350,145]];
+   const smooth=t=>t*t*(3-2*t);
+   function paint(stage,progress=0){
+    if(projectile){projectile.setAttribute('cx',stage===1?55+225*progress:280);projectile.style.opacity=stage===1?String(1-Math.max(0,(progress-.88)/.12)):'0.12';}
+    const vibration=stage===1?Math.sin(progress* Math.PI*30)*Math.min(1,progress*8)*(1-progress*.35):0;
+    if(target){
+     const scale=stage===2?1-.17*progress:1+vibration*.045;
+     const dx=stage===1?vibration*3:0,dy=stage===1?Math.cos(progress*Math.PI*30)*Math.min(1,progress*8)*3:0;
+     target.setAttribute('transform','translate('+(350+dx)+' '+(145+dy)+') scale('+scale+') rotate('+(vibration*2)+')');
+    }
+    if(glow)glow.style.opacity=stage===1?String(.12+.55*Math.min(1,progress*5)*(1-progress*.3)):String(.12*(1-progress));
+    emissions.forEach((particle,i)=>{
+     const [sx,sy]=startPositions[i],[ex,ey]=destinations[i];
+     const t=stage===2?smooth(progress):0;
+     particle.setAttribute('cx',sx+(ex-sx)*t);particle.setAttribute('cy',sy+(ey-sy)*t);
+     particle.style.opacity=stage===2?String(Math.min(1,progress*5)): '0';
+    });
+   }
+   function setStage(stage){
     widget.classList.remove('spall-stage-one','spall-stage-two','is-playing');
     widget.classList.add(stage===1?'spall-stage-one':'spall-stage-two');
     tabs.forEach(tab=>{const selected=Number(tab.dataset.spallStage)===stage;tab.classList.toggle('active',selected);tab.setAttribute('aria-pressed',String(selected));});
@@ -181,25 +207,36 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
      title.textContent='STAGE 1 · IMPACT AND NUCLEAR EXCITATION';
      subtitle.textContent='The proton hits the C/O nucleus; the nucleons begin a rapid collective vibration.';
      footer.textContent='The impact deposits energy: the nucleus is now in an excited, vibrating state.';
-     products.textContent='Excited nucleus: nucleons vibrate';
-     targetLabel.textContent='Carbon / oxygen target';
-     residueLabel.textContent='Excited remnant';
-     readout.textContent='Stage 1: the incoming proton hits the target. Energy is transferred to its nucleons, leaving the nuclear system highly excited. Watch the nucleus vibrate before it emits particles.';
+     products.textContent='Excited nucleus: nucleons vibrate';targetLabel.textContent='Carbon / oxygen target';
+     readout.textContent='Stage 1: the incoming proton strikes the target, transfers energy to its nucleons and leaves the nuclear system highly excited.';
+     paint(1,0);
     }else{
      title.textContent='STAGE 2 · PARTICLE EMISSION / DE-EXCITATION';
      subtitle.textContent='The excited nucleus sheds particles; the remaining nucleus is smaller and less excited.';
      footer.textContent='Emitted nucleons carry away energy; a cooler residual nucleus remains.';
-     products.textContent='Neutrons and protons emitted';
-     targetLabel.textContent='Excited target nucleus';
-     residueLabel.textContent='Lighter residual nucleus';
-     readout.textContent='Stage 2: the excited nucleus emits neutrons and protons. These particles carry away energy, leaving a lighter, less excited residual nucleus. This statistical emission is called nuclear evaporation.';
+     products.textContent='Neutrons and protons emitted';targetLabel.textContent='Lighter residual nucleus';
+     readout.textContent='Stage 2: the excited remnant emits neutrons and protons, carrying away energy and leaving a lighter residual nucleus. This statistical emission is called nuclear evaporation.';
+     paint(2,1);
     }
-    if(animate){widget.classList.add('is-playing');}
+   }
+   function animateStage(stage,duration,done){
+    const startTime=performance.now();
+    function frame(now){
+     const p=Math.min(1,(now-startTime)/duration);paint(stage,p);
+     if(p<1)spallFrame=requestAnimationFrame(frame);else{spallFrame=null;if(done)done();}
+    }
+    spallFrame=requestAnimationFrame(frame);
    }
    tabs.forEach(tab=>tab.addEventListener('click',()=>{stop();setStage(Number(tab.dataset.spallStage));}));
    playBoth.addEventListener('click',()=>{
-    stop();setStage(1,true);playBoth.textContent='Impact → excitation…';
-    timer=setTimeout(()=>{setStage(2,true);playBoth.textContent='Particle emission…';timer=setTimeout(()=>{widget.classList.remove('is-playing');playBoth.textContent='Replay both stages';timer=null;},3000);},3600);
+    stop();setStage(1);widget.classList.add('is-playing');playBoth.textContent='Proton impact…';
+    animateStage(1,1250,()=>{
+     playBoth.textContent='Nuclear excitation…';
+     animateStage(1,2350,()=>{
+      setStage(2);widget.classList.add('is-playing');playBoth.textContent='Particle emission…';
+      animateStage(2,2200,()=>{widget.classList.remove('is-playing');playBoth.textContent='Replay both stages';});
+     });
+    });
    });
    resetBoth.addEventListener('click',()=>{stop();setStage(1);playBoth.textContent='Play both stages';});
    setStage(1);
