@@ -176,76 +176,53 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
    const tabs=[...widget.querySelectorAll('[data-spall-stage]')];
    const title=widget.querySelector('[data-spall-title]'),subtitle=widget.querySelector('[data-spall-subtitle]');
    const footer=widget.querySelector('[data-spall-footer]'),products=widget.querySelector('[data-spall-products]');
-   const targetLabel=widget.querySelector('[data-spall-target-label]'),readout=widget.querySelector('[data-spall-readout]');
+   const targetLabel=widget.querySelector('[data-spall-target-label]'),stageReadout=widget.querySelector('[data-spall-readout]');
    const playBoth=widget.querySelector('[data-spall-play]'),resetBoth=widget.querySelector('[data-spall-reset]');
    const projectile=widget.querySelector('.spall-projectile-dot'),target=widget.querySelector('.spall-target');
-   const glow=widget.querySelector('.spall-excitation-glow'),emissions=[...widget.querySelectorAll('.spall-emissions circle')];
-   const destinations=[[255,45],[455,28],[465,245],[250,235]];
-   const startPositions=[[350,145],[350,145],[350,145],[350,145]];
-   const smooth=t=>t*t*(3-2*t);
-   function paint(stage,progress=0){
-    if(projectile){projectile.setAttribute('cx',stage===1?55+225*progress:280);projectile.style.opacity=stage===1?String(1-Math.max(0,(progress-.88)/.12)):'0.12';}
-    const vibration=stage===1?Math.sin(progress* Math.PI*30)*Math.min(1,progress*8)*(1-progress*.35):0;
-    if(target){
-     const scale=stage===2?1-.17*progress:1+vibration*.045;
-     const dx=stage===1?vibration*3:0,dy=stage===1?Math.cos(progress*Math.PI*30)*Math.min(1,progress*8)*3:0;
-     target.setAttribute('transform','translate('+(350+dx)+' '+(145+dy)+') scale('+scale+') rotate('+(vibration*2)+')');
-    }
-    if(glow)glow.style.opacity=stage===1?String(.12+.55*Math.min(1,progress*5)*(1-progress*.3)):String(.12*(1-progress));
-    emissions.forEach((particle,i)=>{
-     const [sx,sy]=startPositions[i],[ex,ey]=destinations[i];
-     const t=stage===2?smooth(progress):0;
-     particle.setAttribute('cx',sx+(ex-sx)*t);particle.setAttribute('cy',sy+(ey-sy)*t);
-     particle.style.opacity=stage===2?String(Math.min(1,progress*5)): '0';
-    });
+   const emissions=[...widget.querySelectorAll('.spall-emissions circle')];
+   let sequenceTimer=null;
+   function resetVisuals(){
+    if(projectile){projectile.setAttribute('cx','55');projectile.setAttribute('cy','145');projectile.style.opacity='1';}
+    if(target)target.setAttribute('transform','translate(350 145)');
+    emissions.forEach(p=>{p.setAttribute('cx','350');p.setAttribute('cy','145');p.style.opacity='0';p.style.transform='none';});
    }
-   function setStage(stage){
+   function setStage(stage,playAnimation=true){
+    if(sequenceTimer){clearTimeout(sequenceTimer);sequenceTimer=null;}
     widget.classList.remove('spall-stage-one','spall-stage-two','is-playing');
+    resetVisuals();
     widget.classList.add(stage===1?'spall-stage-one':'spall-stage-two');
     tabs.forEach(tab=>{const selected=Number(tab.dataset.spallStage)===stage;tab.classList.toggle('active',selected);tab.setAttribute('aria-pressed',String(selected));});
     if(stage===1){
      title.textContent='STAGE 1 · IMPACT AND NUCLEAR EXCITATION';
-     subtitle.textContent='The proton hits the C/O nucleus; the nucleons begin a rapid collective vibration.';
-     footer.textContent='The impact deposits energy: the nucleus is now in an excited, vibrating state.';
+     subtitle.textContent='The incoming proton strikes the C/O nucleus, then the excited nucleus vibrates.';
+     footer.textContent='Energy is transferred to the nucleus, leaving an excited remnant.';
      products.textContent='Excited nucleus: nucleons vibrate';targetLabel.textContent='Carbon / oxygen target';
-     readout.textContent='Stage 1: the incoming proton strikes the target, transfers energy to its nucleons and leaves the nuclear system highly excited.';
-     paint(1,0);
+     stageReadout.textContent='Watch the proton travel into the target. The nucleus then vibrates to represent the energy deposited by the collision.';
     }else{
      title.textContent='STAGE 2 · PARTICLE EMISSION / DE-EXCITATION';
-     subtitle.textContent='The excited nucleus sheds particles; the remaining nucleus is smaller and less excited.';
-     footer.textContent='Emitted nucleons carry away energy; a cooler residual nucleus remains.';
+     subtitle.textContent='The excited remnant emits nucleons and settles into a smaller nucleus.';
+     footer.textContent='Emitted particles carry away energy; a lighter residual nucleus remains.';
      products.textContent='Neutrons and protons emitted';targetLabel.textContent='Lighter residual nucleus';
-     readout.textContent='Stage 2: the excited remnant emits neutrons and protons, carrying away energy and leaving a lighter residual nucleus. This statistical emission is called nuclear evaporation.';
-     paint(2,1);
+     stageReadout.textContent='Watch neutrons and protons leave the excited remnant. The remaining nucleus is lighter and less excited.';
     }
-   }
-   function animateStage(stage,duration,done){
-    const startTime=performance.now();
-    function frame(now){
-     const p=Math.min(1,(now-startTime)/duration);paint(stage,p);
-     if(p<1)spallFrame=requestAnimationFrame(frame);else{spallFrame=null;if(done)done();}
-    }
-    spallFrame=requestAnimationFrame(frame);
+    if(playAnimation)widget.classList.add('is-playing');
    }
    tabs.forEach(tab=>tab.addEventListener('click',()=>{stop();setStage(Number(tab.dataset.spallStage));}));
    playBoth.addEventListener('click',()=>{
-    stop();setStage(1);playBoth.textContent='Proton impact…';
-    animateStage(1,1250,()=>{
-     playBoth.textContent='Nuclear excitation…';
-     animateStage(1,2350,()=>{
-      setStage(2);playBoth.textContent='Particle emission…';
-      animateStage(2,2200,()=>{widget.classList.remove('is-playing');playBoth.textContent='Replay both stages';});
-     });
-    });
+    stop();setStage(1,true);playBoth.textContent='Proton impact and excitation…';
+    sequenceTimer=setTimeout(()=>{
+     setStage(2,true);playBoth.textContent='Particle emission…';
+     sequenceTimer=setTimeout(()=>{widget.classList.remove('is-playing');playBoth.textContent='Replay both stages';sequenceTimer=null;},2600);
+    },3600);
    });
-   resetBoth.addEventListener('click',()=>{stop();setStage(1);playBoth.textContent='Play both stages';});
-   setStage(1);
+   resetBoth.addEventListener('click',()=>{stop();if(sequenceTimer)clearTimeout(sequenceTimer);sequenceTimer=null;setStage(1,false);playBoth.textContent='Play both stages';});
+   setStage(1,false);
   }
   function run(){
    stop();void widget.offsetWidth;widget.classList.add('is-playing');
    if(play)play.textContent='Replay';
    if(type==='tunnel')readout.textContent='Classical: '+(widget.classList.contains('energy-above-barrier')?'E is above the barrier, so the particle crosses it.':'E is below the barrier, so the particle reflects. Quantum: the transmitted tail grows as E increases.');
-   if(type==='spallation')readout.textContent='Collision! The target fragments into lighter nuclei. The exact products depend on the reaction channel.';
+
    if(type==='decay'){readout.textContent='Step 1: β⁻ decay follows the dotted curve to excited magnesium-26. Step 2: the marker follows the 1809 keV gamma transition down to the ground state.';animateDecay();}
    timer=setTimeout(()=>{widget.classList.remove('is-playing');if(play)play.textContent='Replay';},type==='tunnel'?5000:type==='spallation'?1800:type==='decay'?3600:4200);
   }
