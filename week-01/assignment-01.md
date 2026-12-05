@@ -82,9 +82,7 @@ D. The isotope must be primordial and cannot be synthesized in stars.
 ## Q6. The iron abundance peak
 **7 marks · Medium · Conceptual · MCQ**
 
-The solar-system abundance curve shows a prominent peak near iron. Which explanation is given in the Week 1 lectures for this feature?
-
-The lecture calls this the iron peak. More precisely, the binding-energy-per-nucleon maximum lies in the iron/nickel region, with ⁶²Ni slightly above ⁵⁶Fe.
+The solar-system abundance curve shows a prominent peak near iron. Which nuclear-physics feature helps explain this peak?
 
 A. Iron-group nuclei lie near the maximum in binding energy per nucleon.  
 B. Iron is the most abundant element in the Universe.  
