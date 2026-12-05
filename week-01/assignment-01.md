@@ -141,15 +141,15 @@ B. Telescope B has a limit 1.125 times smaller than A.
 C. Both telescopes have the same angular-resolution limit.  
 D. Telescope B has a limit 1.50 times smaller than A.
 
-## Q12. Light-element abundance
+## Q12. Technetium in stellar spectra
 **4 marks · Medium · Understanding-based · MCQ**
 
-Which group contains the three elements that show a marked deficiency in cosmic abundances compared with many neighbouring elements?
+A red-giant star’s spectrum shows absorption lines from technetium. Why is this observation important for stellar nucleosynthesis?
 
-A. Carbon, nitrogen and oxygen  
-B. Lithium, beryllium and boron  
-C. Neon, sodium and magnesium  
-D. Silicon, sulfur and argon
+A. Technetium has stable isotopes that survive unchanged for billions of years.  
+B. Technetium has no stable isotopes, so its presence indicates recent synthesis and transport to the stellar surface.  
+C. Technetium can only be produced by cosmic-ray spallation in interstellar space.  
+D. The lines prove that the stellar surface temperature exceeds one million kelvin.
 
 ## Q13. Comparing stellar metallicities
 **6 marks · Hard · Understanding-based · MCQ**
@@ -325,14 +325,14 @@ For telescope B:
 
 The ratios are equal, so both telescopes have the same angular-resolution limit.
 
-## Q12. Light-element abundance
+## Q12. Technetium in stellar spectra
 **Correct answer: B**
 
 - **Category:** Understanding-based
 - **Difficulty:** Medium
 - **Type:** MCQ
 
-Lithium, beryllium and boron are notably underabundant compared with many neighbouring elements. Their low cosmic abundances are connected to the limited production and efficient destruction of these nuclei in many stellar environments.
+Technetium has no stable isotopes. In evolved stars, detecting technetium at the surface indicates that it was synthesized inside the star and transported outward by mixing; its radioactive isotopes decay on timescales short compared with stellar ages.
 
 ## Q13. Interpreting stellar populations
 **Correct answer: B**
