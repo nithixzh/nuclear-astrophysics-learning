@@ -354,3 +354,20 @@ body.lightbox-open{overflow:hidden}
 .tc-animation-controls button{background:#172941;color:#eef4ff;border:1px solid #47627f;border-radius:5px;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer}
 @media(max-width:600px){.tc-evidence-animation{padding:10px}.tc-animation-controls{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.tc-evidence-animation .tc-stage-spectrum,.tc-evidence-animation .tc-stage-match{transition:none}}
+
+
+/* Week 1: nebula-collapse and stellar-matter-cycle animations. */
+.stellar-process-widget{margin:18px 0 24px;padding:15px;border:1px solid #38516c;border-radius:9px;background:linear-gradient(145deg,#0b1728,#101f32);color:#c5d1df}
+.stellar-process-widget h3{margin:0 0 8px;color:#79d9e8}
+.stellar-process-widget>p{line-height:1.65}
+.stellar-process-widget .process-visual{overflow:hidden;border:1px solid #263b54;border-radius:7px;background:#07111e}
+.stellar-process-widget svg{display:block;width:100%;height:auto}
+.stellar-process-widget svg text{fill:#c2ccda;font-size:14px}
+.stellar-process-widget .process-scene{opacity:0;transition:opacity .45s ease}
+.stellar-process-widget .process-scene.is-active{opacity:1}
+.stellar-process-widget .process-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.stellar-process-widget .process-controls button{background:#172941;color:#eef4ff;border:1px solid #47627f;border-radius:5px;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer}
+.stellar-process-widget [data-process-status]{color:#aebdd0;font-size:12px}
+.stellar-process-widget .process-note{margin:10px 0 0;color:#aebdd0;font-size:12px;line-height:1.6}
+@media(max-width:600px){.stellar-process-widget{padding:10px}.stellar-process-widget .process-controls{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){.stellar-process-widget .process-scene{transition:none}}
