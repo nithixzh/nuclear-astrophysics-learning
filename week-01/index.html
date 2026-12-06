@@ -132,7 +132,26 @@
 <div class="process-controls"><button type="button" data-process-prev>Previous</button><button type="button" data-process-play>Play cycle</button><button type="button" data-process-next>Next</button><button type="button" data-process-reset>Reset</button><span data-process-status aria-live="polite">Stage 1 of 4: interstellar cloud</span></div>
 <p class="process-note">Not every star ends in a supernova. The lecture uses stellar explosions as an example of material returned to space; the broader cycle also includes other forms of stellar mass loss.</p>
 </div>
-<figure class="lecture-figure"><img src="01-metallicity-populations.jpg" alt="Lecture slide introducing metallicity and stellar populations" loading="lazy"><figcaption>Metallicity and stellar populations. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 2, slide 2.</span></figcaption></figure></section>
+<figure class="lecture-figure"><img src="01-metallicity-populations.jpg" alt="Lecture slide introducing metallicity and stellar populations" loading="lazy"><figcaption>Metallicity and stellar populations. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 2, slide 2.</span></figcaption></figure>
+<div class="scale-explorer" data-scale-explorer>
+  <div class="scale-explorer-heading">
+    <div><span class="scale-kicker">COSMIC SCALE · LECTURE 02</span><h3>Zooming out: from Earth to the Universe</h3></div>
+    <span class="scale-schematic-label">HIERARCHY · NOT TO SCALE</span>
+  </div>
+  <p>Move outward through the hierarchy discussed in the lecture. Each step contains the scale or population figures given by the professor.</p>
+  <div class="scale-steps" role="group" aria-label="Select a cosmic scale">
+    <button type="button" class="scale-step active" data-scale-step data-scale-title="Earth" data-scale-value="Diameter ≈ 13,000 km" data-scale-description="The lecture begins the size comparison with Earth, whose diameter is approximately 13,000 kilometres.">01 <span>Earth</span></button>
+    <button type="button" class="scale-step" data-scale-step data-scale-title="Solar System" data-scale-value="Diameter ≈ 287 billion km" data-scale-description="The lecture gives the Solar System a diameter of about 287 billion kilometres. This is the course figure used here, not a newly calculated boundary.">02 <span>Solar System</span></button>
+    <button type="button" class="scale-step" data-scale-step data-scale-title="Milky Way Galaxy" data-scale-value="Diameter ≈ 100,000 light years" data-scale-description="The Milky Way is a spiral galaxy containing roughly 100 billion stars. The lecture gives its diameter as about 100,000 light years and describes the Sun as being away from the galactic centre.">03 <span>Milky Way</span></button>
+    <button type="button" class="scale-step" data-scale-step data-scale-title="Universe" data-scale-value="Tens of billions of galaxies · about 10²² stars" data-scale-description="The lecture describes the Universe as a collection of galaxies. It estimates tens of billions of galaxies and about 10²² stars. It does not provide one numerical diameter for the Universe, so none is assigned here.">04 <span>Universe</span></button>
+  </div>
+  <div class="scale-readout" aria-live="polite">
+    <div class="scale-readout-top"><span>SELECTED SCALE</span><strong data-scale-title-output>Earth</strong></div>
+    <p data-scale-description-output>The lecture begins the size comparison with Earth, whose diameter is approximately 13,000 kilometres.</p>
+    <div class="scale-value" data-scale-value-output>Diameter ≈ 13,000 km</div>
+  </div>
+  <p class="scale-source-note">Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 2, printed pp. 22–25. The values are reproduced as presented in the course transcript.</p>
+</div></section>
 <section class="lesson-card topic-panel" data-topic="abundances" hidden><div class="source-tag">LECTURES 02–03 · ELEMENTAL ABUNDANCES</div><h2>5. Reading the elemental abundance curve</h2><p>The lecture discusses solar-system elemental abundances as a way to approach cosmic abundances. Two observational sources are introduced: the solar photosphere and carbonaceous chondrites. The lecturer notes the agreement between abundance curves obtained from these sources.</p><p>The broad features highlighted include the high abundance of hydrogen and helium, the low abundances of lithium, beryllium and boron, the rise toward carbon, an overall decline with local variations, and the higher abundance of even-mass-number nuclides compared with odd-mass-number nuclides.</p><figure class="lecture-figure"><img src="04-solar-abundance-sources.jpg" alt="Lecture slide comparing solar photosphere and carbonaceous chondrite abundance sources" loading="lazy"><figcaption>Abundance sources discussed in the lecture. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 3, slide 5.</span></figcaption></figure><div class="interactive abundance-widget">
 <h2>Explore the solar-system abundance curve</h2>
 <p>The graph plots isotope-specific protosolar abundances from the published numerical table against mass number. Even-A and odd-A isotopes are distinguished. Highlight a feature, adjust the mass-number range, or switch either series on and off.</p>
@@ -203,6 +222,34 @@
 <p><strong>Stage 2:</strong> The remnant de-excites by statistical emission, often called evaporation. It may emit further neutrons, protons or light clusters. The final residual nucleus is lighter than the original target.</p>
 <p><strong>Connection to the abundance dip:</strong> Spallation supplies Li, Be and B outside hot stellar interiors, where these fragile nuclei are readily destroyed by proton captures. It therefore helps explain why their cosmic abundances are low but not vanishingly small.</p>
 </details>
+</div>
+
+<div class="nucleosynthesis-map">
+  <div class="nucleosynthesis-map-heading">
+    <div><span class="nucleosynthesis-kicker">LECTURE 04 · THE THREE BROAD CATEGORIES</span><h3>Where do the elements come from?</h3></div>
+    <span class="scale-schematic-label">CONCEPTUAL MAP</span>
+  </div>
+  <p>The professor introduces three broad categories of nucleosynthesis. Select each pathway's numbered heading to highlight the corresponding group of elements.</p>
+  <div class="nucleosynthesis-pathways" role="group" aria-label="Three categories of nucleosynthesis">
+    <button type="button" class="nucleosynthesis-path active" data-nuc-path="primordial" aria-pressed="true">
+      <span class="nuc-number">01</span><strong>Primordial nucleosynthesis</strong><span class="nuc-origin">Early Universe · Big Bang</span>
+      <span class="nuc-elements"><i>H</i><i>He</i></span><span class="nuc-caption">Hydrogen and helium</span>
+    </button>
+    <button type="button" class="nucleosynthesis-path" data-nuc-path="cosmic" aria-pressed="false">
+      <span class="nuc-number">02</span><strong>Energetic-particle interactions</strong><span class="nuc-origin">Cosmic rays · Interstellar matter</span>
+      <span class="nuc-elements"><i>Li</i><i>Be</i><i>B</i></span><span class="nuc-caption">Lithium, beryllium and boron</span>
+    </button>
+    <button type="button" class="nucleosynthesis-path" data-nuc-path="stellar" aria-pressed="false">
+      <span class="nuc-number">03</span><strong>Stellar nucleosynthesis</strong><span class="nuc-origin">Nuclear processes in stars</span>
+      <span class="nuc-elements"><i>C</i><i>…</i></span><span class="nuc-caption">Carbon and elements beyond carbon</span>
+    </button>
+  </div>
+  <div class="nucleosynthesis-detail" aria-live="polite">
+    <strong data-nuc-title>01 · Primordial nucleosynthesis</strong>
+    <p data-nuc-description>The course associates primordial nucleosynthesis with the early Universe and the formation of hydrogen and helium nuclei.</p>
+  </div>
+  <p class="nucleosynthesis-note">This is the introductory classification used in Lecture 4. It follows the professor's broad grouping and is not intended as a complete modern inventory of every isotope or nucleosynthesis site. The cosmic-ray category is the course's explanation for Li, Be and B; the stellar category is introduced for carbon and elements beyond carbon.</p>
+  <p class="scale-source-note">Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 4, printed pp. 46–47.</p>
 </div>
 </div></section>
 <section class="lesson-card topic-panel" data-topic="evidence" hidden><div class="source-tag">LECTURES 03–05 · EVIDENCE OF NUCLEOSYNTHESIS</div><h2>6. Evidence that elements are being made</h2><h3>Technetium in stars</h3><figure class="lecture-figure"><img src="08-technetium-stellar-evidence.jpg" alt="Original lecture slide showing technetium evidence in stellar spectra" loading="lazy"><figcaption>Technetium in stellar spectra. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 4, slide 4.</span></figcaption></figure><p>The lecture describes the identification of technetium in stellar spectra as evidence that nucleosynthesis is not only an ancient event. Because technetium has no stable isotopes, its presence in a star points to production on a relatively recent stellar timescale. The lecture discusses this in connection with Paul Merrill's work.</p>
@@ -314,5 +361,5 @@
 </div>
 </main>
 <footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>WEEK 01 · FOUNDATIONS</span></footer>
-<script src="week1.js?v=20261206-nebula-matter-cycle-v13"></script>
+<script src="week1.js?v=20261206-scale-nucleosynthesis-v14"></script>
 </body></html>
