@@ -304,3 +304,56 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
   show(0);
  });
 })();
+
+
+/* Week 1 additions: galaxy/universe scale explorer and lecture nucleosynthesis categories. */
+(function setupCosmicScaleExplorer(){
+ const widget=document.querySelector('[data-scale-explorer]');
+ if(!widget)return;
+ const buttons=[...widget.querySelectorAll('[data-scale-step]')];
+ const title=widget.querySelector('[data-scale-title-output]');
+ const value=widget.querySelector('[data-scale-value-output]');
+ const description=widget.querySelector('[data-scale-description-output]');
+ buttons.forEach(button=>button.addEventListener('click',()=>{
+  buttons.forEach(item=>{
+   const active=item===button;
+   item.classList.toggle('active',active);
+   item.setAttribute('aria-pressed',String(active));
+  });
+  title.textContent=button.dataset.scaleTitle;
+  value.textContent=button.dataset.scaleValue;
+  description.textContent=button.dataset.scaleDescription;
+ }));
+})();
+
+(function setupNucleosynthesisMap(){
+ const widget=document.querySelector('.nucleosynthesis-map');
+ if(!widget)return;
+ const details={
+  primordial:{
+   title:'01 · Primordial nucleosynthesis',
+   description:'The course places this category immediately after the Big Bang. The early sequence described in the lecture leads to protons and neutrons, followed by the formation of hydrogen and helium nuclei.'
+  },
+  cosmic:{
+   title:'02 · Energetic-particle interactions',
+   description:'High-energy cosmic-ray particles interact with nuclei in interstellar matter. In the course overview, these interactions are associated with the production of lithium, beryllium and boron (Li, Be and B).'
+  },
+  stellar:{
+   title:'03 · Stellar nucleosynthesis',
+   description:'The lecture groups carbon and elements beyond carbon under stellar nucleosynthesis: their formation is associated with nuclear processes taking place in stars.'
+  }
+ };
+ const buttons=[...widget.querySelectorAll('[data-nuc-path]')];
+ const title=widget.querySelector('[data-nuc-title]');
+ const description=widget.querySelector('[data-nuc-description]');
+ buttons.forEach(button=>button.addEventListener('click',()=>{
+  const selected=button.dataset.nucPath;
+  buttons.forEach(item=>{
+   const active=item===button;
+   item.classList.toggle('active',active);
+   item.setAttribute('aria-pressed',String(active));
+  });
+  title.textContent=details[selected].title;
+  description.textContent=details[selected].description;
+ }));
+})();
