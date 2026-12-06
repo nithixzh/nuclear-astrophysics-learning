@@ -371,3 +371,38 @@ body.lightbox-open{overflow:hidden}
 .stellar-process-widget .process-note{margin:10px 0 0;color:#aebdd0;font-size:12px;line-height:1.6}
 @media(max-width:600px){.stellar-process-widget{padding:10px}.stellar-process-widget .process-controls{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.stellar-process-widget .process-scene{transition:none}}
+
+
+/* Week 1: Galaxy and Universe scale explorer. */
+.scale-explorer,.nucleosynthesis-map{margin:22px 0 8px;padding:18px;border:1px solid #38516c;border-radius:9px;background:linear-gradient(145deg,#0b1728,#101f32);color:#c5d1df}
+.scale-explorer-heading,.nucleosynthesis-map-heading{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.scale-kicker,.nucleosynthesis-kicker{display:block;margin-bottom:6px;color:#f2c77b;font:10px 'DM Mono',monospace;letter-spacing:.13em}
+.scale-explorer h3,.nucleosynthesis-map h3{margin:0 0 8px;color:#eef4ff;font-size:19px}
+.scale-schematic-label{padding:5px 8px;border:1px solid #47627f;border-radius:4px;color:#aebdd0;font:9px 'DM Mono',monospace;letter-spacing:.1em}
+.scale-explorer>p,.nucleosynthesis-map>p{font-size:13px;line-height:1.65}
+.scale-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0}
+.scale-step{min-height:66px;padding:10px 8px;border:1px solid #344c66;border-radius:7px;background:#101f32;color:#aebdd0;text-align:left;font:11px 'DM Mono',monospace;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.scale-step span{display:block;margin-top:7px;color:#eef4ff;font:600 12px Inter,system-ui,sans-serif}
+.scale-step.active{border-color:#79d9e8;background:#173047;color:#79d9e8;box-shadow:inset 0 0 0 1px #79d9e8}
+.scale-readout{padding:16px;border:1px solid #3b5874;border-radius:7px;background:#0a1524}
+.scale-readout-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.scale-readout-top>span{color:#79d9e8;font:10px 'DM Mono',monospace;letter-spacing:.12em}
+.scale-readout-top strong{color:#f2c77b;font-size:18px}
+.scale-readout p{margin:10px 0;color:#c5d1df;font-size:13px;line-height:1.65}
+.scale-value{display:inline-block;margin-top:2px;padding:7px 10px;border-left:3px solid #79d9e8;background:#14283b;color:#eef4ff;font-size:13px;font-weight:700}
+.scale-source-note,.nucleosynthesis-note{margin:12px 0 0;color:#9eafc3;font-size:11px!important;line-height:1.6}
+.nucleosynthesis-pathways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.nucleosynthesis-path{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:14px;border:1px solid #344c66;border-radius:7px;background:#101f32;color:#c5d1df;text-align:left;cursor:pointer;transition:border-color .2s,background .2s}
+.nucleosynthesis-path.active{border-color:#79d9e8;background:#173047;box-shadow:inset 0 0 0 1px #79d9e8}
+.nuc-number{color:#f2c77b;font:11px 'DM Mono',monospace;letter-spacing:.12em}
+.nucleosynthesis-path strong{margin:9px 0 5px;color:#eef4ff;font-size:14px;line-height:1.4}
+.nuc-origin{min-height:30px;color:#9eafc3;font-size:11px;line-height:1.4}
+.nuc-elements{display:flex;gap:6px;margin:14px 0 7px}
+.nuc-elements i{display:grid;place-items:center;width:35px;height:35px;border:1px solid #47627f;border-radius:5px;background:#0b1728;color:#79d9e8;font-size:15px;font-style:normal;font-weight:750}
+.nucleosynthesis-path.active .nuc-elements i{border-color:#79d9e8;color:#f2c77b}
+.nuc-caption{color:#c5d1df;font-size:11px;line-height:1.5}
+.nucleosynthesis-detail{padding:14px 16px;border-left:3px solid #f2c77b;border-radius:5px;background:#0a1524}
+.nucleosynthesis-detail strong{color:#f2c77b;font-size:13px}
+.nucleosynthesis-detail p{margin:7px 0 0;color:#c5d1df;font-size:12px;line-height:1.65}
+@media(max-width:650px){.scale-explorer,.nucleosynthesis-map{padding:12px}.scale-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.nucleosynthesis-pathways{grid-template-columns:1fr}.nuc-origin{min-height:0}.nucleosynthesis-path{padding:12px}}
+@media(prefers-reduced-motion:reduce){.scale-step,.nucleosynthesis-path{transition:none}}
