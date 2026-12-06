@@ -250,3 +250,39 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
   }
  });
 })();;
+
+
+/* Week 1: conceptual technetium-evidence sequence and stellar-spectrum comparison. */
+(function setupTechnetiumSpectrum(){
+ const animation=document.querySelector('[data-tc-animation]');
+ if(animation){
+  const play=animation.querySelector('[data-tc-play]'),reset=animation.querySelector('[data-tc-reset]'),step=animation.querySelector('[data-tc-step]');
+  const labels=['Step 1: light leaves the star.','Step 2: the disperser separates the light into a spectrum.','Step 3: absorption features are compared with reference data.'];
+  let current=0,timer=null;
+  function showStage(n){current=n;animation.dataset.stage=String(n+1);step.textContent=labels[n];}
+  function stop(){if(timer){clearInterval(timer);timer=null;}play.textContent='Play sequence';}
+  function resetAll(){stop();showStage(0);}
+  play.addEventListener('click',()=>{
+   if(timer){stop();return;}
+   if(current===2)showStage(0);
+   play.textContent='Playing…';
+   timer=setInterval(()=>{if(current<2)showStage(current+1);else stop();},1700);
+  });
+  reset.addEventListener('click',resetAll);
+  showStage(0);
+ }
+ const explorer=document.querySelector('[data-spectrum-explorer]');
+ if(explorer){
+  const toggle=explorer.querySelector('[data-spectrum-toggle]'),state=explorer.querySelector('[data-spectrum-state]'),explanation=explorer.querySelector('[data-spectrum-explanation]');
+  toggle.addEventListener('click',()=>{
+   const visible=toggle.getAttribute('aria-pressed')!=='true';
+   toggle.setAttribute('aria-pressed',String(visible));
+   toggle.textContent=visible?'Hide reference features':'Show reference features';
+   explorer.classList.toggle('show-reference',visible);
+   state.textContent=visible?'Illustrative reference overlay shown':'Reference overlay hidden';
+   explanation.textContent=visible
+    ?'The vertical guides illustrate how candidate reference features are checked against stellar absorption lines. Real identification uses measured wavelengths, line strengths and possible blends; this schematic is not a measured technetium spectrum.'
+    :'Absorption lines appear where atoms in the star outer layers absorb particular wavelengths. Compare their pattern with laboratory reference data before identifying an element.';
+  });
+ }
+})();
