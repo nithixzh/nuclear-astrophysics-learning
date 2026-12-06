@@ -191,18 +191,7 @@
   </svg>
   <div class="tc-animation-controls"><button type="button" data-tc-play>Play sequence</button><button type="button" data-tc-reset>Reset</button><span class="tc-animation-step" data-tc-step>Step 1: light leaves the star.</span></div>
 </div>
-<h3>Interactive stellar-spectrum comparison</h3>
-<p>Toggle the reference overlay to see how absorption features in a stellar spectrum are compared with candidate element features. This teaching graphic illustrates the identification method; it does not reproduce Merrill's measured spectrum or give the actual wavelengths of technetium lines.</p>
-<div class="stellar-spectrum-explorer" data-spectrum-explorer>
-  <div class="spectrum-toolbar"><button type="button" class="spectrum-toggle" data-spectrum-toggle aria-pressed="false">Show reference features</button><span class="spectrum-state" data-spectrum-state>Reference overlay hidden</span></div>
-  <svg viewBox="0 0 720 250" role="img" aria-label="Schematic stellar absorption spectrum with a toggleable illustrative reference-line pattern">
-    <text x="18" y="28" class="spectrum-svg-label">Relative intensity</text><path d="M62 48 V190 H690" class="spectrum-axis"/><path d="M62 70 H690" class="spectrum-continuum"/>
-    <path d="M62 70 L105 70 L116 130 L127 70 L180 70 L192 111 L204 70 L266 70 L278 145 L290 70 L350 70 L363 119 L375 70 L438 70 L450 136 L462 70 L526 70 L539 105 L551 70 L612 70 L625 128 L638 70 L690 70" class="spectrum-observed"/>
-    <g class="spectrum-reference" data-reference-lines><path d="M116 44 V190 M192 44 V190 M278 44 V190 M363 44 V190 M450 44 V190 M539 44 V190 M625 44 V190" class="spectrum-reference-line"/><text x="405" y="216" text-anchor="middle" class="spectrum-svg-label">Illustrative reference pattern (not wavelength-calibrated)</text></g>
-    <text x="375" y="239" text-anchor="middle" class="spectrum-svg-label">Wavelength → (schematic)</text><text x="52" y="75" text-anchor="end" class="spectrum-svg-small">High</text><text x="52" y="185" text-anchor="end" class="spectrum-svg-small">Low</text>
-  </svg>
-  <p class="spectrum-explanation" data-spectrum-explanation>Absorption lines appear where atoms in the star's outer layers absorb particular wavelengths. Compare their pattern with laboratory reference data before identifying an element.</p>
-</div><h3>Aluminium-26</h3><p>The final lecture introduces the discrete energy levels of <sup class="nuclide-mass">26</sup>Al and its radioactive decay. The ground state undergoes β⁻ decay to the 1809 keV excited state of <sup class="nuclide-mass">26</sup>Mg, which de-excites by emitting a 1809 keV gamma ray. The lecture explains why the long <sup class="nuclide-mass">26</sup>Al ground-state half-life allows this signal to escape the stellar environment and be detected.</p><h3>Interactive energy-level illustration</h3>
+<h3>Aluminium-26</h3><p>The final lecture introduces the discrete energy levels of <sup class="nuclide-mass">26</sup>Al and its radioactive decay. The ground state undergoes β⁻ decay to the 1809 keV excited state of <sup class="nuclide-mass">26</sup>Mg, which de-excites by emitting a 1809 keV gamma ray. The lecture explains why the long <sup class="nuclide-mass">26</sup>Al ground-state half-life allows this signal to escape the stellar environment and be detected.</p><h3>Interactive energy-level illustration</h3>
 <p>The diagram separates the two <sup class="nuclide-mass">26</sup>Al decay paths discussed in the lecture. Select a path to highlight the transitions and read the corresponding half-life.</p>
 <div class="decay-explorer">
 <div class="decay-controls" role="group" aria-label="Select aluminium-26 decay path">
@@ -298,5 +287,5 @@
 </div>
 </main>
 <footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>WEEK 01 · FOUNDATIONS</span></footer>
-<script src="week1.js?v=20261206-navigation-fix-v11"></script>
+<script src="week1.js?v=20261206-remove-spectrum-comparison-v12"></script>
 </body></html>
