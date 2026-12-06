@@ -312,3 +312,22 @@ body.lightbox-open{overflow:hidden}
 .spallation-animation.spall-stage-two .spall-ejected-nucleon {
   opacity: 0;
 }
+
+
+/* Spallation teaching additions: align emitted markers with the nucleons they replace. */
+.spallation-animation.is-playing.spall-stage-two .emission-one{animation-name:spall-origin-one}
+.spallation-animation.is-playing.spall-stage-two .emission-two{animation-name:spall-origin-two}
+.spallation-animation.is-playing.spall-stage-two .emission-three{animation-name:spall-origin-three}
+.spallation-animation.is-playing.spall-stage-two .emission-four{animation-name:spall-origin-four}
+@keyframes spall-origin-one{0%{transform:translate(319px,117px);opacity:0}12%{opacity:1}100%{transform:translate(245px,35px);opacity:1}}
+@keyframes spall-origin-two{0%{transform:translate(381px,120px);opacity:0}12%{opacity:1}100%{transform:translate(455px,35px);opacity:1}}
+@keyframes spall-origin-three{0%{transform:translate(384px,182px);opacity:0}12%{opacity:1}100%{transform:translate(465px,260px);opacity:1}}
+@keyframes spall-origin-four{0%{transform:translate(323px,179px);opacity:0}12%{opacity:1}100%{transform:translate(235px,260px);opacity:1}}
+
+/* Compact conservation-accounting panel for the spallation example. */
+.spallation-conservation{margin:16px 0;padding:14px 16px;border:1px solid #3a5873;border-left:3px solid #79d9e8;border-radius:7px;background:#101f32;color:#c5d1df}
+.spallation-conservation>strong{display:block;margin-bottom:8px;color:#f2c77b;font-size:13px}
+.spallation-conservation>p:first-of-type{margin:4px 0 10px;color:#f0f5fb;font-size:17px;font-weight:650;letter-spacing:.02em}
+.spallation-conservation>div{margin:5px 0;font-size:12px}
+.spallation-conservation>div span{display:inline-block;min-width:132px;color:#79d9e8;font-weight:700}
+.spallation-conservation .note{margin:10px 0 0;font-size:11px;line-height:1.6}
