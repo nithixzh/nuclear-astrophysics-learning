@@ -257,7 +257,7 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
  const animation=document.querySelector('[data-tc-animation]');
  if(animation){
   const play=animation.querySelector('[data-tc-play]'),reset=animation.querySelector('[data-tc-reset]'),step=animation.querySelector('[data-tc-step]');
-  const labels=['Step 1: light leaves the star.','Step 2: the disperser separates the light into a spectrum.','Step 3: absorption features are compared with reference data.'];
+  const labels=['Step 1: light leaves the star.','Step 2: the disperser separates the light into a spectrum.','Step 3: absorption features are compared with laboratory technetium data.'];
   let current=0,timer=null;
   function showStage(n){current=n;animation.dataset.stage=String(n+1);step.textContent=labels[n];}
   function stop(){if(timer){clearInterval(timer);timer=null;}play.textContent='Play sequence';}
@@ -281,8 +281,8 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
    explorer.classList.toggle('show-reference',visible);
    state.textContent=visible?'Illustrative reference overlay shown':'Reference overlay hidden';
    explanation.textContent=visible
-    ?'The vertical guides illustrate how candidate reference features are checked against stellar absorption lines. Real identification uses measured wavelengths, line strengths and possible blends; this schematic is not a measured technetium spectrum.'
-    :'Absorption lines appear where atoms in the star outer layers absorb particular wavelengths. Compare their pattern with laboratory reference data before identifying an element.';
+    ?'The vertical guides illustrate how candidate technetium reference features are checked against stellar absorption lines. Real identification uses measured wavelengths, line strengths and possible blends; this schematic is not a measured technetium spectrum.'
+    :'Absorption lines appear where atoms in the star's outer layers absorb particular wavelengths. Compare their pattern with laboratory reference data before identifying an element.';
   });
  }
 })();
