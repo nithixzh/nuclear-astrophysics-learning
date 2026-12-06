@@ -333,9 +333,9 @@ body.lightbox-open{overflow:hidden}
 .spallation-conservation .note{margin:10px 0 0;font-size:11px;line-height:1.6}
 
 
-/* Week 1: technetium evidence sequence and schematic stellar-spectrum explorer. */
-.tc-evidence-animation,.stellar-spectrum-explorer{margin:16px 0 24px;padding:15px;border:1px solid #38516c;border-radius:9px;background:linear-gradient(145deg,#0b1728,#101f32)}
-.tc-evidence-animation svg,.stellar-spectrum-explorer svg{display:block;width:100%;height:auto;background:#07111e;border:1px solid #263b54;border-radius:6px}
+/* Week 1: technetium evidence sequence. */
+.tc-evidence-animation{margin:16px 0 24px;padding:15px;border:1px solid #38516c;border-radius:9px;background:linear-gradient(145deg,#0b1728,#101f32)}
+.tc-evidence-animation svg{display:block;width:100%;height:auto;background:#07111e;border:1px solid #263b54;border-radius:6px}
 .tc-evidence-animation .tc-star-disc{fill:#f2c77b;filter:drop-shadow(0 0 12px #f2c77b)}
 .tc-evidence-animation .tc-star-halo{fill:none;stroke:#f2c77b;stroke-width:2;opacity:.5}
 .tc-evidence-animation .tc-light-beam{stroke:url(#tc-starlight);stroke-width:5;fill:none}
@@ -350,17 +350,7 @@ body.lightbox-open{overflow:hidden}
 .tc-evidence-animation .tc-stage-spectrum,.tc-evidence-animation .tc-stage-match{opacity:0;transition:opacity .5s ease}
 .tc-evidence-animation[data-stage="2"] .tc-stage-spectrum,.tc-evidence-animation[data-stage="3"] .tc-stage-spectrum,.tc-evidence-animation[data-stage="3"] .tc-stage-match{opacity:1}
 .tc-evidence-animation[data-stage="3"] .tc-match-guide{opacity:1}
-.tc-animation-controls,.spectrum-toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
-.tc-animation-controls button,.spectrum-toggle{background:#172941;color:#eef4ff;border:1px solid #47627f;border-radius:5px;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer}
-.tc-animation-step,.spectrum-state{color:#aebdd0;font-size:12px}
-.stellar-spectrum-explorer .spectrum-axis{stroke:#60758e;stroke-width:1.5;fill:none}
-.stellar-spectrum-explorer .spectrum-continuum{stroke:#f2c77b;stroke-width:1.5;stroke-dasharray:5 4;opacity:.6}
-.stellar-spectrum-explorer .spectrum-observed{stroke:#79d9e8;stroke-width:2.5;fill:none}
-.stellar-spectrum-explorer .spectrum-reference{opacity:0;transition:opacity .25s ease}
-.stellar-spectrum-explorer.show-reference .spectrum-reference{opacity:1}
-.stellar-spectrum-explorer .spectrum-reference-line{stroke:#f2c77b;stroke-width:2;stroke-dasharray:5 4}
-.stellar-spectrum-explorer .spectrum-svg-label{fill:#c2ccda;font-size:12px}
-.stellar-spectrum-explorer .spectrum-svg-small{fill:#9aa9bd;font-size:10px}
-.spectrum-explanation{margin:12px 0 0;color:#c2ccda;font-size:12px;line-height:1.6}
-@media(max-width:600px){.tc-evidence-animation,.stellar-spectrum-explorer{padding:10px}.tc-animation-controls,.spectrum-toolbar{align-items:flex-start}}
-@media(prefers-reduced-motion:reduce){.tc-evidence-animation .tc-stage-spectrum,.tc-evidence-animation .tc-stage-match,.stellar-spectrum-explorer .spectrum-reference{transition:none}}
+.tc-animation-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.tc-animation-controls button{background:#172941;color:#eef4ff;border:1px solid #47627f;border-radius:5px;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer}
+@media(max-width:600px){.tc-evidence-animation{padding:10px}.tc-animation-controls{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){.tc-evidence-animation .tc-stage-spectrum,.tc-evidence-animation .tc-stage-match{transition:none}}
