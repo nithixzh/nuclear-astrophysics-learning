@@ -1,3 +1,21 @@
+/* Week 1 topic switcher: keep the navigation fixed while one lesson panel is shown at a time. */
+const topicButtons=[...document.querySelectorAll('[data-topic-target]')];
+const topicPanels=[...document.querySelectorAll('[data-topic]')];
+function showTopic(key){
+  topicPanels.forEach(panel=>{panel.hidden=panel.dataset.topic!==key;});
+  topicButtons.forEach(button=>{
+    const selected=button.dataset.topicTarget===key;
+    button.classList.toggle('active',selected);
+    button.setAttribute('aria-current',selected?'page':'false');
+  });
+  const content=document.getElementById('topic-content');
+  if(content) content.scrollTop=0;
+  // Recalculate the abundance canvas after its panel becomes visible.
+  window.dispatchEvent(new Event('resize'));
+}
+topicButtons.forEach(button=>button.addEventListener('click',()=>showTopic(button.dataset.topicTarget)));
+showTopic('overview');
+
 // Selected isotope abundances transcribed from Table A13, Lodders, Bergemann & Palme (2025).
 // Raw values are isotope atom abundances per 10^6 Si atoms; convert to log10 for the plotted axis.
 // These are individual nuclides, not the isobar-summed curve in Bergemann et al. Fig. 8.
@@ -43,24 +61,6 @@ canvas.addEventListener('mousemove',e=>{const r=canvas.getBoundingClientRect(),x
 tip.innerHTML='<b>'+nearest[2]+' series</b><br>Mass number A = '+nearest[0]+(isotope?'<br><strong>'+isotope[0]+' · '+isotope[1]+' ('+isotope[2]+')</strong>':'<br>Element: not uniquely determined by A alone')+'<br>log₁₀(N/Si) = '+nearest[1].toFixed(1);tip.style.display='block';tip.style.left=Math.min(x+12,r.width-150)+'px';tip.style.top=Math.max(8,y-45)+'px';draw();});canvas.addEventListener('mouseleave',()=>{hover=null;tip.style.display='none';draw();});
 document.querySelectorAll('[data-region]').forEach(b=>b.addEventListener('click',()=>{region=b.dataset.region;document.querySelectorAll('[data-region]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.getElementById('feature-text').textContent=descriptions[region];draw();}));
 document.getElementById('mass-range').addEventListener('change',e=>{range=e.target.value;draw();});['show-even','show-odd'].forEach(id=>document.getElementById(id).addEventListener('change',draw));document.getElementById('reset-chart').addEventListener('click',()=>{range='all';region='all';document.getElementById('mass-range').value='all';document.querySelectorAll('[data-region]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.region==='all')));document.getElementById('feature-text').textContent=descriptions.all;draw();});window.addEventListener('resize',setup);setup();
-
-/* Week 1 topic switcher: keep the navigation fixed while one lesson panel is shown at a time. */
-const topicButtons=[...document.querySelectorAll('[data-topic-target]')];
-const topicPanels=[...document.querySelectorAll('[data-topic]')];
-function showTopic(key){
-  topicPanels.forEach(panel=>{panel.hidden=panel.dataset.topic!==key;});
-  topicButtons.forEach(button=>{
-    const selected=button.dataset.topicTarget===key;
-    button.classList.toggle('active',selected);
-    button.setAttribute('aria-current',selected?'page':'false');
-  });
-  const content=document.getElementById('topic-content');
-  if(content) content.scrollTop=0;
-  // Recalculate the abundance canvas after its panel becomes visible.
-  window.dispatchEvent(new Event('resize'));
-}
-topicButtons.forEach(button=>button.addEventListener('click',()=>showTopic(button.dataset.topicTarget)));
-showTopic('overview');
 
 /* Interactive 26Al decay-path selector. */
 const decayButtons=[...document.querySelectorAll('[data-decay-path]')];
