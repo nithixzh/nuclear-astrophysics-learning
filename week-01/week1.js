@@ -271,18 +271,5 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
   reset.addEventListener('click',resetAll);
   showStage(0);
  }
- const explorer=document.querySelector('[data-spectrum-explorer]');
- if(explorer){
-  const toggle=explorer.querySelector('[data-spectrum-toggle]'),state=explorer.querySelector('[data-spectrum-state]'),explanation=explorer.querySelector('[data-spectrum-explanation]');
-  toggle.addEventListener('click',()=>{
-   const visible=toggle.getAttribute('aria-pressed')!=='true';
-   toggle.setAttribute('aria-pressed',String(visible));
-   toggle.textContent=visible?'Hide reference features':'Show reference features';
-   explorer.classList.toggle('show-reference',visible);
-   state.textContent=visible?'Illustrative reference overlay shown':'Reference overlay hidden';
-   explanation.textContent=visible
-    ?'The vertical guides illustrate how candidate technetium reference features are checked against stellar absorption lines. Real identification uses measured wavelengths, line strengths and possible blends; this schematic is not a measured technetium spectrum.'
-    :'Absorption lines appear where atoms in the outer layers of the star absorb particular wavelengths. Compare their pattern with laboratory reference data before identifying an element.';
-  });
- }
+
 })();
