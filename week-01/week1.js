@@ -273,3 +273,34 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
  }
 
 })();
+
+
+/* Week 1: nebula-collapse and stellar-matter-cycle teaching sequences. */
+(function setupStellarMatterAnimations(){
+ document.querySelectorAll('[data-process-widget]').forEach(widget=>{
+  const scenes=[...widget.querySelectorAll('[data-scene]')];
+  const status=widget.querySelector('[data-process-status]');
+  const play=widget.querySelector('[data-process-play]');
+  const labels=widget.dataset.processWidget==='nebula-collapse'
+   ?['diffuse nebula','gravitational contraction','protostar and surrounding material','young star and planetary system']
+   :['interstellar cloud','star formation and evolution','stellar material returned to space','enriched interstellar medium'];
+  let current=0,timer=null;
+  function show(n){
+   current=(n+scenes.length)%scenes.length;
+   widget.dataset.step=String(current);
+   scenes.forEach((scene,i)=>scene.classList.toggle('is-active',i===current));
+   status.textContent='Stage '+(current+1)+' of '+scenes.length+': '+labels[current];
+  }
+  function stop(){if(timer){clearInterval(timer);timer=null;}play.textContent=widget.dataset.processWidget==='nebula-collapse'?'Play sequence':'Play cycle';}
+  widget.querySelector('[data-process-prev]').addEventListener('click',()=>{stop();show(current-1);});
+  widget.querySelector('[data-process-next]').addEventListener('click',()=>{stop();show(current+1);});
+  widget.querySelector('[data-process-reset]').addEventListener('click',()=>{stop();show(0);});
+  play.addEventListener('click',()=>{
+   if(timer){stop();return;}
+   if(current===scenes.length-1)show(0);
+   play.textContent='Pause';
+   timer=setInterval(()=>{if(current<scenes.length-1)show(current+1);else stop();},2100);
+  });
+  show(0);
+ });
+})();
