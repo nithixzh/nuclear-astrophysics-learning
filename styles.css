@@ -299,3 +299,16 @@ body.lightbox-open{overflow:hidden}
  .spallation-animation.spall-stage-two .spall-ejected-nucleon{opacity:0!important;animation:none!important}
  .spallation-animation.spall-stage-two .spall-emissions circle{opacity:1!important;animation:none!important}
 }
+
+/* Spallation playback correction: keep the projectile still until playback starts. */
+.spallation-animation.spall-stage-one .spall-projectile-dot {
+  animation: none;
+}
+.spallation-animation.is-playing.spall-stage-one .spall-projectile-dot {
+  animation: spall-proton-impact 1.25s cubic-bezier(.3,.7,.3,1) forwards;
+}
+
+/* Stage 2 static view: emitted nucleons are outside the residual nucleus. */
+.spallation-animation.spall-stage-two .spall-ejected-nucleon {
+  opacity: 0;
+}
