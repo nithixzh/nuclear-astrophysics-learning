@@ -282,7 +282,7 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
    state.textContent=visible?'Illustrative reference overlay shown':'Reference overlay hidden';
    explanation.textContent=visible
     ?'The vertical guides illustrate how candidate technetium reference features are checked against stellar absorption lines. Real identification uses measured wavelengths, line strengths and possible blends; this schematic is not a measured technetium spectrum.'
-    :'Absorption lines appear where atoms in the star's outer layers absorb particular wavelengths. Compare their pattern with laboratory reference data before identifying an element.';
+    :'Absorption lines appear where atoms in the outer layers of the star absorb particular wavelengths. Compare their pattern with laboratory reference data before identifying an element.';
   });
  }
 })();
