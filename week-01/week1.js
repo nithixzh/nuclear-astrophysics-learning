@@ -244,8 +244,8 @@ decayButtons.forEach(button=>button.addEventListener('click',()=>{
   const aperture=widget.querySelector('[data-aperture]');
   if(aperture){
    const profileOne=widget.querySelector('[data-curve-one]'),profileTwo=widget.querySelector('[data-curve-two]'),profileSum=widget.querySelector('[data-curve-sum]'),resolutionReadout=widget.querySelector('[data-resolution-readout]');
-   const makeCurve=fn=>{let path='';for(let x=300;x<=610;x+=2){const y=185-118*fn(x);path+=(x===300?'M':'L')+x.toFixed(1)+' '+y.toFixed(2)+' ';}return path;};
-   const updateResolution=()=>{const d=Number(aperture.value),sigma=34-(d/100)*25,g1=x=>Math.exp(-0.5*Math.pow((x-420)/sigma,2)),g2=x=>Math.exp(-0.5*Math.pow((x-465)/sigma,2));profileOne.setAttribute('d',makeCurve(g1));profileTwo.setAttribute('d',makeCurve(g2));profileSum.setAttribute('d',makeCurve(x=>0.5*(g1(x)+g2(x))));resolutionReadout.textContent=d<30?'Small aperture: broad profiles merge into one mound.':d<72?'Intermediate aperture: a dip begins to form between the maxima.':'Large aperture: two clear maxima appear. At fixed wavelength, θ = 1.22 λ / d decreases as aperture increases.';};
+   const makeCurve=fn=>{let path='';for(let x=300;x<=610;x+=2){const y=185-75*fn(x);path+=(x===300?'M':'L')+x.toFixed(1)+' '+y.toFixed(2)+' ';}return path;};
+   const updateResolution=()=>{const d=Number(aperture.value),sigma=34-(d/100)*25,g1=x=>Math.exp(-0.5*Math.pow((x-420)/sigma,2)),g2=x=>Math.exp(-0.5*Math.pow((x-465)/sigma,2));profileOne.setAttribute('d',makeCurve(g1));profileTwo.setAttribute('d',makeCurve(g2));profileSum.setAttribute('d',makeCurve(x=>g1(x)+g2(x)));resolutionReadout.textContent=d<30?'Small aperture: broad profiles merge into one mound.':d<72?'Intermediate aperture: a dip begins to form between the maxima.':'Large aperture: two clear maxima appear. At fixed wavelength, θ = 1.22 λ / d decreases as aperture increases.';};
    aperture.addEventListener('input',updateResolution);updateResolution();
   }
  });
