@@ -13,13 +13,24 @@
     <span class="header-note">NPTEL COURSE COMPANION</span>
   </header>
   <main>
-    <section class="hero">
-      <div class="eyebrow">FROM NUCLEI TO THE COSMOS</div>
-      <h1>Explore the physics<br><span>behind the universe.</span></h1>
-      <p class="hero-copy">An interactive companion to the NPTEL Nuclear Astrophysics course, with lecture-based notes, original figures and visual explorations.</p>
-      <p class="attribution">Based on the course by <strong>Prof. Anil Kumar Gourishetty</strong><br>Department of Physics · Indian Institute of Technology Roorkee</p>
-      <a class="primary-link" href="week-01/">Begin Week 01 <span aria-hidden="true">↗</span></a>
-      <div class="orbit-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="planet"></div><div class="star-dot"></div></div>
+    <section class="hero cinematic-hero">
+      <canvas class="cosmos-canvas" id="cosmos-canvas" aria-hidden="true"></canvas>
+      <div class="hero-nebula hero-nebula-one" aria-hidden="true"></div>
+      <div class="hero-nebula hero-nebula-two" aria-hidden="true"></div>
+      <div class="hero-copy-wrap">
+        <div class="eyebrow hero-reveal">FROM NUCLEI TO THE COSMOS <span class="eyebrow-spark">✦</span></div>
+        <h1 class="hero-reveal">Explore the physics<br><span>behind the universe.</span></h1>
+        <p class="hero-copy hero-reveal">An interactive companion to the NPTEL Nuclear Astrophysics course, with lecture-based notes, original figures and visual explorations.</p>
+        <p class="attribution hero-reveal">Based on the course by <strong>Prof. Anil Kumar Gourishetty</strong><br>Department of Physics · Indian Institute of Technology Roorkee</p>
+        <a class="primary-link hero-reveal" href="week-01/">Begin Week 01 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="cosmic-scene" aria-hidden="true">
+        <div class="cosmic-orbit orbit-a"></div><div class="cosmic-orbit orbit-b"></div><div class="cosmic-orbit orbit-c"></div>
+        <div class="cosmic-planet"><span class="planet-glint"></span></div>
+        <div class="cosmic-moon"></div><div class="cosmic-satellite"></div>
+        <div class="scene-label scene-label-one">STELLAR NURSERY</div><div class="scene-label scene-label-two">GRAVITY IN MOTION</div>
+      </div>
+      <div class="hero-bottom-note"><span class="scroll-line"></span> SCROLL TO EXPLORE</div>
     </section>
     <section class="module-section course-resources">
       <div class="section-kicker">OFFICIAL COURSE RESOURCES</div>
@@ -62,5 +73,6 @@
     </section>
   </main>
   <footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>Built for curious minds · NPTEL Course Companion</span></footer>
+  <script src="home.js" defer></script>
 </body>
 </html>
