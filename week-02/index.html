@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Week 02 | Stellar Properties and Reaction Fundamentals</title><link rel="stylesheet" href="../styles.css">
+<!-- Site icons and link previews (Task 29) -->
+<meta name="description" content="Week 2 of the NPTEL Nuclear Astrophysics course companion: Stellar properties and reaction fundamentals. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta name="theme-color" content="#080d18">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://nithixzh.github.io/nuclear-astrophysics-learning/week-02/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nuclear Astrophysics · NPTEL course companion">
+<meta property="og:title" content="Week 02 | Stellar Properties and Reaction Fundamentals"><meta property="og:url" content="https://nithixzh.github.io/nuclear-astrophysics-learning/week-02/">
+<meta property="og:description" content="Week 2 of the NPTEL Nuclear Astrophysics course companion: Stellar properties and reaction fundamentals. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta property="og:image" content="https://nithixzh.github.io/nuclear-astrophysics-learning/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nuclear Astrophysics: an interactive companion to the NPTEL course, with lessons, assignments, a formula handbook, a glossary and a final assessment.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="week2-page"><a class="skip-link" href="#topic-content">Skip to the lesson</a>
+<header class="site-header"><a class="brand" href="../"><span class="brand-mark">✦</span> NUCLEAR ASTROPHYSICS</a><span class="header-note">WEEK 02 · NPTEL COURSE COMPANION</span><nav class="site-tools" aria-label="Search and glossary"><a class="st-link st-search" href="../search/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="st-label">Search</span></a><a class="st-link st-glossary" href="../glossary/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="st-label">Glossary</span></a></nav></header>
+
+<main class="lesson-wrap lesson-layout"><h1 class="sr-only">Week 02: Stellar properties and reaction fundamentals</h1><nav class="topic-nav" aria-label="Week 2 topics">
+<div class="topic-nav-heading">WEEK 02 CONTENT</div>
+<button class="topic-button active" data-topic-target="overview">Module overview</button>
+<button class="topic-button" data-topic-target="neutrinos">Neutrinos as evidence</button>
+<button class="topic-button" data-topic-target="supernova">Supernova light curves</button>
+<button class="topic-button" data-topic-target="mass-gaps">Mass gaps and triple-alpha</button>
+<button class="topic-button" data-topic-target="hr">The H-R diagram</button>
+<button class="topic-button" data-topic-target="mass-luminosity">Mass–luminosity relation</button>
+<button class="topic-button" data-topic-target="hubble">Hubble's law and the CMB</button>
+<button class="topic-button" data-topic-target="thermonuclear">Thermonuclear reactions</button>
+<button class="topic-button" data-topic-target="q-value">Q-value of a reaction</button>
+<button class="topic-button" data-topic-target="cross-section">Reaction cross-section</button>
+<button class="topic-button" data-topic-target="reaction-rate">Reaction rate</button>
+<button class="topic-button" data-topic-target="references">References and source notes</button>
+<p class="topic-nav-hint">Choose a topic. Its lesson opens here.</p>
+</nav><div class="topic-content" id="topic-content">
+
+<!-- ============================================================ OVERVIEW -->
+<section class="outcomes topic-panel" data-topic="overview">
+<div class="eyebrow">WEEK 02 · MODULE 02</div>
+<h2 class="module-title">Stellar properties and <span>reaction fundamentals.</span></h2>
+<p>This week completes the evidence that nucleosynthesis is still happening, surveys the properties used to classify stars and the Universe, and then begins the nuclear-physics core of the course: Q-values, cross-sections and reaction rates.</p>
+<p class="source-tag">SOURCE: PROF. ANIL KUMAR GOURISHETTY · NPTEL COURSE · MODULE 02, LECTURES 06–10 · TRANSCRIPT PRINTED PP. 64–106</p>
+<h2>By the end of this module you should be able to</h2>
+<ul>
+<li>Explain why detecting neutrinos and the ⁵⁶Ni → ⁵⁶Co → ⁵⁶Fe decay chain in supernova light curves are evidence of ongoing nucleosynthesis.</li>
+<li>State why there are no stable nuclei with A = 5 or A = 8, and describe how the two-step triple-alpha reaction and the Hoyle state bridge these gaps.</li>
+<li>Read an H-R diagram, and use L = 4πR²σT⁴ to calculate R/R☉ and ρ/ρ☉ from L/L☉, T/T☉ and M/M☉.</li>
+<li>Use the main-sequence mass–luminosity relation L ∝ M³·⁵ to explain why massive stars evolve faster.</li>
+<li>Calculate a redshift z from the exact Doppler formula, explain when z ≈ v/c, and use Hubble's law v = H₀d.</li>
+<li>List the burning stages of stars and explain why stellar reactions are called thermonuclear.</li>
+<li>Derive the relation between nuclear and atomic Q-values, and calculate a Q-value from mass excesses and from atomic masses.</li>
+<li>Define the reaction cross-section from measurable quantities, and compare classical, quantum and interaction-dependent cross-sections.</li>
+<li>Derive the reaction rate r₁₂ = N₁N₂⟨σv⟩ / (1 + δ₁₂) and the expression for ⟨σv⟩ using the Maxwell–Boltzmann distribution.</li>
+</ul>
+<h2>How to read the source notes on this page</h2>
+<p>The lectures are the primary source for everything here. Where the transcript or a slide contains an error, an outdated value or a statement that needs qualifying, the professor's original wording is <span class="src-flag" data-flag-ref="example">circled like this</span> and a numbered source note next to it gives the corrected or verified value with its reference. Material added to help explanation, but not stated in the lecture, is labelled <span class="supp-tag">SUPPLEMENTARY</span>.</p>
+<aside class="source-note correction" id="note-example"><span class="source-note-badge">Example</span><div><strong>Correction</strong><p>A correction note shows what the lecture says, the checked value, and the source used. All notes are also collected under <em>References and source notes</em>.</p></div></aside>
+</section>
+
+<!-- ============================================================ 1. NEUTRINOS -->
+<section class="lesson-card topic-panel" data-topic="neutrinos" hidden>
+<div class="source-tag">LECTURE 06 · EVIDENCE OF NUCLEOSYNTHESIS III · PRINTED PP. 64–69</div>
+<h2>1. Neutrinos: the third evidence</h2>
+<p>Lecture 6 continues the list of direct evidence that nuclei are still being made in stars. The first two were met in Week 1: the detection of technetium (no isotope of Tc is stable) and the 1809 keV gamma line from <sup class="nuclide-mass">26</sup>Al. The third evidence is the <strong>detection of neutrinos</strong>, observed mainly from the Sun and from supernovae.</p>
+<h3>Why is a neutrino evidence of nuclear processes?</h3>
+<p>Neutrinos are by-products of a large number of nuclear processes inside stars. In β⁻ decay a neutron converts into a proton and an electron (negatron) is emitted; in β⁺ decay a proton converts into a neutron and a positron is emitted. In both cases a neutrino (or antineutrino) is emitted as well. Detecting these neutrinos on Earth therefore tells us that nuclear processes are happening, continuously, in the Sun and elsewhere in the Universe.</p>
+<h3>Why are neutrinos so hard to detect?</h3>
+<p>Every detector works because radiation deposits energy in the detecting material. The lecture contrasts how different radiations do this:</p>
+<div class="radiation-compare" data-radiation-compare>
+  <div class="animation-heading"><strong>Compare: how radiation deposits energy in matter</strong><span>SCHEMATIC</span></div>
+  <div class="rc-tabs" role="tablist" aria-label="Choose a type of radiation">
+    <button type="button" role="tab" class="active" aria-selected="true" data-rc="gamma">Gamma rays</button>
+    <button type="button" role="tab" aria-selected="false" data-rc="charged">Charged particles</button>
+    <button type="button" role="tab" aria-selected="false" data-rc="neutrino">Neutrinos</button>
+  </div>
+  <svg viewBox="0 0 640 210" role="img" aria-labelledby="rc-title" class="rc-svg">
+    <title id="rc-title">A slab of detector material. Gamma rays and charged particles interact inside it and free electrons; a neutrino passes straight through.</title>
+    <rect x="200" y="30" width="250" height="150" rx="8" class="rc-slab"/>
+    <text x="325" y="200" text-anchor="middle" class="anim-small">Detector material</text>
+    <g data-rc-scene="gamma">
+      <path d="M20 105 H260" class="rc-gamma"/><text x="30" y="92" class="anim-small">γ (no charge, no mass)</text>
+      <circle cx="265" cy="105" r="7" class="rc-atom"/>
+      <path d="M268 100 L330 62" class="rc-electron"/><text x="336" y="60" class="anim-small">free electron → signal</text>
+      <path d="M272 108 L360 140" class="rc-gamma faint"/><text x="364" y="146" class="anim-small">scattered γ</text>
+    </g>
+    <g data-rc-scene="charged" hidden>
+      <path d="M20 105 H380" class="rc-charged"/><text x="30" y="92" class="anim-small">α, p, e⁻, e⁺ (mass + charge)</text>
+      <g class="rc-ion-trail"><circle cx="230" cy="96" r="3"/><circle cx="252" cy="114" r="3"/><circle cx="276" cy="95" r="3"/><circle cx="300" cy="115" r="3"/><circle cx="324" cy="96" r="3"/><circle cx="348" cy="114" r="3"/></g>
+      <text x="230" y="70" class="anim-small">ionisation and excitation along the track</text>
+    </g>
+    <g data-rc-scene="neutrino" hidden>
+      <path d="M20 105 H620" class="rc-neutrino"/><text x="30" y="92" class="anim-small">ν (weak interaction only)</text>
+      <text x="470" y="92" class="anim-small">leaves without depositing energy</text>
+    </g>
+  </svg>
+  <div class="animation-readout" aria-live="polite" data-rc-readout>Gamma rays carry no charge, but they are electromagnetic. They interact by the photoelectric effect, Compton scattering or pair production. Each process produces electrons, and those electrons create the detector signal.</div>
+  <details class="physics-note"><summary>Show physics</summary>
+    <p><strong>Photoelectric effect:</strong> the gamma ray knocks out a tightly bound electron, mainly from the K shell close to the nucleus, which becomes a free electron.</p>
+    <p><strong>Compton scattering:</strong> part of the gamma-ray energy is given to a loosely bound electron; the gamma ray scatters through some angle and the electron recoils.</p>
+    <p><strong>Pair production:</strong> in the field of a nucleus the gamma ray converts into an electron–positron pair. The positron annihilates with a nearby electron, giving two 511 keV photons, which then undergo photoelectric absorption or Compton scattering (not pair production, because 511 keV is far below the pair-production threshold).</p>
+    <p><strong>Charged particles</strong> (α particles, protons, electrons, positrons, heavy ions) have mass and charge, so they lose energy continuously through Coulomb interactions that ionise and excite atoms.</p>
+    <p><strong>Neutrinos</strong> interact neither electromagnetically nor through the strong nuclear force. They therefore cannot deposit their energy inside the star the way alpha particles, protons, neutrons or electrons can, and they escape from the star almost without resistance.</p>
+  </details>
+</div>
+<p>Because neutrinos interact so weakly, the lecture notes that tens of billions of them pass through our bodies every second without our noticing. For the same reason, neutrino detectors must be built where the background is almost zero: deep underground, or inside a large hill, so that the rock shields the detector from cosmic rays and other background radiation. Data must then be collected for a long time.</p>
+<p>The lecture states that, at this stage of the course, a neutrino can be treated as having no charge and no mass. <span class="src-flag" data-flag-ref="n1">“Neutrinos also do not have any mass”</span></p>
+<aside class="source-note clarification" id="note-n1"><span class="source-note-badge">1</span><div><strong>Clarification</strong><p>The professor adds that research on the neutrino mass is ongoing, and the no-mass assumption is fine for this course. For completeness: neutrino oscillations show that neutrinos have small but non-zero masses. This discovery was recognised by the 2015 Nobel Prize in Physics (T. Kajita, Super-Kamiokande; A. B. McDonald, SNO). The neutrino carries no electric charge.</p><p class="source-note-ref">Source: NobelPrize.org, The Nobel Prize in Physics 2015.</p></div></aside>
+<h3>Kamiokande, Japan</h3>
+<figure class="lecture-figure"><img src="01-neutrino-detection-kamiokande.jpg" alt="Lecture slide on neutrino detection and the Kamiokande facility in Japan" loading="lazy"><figcaption>Detection of neutrinos from the Sun and supernovae, with a model of the Kamiokande detector. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 6, slide 3.</span></figcaption></figure>
+<p>The lecture's example facility is Kamiokande in Japan:</p>
+<ul>
+<li>about 1 km underground, to remove background and cosmic rays;</li>
+<li>ultra-pure water as the detection medium;</li>
+<li>three goals: searching for <strong>proton decay</strong> (a free neutron decays with a half-life of the order of minutes, but a free proton appears to be stable), studying <strong>solar and atmospheric neutrinos</strong>, and watching for <strong>supernovae in the Milky Way</strong>.</li>
+</ul>
+<div class="recap"><strong>Recap.</strong> Neutrinos are by-products of nuclear processes. They interact only weakly, so they escape stars freely and are very hard to detect. Detecting them in underground facilities such as Kamiokande shows that nuclear processes are happening now in the Sun and in supernovae.</div>
+</section>
+
+<!-- ============================================================ 2. SUPERNOVA -->
+<section class="lesson-card topic-panel" data-topic="supernova" hidden>
+<div class="source-tag">LECTURE 06 · EVIDENCE OF NUCLEOSYNTHESIS IV · PRINTED PP. 69–70</div>
+<h2>2. Supernova light curves: the fourth evidence</h2>
+<p>When researchers modelled supernovae, the models predicted that <sup class="nuclide-mass">56</sup>Ni is produced and ejected in the explosion. <sup class="nuclide-mass">56</sup>Ni is radioactive and decays to <sup class="nuclide-mass">56</sup>Co, which is also radioactive and decays to stable <sup class="nuclide-mass">56</sup>Fe:</p>
+<div class="decay-chain" role="img" aria-label="Decay chain: nickel-56 with half-life about 6 days decays to cobalt-56 with half-life 77 days, which decays to stable iron-56">
+  <div class="dc-node"><strong><sup class="nuclide-mass">56</sup>Ni</strong><span>T½ ≈ 6 days</span></div>
+  <div class="dc-arrow" aria-hidden="true">→</div>
+  <div class="dc-node"><strong><sup class="nuclide-mass">56</sup>Co</strong><span>T½ ≈ 77 days</span></div>
+  <div class="dc-arrow" aria-hidden="true">→</div>
+  <div class="dc-node dc-stable"><strong><sup class="nuclide-mass">56</sup>Fe</strong><span>stable</span></div>
+</div>
+<p>The decay of <sup class="nuclide-mass">56</sup>Co to <sup class="nuclide-mass">56</sup>Fe emits gamma rays; the slide quotes <span class="src-flag" data-flag-ref="s1">photons of 3612 keV from <sup class="nuclide-mass">56</sup>Co</span>.</p>
+<aside class="source-note clarification" id="note-s1"><span class="source-note-badge">2</span><div><strong>Clarification</strong><p>A 3612 keV line does exist: <sup class="nuclide-mass">56</sup>Co emits gamma rays with energies up to 3612 keV. It is a weak line, though. The most intense <sup class="nuclide-mass">56</sup>Co gamma rays are at 846.8 keV (≈ 99.9 % per decay) and 1238.3 keV (≈ 67 %). The evaluated half-lives are 6.075 d for <sup class="nuclide-mass">56</sup>Ni and 77.236 d for <sup class="nuclide-mass">56</sup>Co, consistent with the lecture's rounded values.</p><p class="source-note-ref">Sources: NNDC ENSDF, <sup>56</sup>Co ε decay (Huo et al., Nucl. Data Sheets 112, 1513 (2011)); Baglin &amp; MacMahon, LBNL-58005, data evaluation for <sup>56</sup>Co decay; IAEA-NDS medical isotope data for <sup>56</sup>Co.</p></div></aside>
+<p>The key point of the lecture is what happens when this decay chain is put into a theoretical model. The energy released by the decays decides how the supernova emits light. A <strong>light curve</strong> is a plot of luminosity, meaning energy emitted per unit time, against time. Light curves calculated with the Ni → Co → Fe decays are in good agreement with measured supernova light curves. That agreement is strong evidence that <sup class="nuclide-mass">56</sup>Ni and <sup class="nuclide-mass">56</sup>Co were freshly made in the explosion, so nucleosynthesis is still going on.</p>
+<figure class="lecture-figure"><img src="02-supernova-nickel-cobalt-light-curve.jpg" alt="Lecture slide on supernova models, the nickel-cobalt-iron decay chain and a sketched light curve" loading="lazy"><figcaption>Supernova models, the <sup>56</sup>Ni → <sup>56</sup>Co → <sup>56</sup>Fe chain and a sketched light curve. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 6, slide 4.</span></figcaption></figure>
+<div class="science-animation" data-light-curve>
+  <div class="animation-heading"><strong>Explore: how a two-step decay chain shapes the light</strong><span>TOY MODEL · SUPPLEMENTARY</span></div>
+  <p>The question: if a supernova's light is powered by radioactive decay, what should its brightness do over time? Move the time marker. The graph shows how many decays per day happen in an initial sample of <sup class="nuclide-mass">56</sup>Ni (the activity) on a logarithmic scale.</p>
+  <svg viewBox="0 0 660 300" role="img" aria-labelledby="lc-title" class="chart-svg" data-lc-svg>
+    <title id="lc-title">Activity of nickel-56 and cobalt-56 versus time on a logarithmic scale. Nickel-56 activity falls steeply in the first weeks; cobalt-56 activity rises, peaks, and then falls slowly as a straight line on the log scale with a 77-day half-life.</title>
+  </svg>
+  <div class="lc-key"><span><i class="key-line ni"></i><sup>56</sup>Ni decays per day</span><span><i class="key-line co"></i><sup>56</sup>Co decays per day</span><span><i class="key-line sum"></i>total decays per day</span></div>
+  <div class="animation-controls"><label>Days after explosion <input type="range" min="0" max="400" value="60" step="1" data-lc-time><output data-lc-time-out>60</output></label></div>
+  <div class="animation-readout" aria-live="polite" data-lc-readout></div>
+  <details class="physics-note"><summary>Show physics</summary>
+    <p><strong>The model.</strong> Start with N₀ nuclei of <sup>56</sup>Ni at t = 0. With decay constants λ = ln 2 / T½, the numbers of nuclei follow the standard two-step decay equations:</p>
+    <div class="equation">N<sub>Ni</sub>(t) = N₀ e<sup>−λ<sub>Ni</sub>t</sup></div>
+    <div class="equation">N<sub>Co</sub>(t) = N₀ · λ<sub>Ni</sub> / (λ<sub>Co</sub> − λ<sub>Ni</sub>) · ( e<sup>−λ<sub>Ni</sub>t</sup> − e<sup>−λ<sub>Co</sub>t</sup> )</div>
+    <p>The activities plotted are A<sub>Ni</sub> = λ<sub>Ni</sub>N<sub>Ni</sub> and A<sub>Co</sub> = λ<sub>Co</sub>N<sub>Co</sub>, with T½ = 6.075 d and 77.236 d.</p>
+    <p><strong>What to notice.</strong> After a few weeks almost all the Ni has decayed, and the decays come from Co. From then on the activity falls by a factor of 2 every 77 days, which is a straight line on a logarithmic plot. The tail of a supernova light curve that follows the same slope is the radioactive fingerprint the lecture refers to.</p>
+    <p class="note">Supplementary toy model: it counts decays only. It ignores the different energies released per decay, how much gamma radiation escapes the expanding debris, and the time light takes to diffuse out. It is not a supernova simulation. The Bateman equations and evaluated half-lives are standard results, added to illustrate the lecture's point.</p>
+  </details>
+</div>
+<div class="recap"><strong>Recap.</strong> The light from a supernova is powered by the decays <sup class="nuclide-mass">56</sup>Ni → <sup class="nuclide-mass">56</sup>Co → <sup class="nuclide-mass">56</sup>Fe. Model light curves that include this chain agree with observed light curves, so these nuclei were made in the explosion. Together with Tc, <sup class="nuclide-mass">26</sup>Al and neutrinos, this completes the four direct evidences of ongoing nucleosynthesis discussed in the course.</div>
+</section>
+
+<!-- ============================================================ 3. MASS GAPS -->
+<section class="lesson-card topic-panel" data-topic="mass-gaps" hidden>
+<div class="source-tag">LECTURES 06–07 · MASS GAPS AND THE TRIPLE-ALPHA REACTION · PRINTED PP. 71–74</div>
+<h2>3. The mass gaps at A = 5 and A = 8</h2>
+<p>Before moving to the next property of the Universe, the lecture introduces one of the most fascinating problems in nuclear astrophysics. It uses a chart of the lightest nuclides: number of protons Z on the vertical axis, number of neutrons N on the horizontal axis, and each box labelled with its mass number A = Z + N. Shaded boxes are stable isotopes.</p>
+<figure class="lecture-figure"><img src="03-mass-gaps-triple-alpha.jpg" alt="Lecture slide with a chart of light nuclides, Salpeter's suggestion of the triple-alpha reaction and Hoyle's prediction" loading="lazy"><figcaption>Chart of light nuclides with the gaps at A = 5 and 8, Salpeter's suggestion and Hoyle's prediction. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 6, slide 5.</span></figcaption></figure>
+<div class="nuclide-chart-widget" data-nuclide-chart>
+  <div class="animation-heading"><strong>Explore: the chart of the lightest nuclides</strong><span>Z ≤ 8 · SELECTED NUCLIDES</span></div>
+  <p>Select a box to read its properties. Use the buttons to highlight every nuclide with A = 5 or A = 8, and look for a shaded (stable) box.</p>
+  <div class="nc-controls" role="group" aria-label="Highlight options">
+    <button type="button" data-nc-highlight="5" aria-pressed="false">Highlight A = 5</button>
+    <button type="button" data-nc-highlight="8" aria-pressed="false">Highlight A = 8</button>
+    <button type="button" data-nc-highlight="path" aria-pressed="false">Show triple-alpha path</button>
+    <button type="button" data-nc-highlight="none">Clear</button>
+  </div>
+  <div class="nc-frame"><svg viewBox="0 0 640 380" role="group" aria-label="Chart of nuclides: proton number versus neutron number" data-nc-svg></svg></div>
+  <div class="nc-key"><span><i class="nc-swatch stable"></i>stable</span><span><i class="nc-swatch radioactive"></i>radioactive</span><span><i class="nc-swatch unbound"></i>unbound (breaks apart almost at once)</span></div>
+  <div class="animation-readout" aria-live="polite" data-nc-readout>Select any box. Stable isotopes exist for A = 1, 2, 3, 4, 6, 7, 9, 10, 11 … but not for A = 5 or A = 8.</div>
+  <p class="note">The stable or unstable status of each box follows the lecture's chart. Boxes for radioactive and unbound nuclides are included as supplementary context to show that A = 5 and A = 8 systems exist only as unstable states.</p>
+</div>
+<p>Stable isotopes exist for A = 1, 2, 3, 4, 6, 7, then 9, 10, 11, 12, 13 … but <strong>none exists with A = 5 or A = 8</strong>. Nucleosynthesis proceeds step by step; mass number 10 does not suddenly jump to mass number 50. So how could heavier elements be built if the ladder has missing rungs at 5 and 8? This was a mystery for a long time.</p>
+<h3>Salpeter's suggestion: the triple-alpha reaction</h3>
+<p>Two alpha particles can fuse to form <sup class="nuclide-mass">8</sup>Be, but <sup class="nuclide-mass">8</sup>Be is highly unstable and immediately decays back into two alpha particles. The lecture gives its lifetime as <span class="src-flag" data-flag-ref="m1">10⁻¹² s</span>.</p>
+<aside class="source-note correction" id="note-m1"><span class="source-note-badge">3</span><div><strong>Correction</strong><p>The <sup class="nuclide-mass">8</sup>Be ground state has a measured width Γ = 5.57 ± 0.25 eV. Its mean life is τ = ħ/Γ ≈ 1.2 × 10⁻¹⁶ s (half-life ≈ 8.2 × 10⁻¹⁷ s), about ten thousand times shorter than 10⁻¹² s. The lecture's argument is unaffected: even this very short life is enough when alpha particles are extremely abundant.</p><p class="source-note-ref">Source: NNDC ENSDF, <sup>8</sup>Be adopted levels (Γ = 5.57 eV 25, from 4He(α,α), 1992Wa09).</p></div></aside>
+<p>Salpeter suggested that, despite this, there is always some probability for <sup class="nuclide-mass">8</sup>Be to capture a third alpha particle before it decays. Time is available if the transit time between alpha particles is shorter than the lifetime of <sup class="nuclide-mass">8</sup>Be. That condition is met inside a star where a huge number of alpha particles are present. The result is stable <sup class="nuclide-mass">12</sup>C:</p>
+<div class="equation">Step 1: α + α ⇄ <sup>8</sup>Be &nbsp;&nbsp;&nbsp; Step 2: <sup>8</sup>Be + α → <sup>12</sup>C</div>
+<p>Although it is called the <strong>triple-alpha reaction</strong>, it is a two-step process. It jumps directly from A = 4 to A = 12, bypassing both gaps. The lecture states that it has been proved to be the main energy source in red giant stars.</p>
+<div class="science-animation" data-triple-alpha>
+  <div class="animation-heading"><strong>Watch: the two steps of the triple-alpha reaction</strong><span>SCHEMATIC · NOT TO SCALE</span></div>
+  <svg viewBox="0 0 660 230" role="img" aria-labelledby="ta-title">
+    <title id="ta-title">Two alpha particles join to make beryllium-8, which usually splits again; if a third alpha arrives in time, carbon-12 forms through an excited state.</title>
+    <g class="ta-alpha" data-ta="a1"><circle cx="60" cy="80" r="16"/><text x="60" y="85" text-anchor="middle">α</text></g>
+    <g class="ta-alpha" data-ta="a2"><circle cx="60" cy="150" r="16"/><text x="60" y="155" text-anchor="middle">α</text></g>
+    <g class="ta-be" data-ta="be"><ellipse cx="270" cy="115" rx="36" ry="24"/><text x="270" y="120" text-anchor="middle"><tspan baseline-shift="super" font-size="9">8</tspan>Be</text></g>
+    <g class="ta-alpha" data-ta="a3"><circle cx="270" cy="200" r="16"/><text x="270" y="205" text-anchor="middle">α</text></g>
+    <g class="ta-c" data-ta="c"><circle cx="500" cy="115" r="38"/><text x="500" y="120" text-anchor="middle"><tspan baseline-shift="super" font-size="10">12</tspan>C</text></g>
+    <path class="ta-gamma" data-ta="g" d="M540 100 l18 -10 l8 14 l18 -10 l8 14 l18 -10"/>
+    <text x="270" y="30" text-anchor="middle" class="anim-small" data-ta-label>Press “Step 1” to begin</text>
+  </svg>
+  <div class="animation-controls"><button type="button" data-ta-step="1">Step 1: α + α</button><button type="button" data-ta-step="2">Step 2: <sup>8</sup>Be + α</button><button type="button" data-ta-step="0">Reset</button></div>
+  <div class="animation-readout" aria-live="polite" data-ta-readout>Two alpha particles approach each other.</div>
+</div>
+<h3>Hoyle's prediction: the 7.7 MeV state in <sup class="nuclide-mass">12</sup>C</h3>
+<p>With the reaction probability people had assumed, the calculated abundance of <sup class="nuclide-mass">12</sup>C did not match the observed abundance. Hoyle argued that the triple-alpha rate must be much higher. For that to happen, <sup class="nuclide-mass">12</sup>C must have an energy level at about 7.7 MeV with spin 0 and positive parity (J<sup>π</sup> = 0⁺). Without such a state the capture probability would be extremely small. This level, now called the <strong>Hoyle state</strong>, was later confirmed experimentally. The lecture describes the prediction as one <span class="src-flag" data-flag-ref="m2">“for which he won the Nobel prize”</span>.</p>
+<aside class="source-note correction" id="note-m2"><span class="source-note-badge">4</span><div><strong>Correction</strong><p>Fred Hoyle did not receive a Nobel Prize. The 1983 Nobel Prize in Physics was shared by Subrahmanyan Chandrasekhar and William A. Fowler, Fowler “for his theoretical and experimental studies of the nuclear reactions of importance in the formation of the chemical elements in the universe”. The predicted <sup class="nuclide-mass">12</sup>C level was confirmed experimentally at Caltech's Kellogg Radiation Laboratory, where Fowler worked; Fowler was also Hoyle's co-author on the B²FH paper.</p><p class="source-note-ref">Sources: NobelPrize.org, The Nobel Prize in Physics 1983; St John's College, Cambridge, “Fred Hoyle: An Online Exhibition”.</p></div></aside>
+<div class="level-diagram-wrap">
+  <svg viewBox="0 0 640 300" role="img" aria-labelledby="hoyle-title" class="level-diagram">
+    <defs><marker id="lv-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8de2c0"/></marker></defs>
+    <title id="hoyle-title">Energy levels of carbon-12: ground state 0 plus, first excited state 4.44 MeV 2 plus, the 3-alpha threshold at 7.27 MeV, the beryllium-8 plus alpha threshold at 7.37 MeV, and the Hoyle state at 7.65 MeV 0 plus just above them.</title>
+    <line x1="90" y1="270" x2="300" y2="270" class="lv-level"/><text x="310" y="274" class="lv-label">0 MeV · 0⁺ (ground state)</text>
+    <line x1="90" y1="170" x2="300" y2="170" class="lv-level"/><text x="310" y="174" class="lv-label">4.44 MeV · 2⁺</text>
+    <line x1="90" y1="66" x2="300" y2="66" class="lv-level hoyle"/><text x="310" y="62" class="lv-label strong">7.65 MeV · 0⁺ Hoyle state</text>
+    <line x1="60" y1="84" x2="330" y2="84" class="lv-threshold"/><text x="338" y="88" class="lv-label dim"><tspan baseline-shift="super" font-size="9">8</tspan>Be + α threshold 7.37 MeV</text>
+    <line x1="60" y1="93" x2="330" y2="93" class="lv-threshold faint"/><text x="338" y="106" class="lv-label dim">3α threshold 7.27 MeV</text>
+    <path d="M150 66 V164" class="lv-gamma"/><path d="M150 170 V264" class="lv-gamma"/>
+    <text x="160" y="125" class="lv-label dim">γ</text><text x="160" y="222" class="lv-label dim">γ</text>
+    <text x="30" y="20" class="lv-label strong"><tspan baseline-shift="super" font-size="9">12</tspan>C</text>
+  </svg>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Measured level energies: the Hoyle state lies at 7.654 MeV, just above the <sup>8</sup>Be + α threshold (7.367 MeV). Hoyle's prediction (“around 7.7 MeV”) is the lecture's value. Because the state sits just above the threshold, <sup>8</sup>Be + α can form it resonantly. Most of the time it breaks up again into three α particles; only a small fraction (of order 10⁻⁴) de-excites by gamma emission to the stable ground state. Only that fraction makes carbon. The spacing between 7.27 and 7.65 MeV is enlarged for readability, so the diagram is not to scale. Source: TUNL Nuclear Data Evaluation, Energy Levels of Light Nuclei A = 12; NNDC ENSDF.</p>
+</div>
+<div class="recap"><strong>Recap.</strong> No stable nucleus exists with A = 5 or 8. The triple-alpha reaction jumps the gaps in two steps: α + α → <sup class="nuclide-mass">8</sup>Be, then <sup class="nuclide-mass">8</sup>Be + α → <sup class="nuclide-mass">12</sup>C. It works because <sup class="nuclide-mass">12</sup>C has a 0⁺ resonance near 7.7 MeV, the Hoyle state, which makes the capture fast enough to explain the observed carbon abundance.</div>
+</section>
+
+<!-- ============================================================ 4. H-R DIAGRAM -->
+<section class="lesson-card topic-panel" data-topic="hr" hidden>
+<div class="source-tag">LECTURE 07 · H-R DIAGRAM · PRINTED PP. 74–81</div>
+<h2>4. The Hertzsprung–Russell diagram</h2>
+<p>The course has two objectives: understanding how the elements are formed, and understanding why stars produce energy. Both depend on nuclear reactions inside stars, so it is natural to ask how the properties of stars can be organised. The lecture calls this the second selected property of the Universe (the first was the elemental abundance curve).</p>
+<p>A star is a huge number of nuclides in a plasma, and each star has its own temperature, mass, size, chemical composition and luminosity. Across all stars, the luminosity ranges from about 10⁻⁴ to 10⁶ times the Sun's, a span of about 10¹⁰. Surface temperatures range from about 3,000 K to 50,000 K. Hertzsprung and Russell, independently (the lecture says around 1912), plotted the measured luminosity of stars against their temperature or colour.</p>
+<figure class="lecture-figure"><img src="04-hr-diagram.jpg" alt="Lecture slide showing a coloured Hertzsprung-Russell diagram with main sequence, giants, supergiants and white dwarfs" loading="lazy"><figcaption>The Hertzsprung–Russell diagram. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 7, slide 6 (the slide credits its H-R diagram to astronomy.swin.edu.au).</span></figcaption></figure>
+<p>The diagram can show four quantities at once: luminosity relative to the Sun and absolute magnitude on the vertical axes, and spectral class (colour) and effective temperature on the horizontal axes. Temperature increases to the <em>left</em>. Absolute magnitude is the apparent (measured) magnitude converted to a standard distance of 10 parsecs (≈ 32.6 light years).</p>
+<p>The surprise was that stars are <strong>not distributed uniformly</strong>. The professor compares this with the atom before Rutherford: Thomson's plum-pudding model spread mass throughout the atom, until alpha-scattering showed that it is concentrated in the nucleus.</p>
+<div class="hr-widget" data-hr-widget>
+  <div class="animation-heading"><strong>Explore: where stars sit on the H-R diagram</strong><span>SCHEMATIC REGIONS · LOG SCALES</span></div>
+  <p>Select a group to highlight it. Then use the calculator below to place any star on the diagram from its L/L☉ and T/T☉.</p>
+  <div class="hr-group-buttons" role="group" aria-label="Highlight a group of stars">
+    <button type="button" data-hr-group="ms" aria-pressed="false">Main sequence (~90 %)</button>
+    <button type="button" data-hr-group="giants" aria-pressed="false">Red giants</button>
+    <button type="button" data-hr-group="supergiants" aria-pressed="false">Supergiants</button>
+    <button type="button" data-hr-group="wd" aria-pressed="false">White dwarfs</button>
+  </div>
+  <div class="hr-frame"><svg viewBox="0 0 660 430" role="img" aria-labelledby="hr-title" class="chart-svg" data-hr-svg><title id="hr-title">Schematic H-R diagram: luminosity relative to the Sun on a log scale versus surface temperature, decreasing to the right, with main sequence, red giant, supergiant and white dwarf regions.</title></svg></div>
+  <div class="animation-readout" aria-live="polite" data-hr-readout>About 90 % of stars lie on a narrow band, the main sequence, running from hot, blue, luminous stars at the upper left to cool, red, faint stars at the lower right.</div>
+</div>
+<h3>The groups the lecture identifies</h3>
+<ul>
+<li><strong>Main sequence:</strong> around 90 % of stars. Upper left: blue, very hot (about 30,000 K) and highly luminous. Lower right: red, cool and less luminous.</li>
+<li><strong>Red giants and supergiants:</strong> part of the remaining ~10 %. They are red (low surface temperature) yet very luminous, because they are very large. Supergiants reach L/L☉ ≈ 10⁵ at about 4,000 K.</li>
+<li><strong>White dwarfs:</strong> hot and blue-white, but of low luminosity; one of the most common final stages of stellar evolution.</li>
+</ul>
+<p>Out of 100 stars, about 90 are on the main sequence; of the remaining 10, some are red giants and supergiants and the rest are white dwarfs. Where a star sits tells us about its internal structure and its evolutionary stage, which is why the H-R diagram is one of the best tools in nuclear astrophysics for understanding stellar evolution.</p>
+<h3>Spectral classes</h3>
+<figure class="lecture-figure"><img src="05-spectral-class-table.jpg" alt="Lecture slide table of star types O B A F G K M with colour, temperature, mass, radius and luminosity" loading="lazy"><figcaption>Star types O, B, A, F, G, K, M. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 7, slide 7.</span></figcaption></figure>
+<div class="table-scroll"><table class="data-table">
+<caption>Average properties by star type (main-sequence values, Sun = 1), as given on the lecture slide</caption>
+<thead><tr><th scope="col">Type</th><th scope="col">Colour</th><th scope="col">Approx. surface temperature</th><th scope="col">Mass</th><th scope="col">Radius</th><th scope="col">Luminosity</th></tr></thead>
+<tbody>
+<tr><th scope="row">O</th><td>Blue</td><td>over 25,000 K</td><td>60</td><td>15</td><td>1,400,000</td></tr>
+<tr><th scope="row">B</th><td>Blue</td><td>11,000–25,000 K</td><td>18</td><td>7</td><td>20,000</td></tr>
+<tr><th scope="row">A</th><td>Blue</td><td>7,500–11,000 K</td><td>3.2</td><td>2.5</td><td>80</td></tr>
+<tr><th scope="row">F</th><td>Blue to white</td><td>6,000–7,500 K</td><td>1.7</td><td>1.3</td><td>6</td></tr>
+<tr><th scope="row">G</th><td>White to yellow</td><td>5,000–6,000 K</td><td>1.1</td><td>1.1</td><td>1.2</td></tr>
+<tr><th scope="row">K</th><td>Orange to red</td><td>3,500–5,000 K</td><td>0.8</td><td>0.9</td><td>0.4</td></tr>
+<tr><th scope="row">M</th><td>Red</td><td>under 3,500 K</td><td>0.3</td><td>0.4</td><td>0.04 (very faint)</td></tr>
+</tbody></table></div>
+<h3>Measuring the size of a star from the diagram</h3>
+<p>Assume a star radiates as a black body. The Stefan–Boltzmann law gives its luminosity:</p>
+<div class="equation">L = 4πR²σT⁴</div>
+<p>Here L is the luminosity (energy emitted per unit time, W), R the stellar radius (m), T the surface (effective) temperature (K), and σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴ the Stefan–Boltzmann constant. Writing the same law for the Sun and dividing, 4π and σ cancel:</p>
+<div class="equation">L / L☉ = (R / R☉)² (T / T☉)⁴ &nbsp;&nbsp;⟹&nbsp;&nbsp; R / R☉ = (L / L☉)<sup>1/2</sup> (T / T☉)<sup>−2</sup></div>
+<p>This is the power of the H-R diagram: if L and T are known, the radius follows without ever measuring the star's size directly. If the mass is also known, the mean density follows from ρ = M / (4πR³/3):</p>
+<div class="equation">ρ / ρ☉ = (M / M☉) (R / R☉)<sup>−3</sup></div>
+<p>The lecture takes the Sun as the reference, with L = 1 and <span class="src-flag" data-flag-ref="h1">T ≈ 5,400 K</span>.</p>
+<aside class="source-note correction" id="note-h1"><span class="source-note-badge">5</span><div><strong>Updated value</strong><p>The IAU nominal solar effective (photospheric) temperature is T☉ = 5,772 K. The worked examples below use ratios T/T☉, so they do not depend on this value. The calculator uses 5,772 K only to place stars on the temperature axis.</p><p class="source-note-ref">Source: Particle Data Group, Astrophysical constants and parameters (IAU 2015 nominal solar values).</p></div></aside>
+<div class="worked-example">
+<h4>Worked example 1 · upper-left main sequence (lecture)</h4>
+<p>Given L/L☉ = 10⁶ and T/T☉ = 4:</p>
+<ol class="derivation">
+<li>R/R☉ = (10⁶)<sup>1/2</sup> × 4<sup>−2</sup> = 1000 / 16 = 62.5</li>
+<li>The lecture rounds this to <strong>R/R☉ ≈ 60</strong>.</li>
+</ol>
+<h4>Worked example 2 · upper right, red (super)giant (lecture)</h4>
+<p>Given L/L☉ = 10⁴ and T/T☉ = 1/2:</p>
+<ol class="derivation">
+<li>R/R☉ = (10⁴)<sup>1/2</sup> × (1/2)<sup>−2</sup> = 100 × 4 = <strong>400</strong>. It is truly a giant.</li>
+<li>For M/M☉ ≤ 50: ρ/ρ☉ ≤ 50 / 400³ = 50 / (6.4 × 10⁷) ≈ 7.8 × 10⁻⁷, i.e. <strong>ρ/ρ☉ ≤ 10⁻⁶</strong>.</li>
+<li>Interpretation: red giants have extremely low mean densities.</li>
+</ol>
+<p class="note">Check the dimensions: both sides of each ratio equation are dimensionless, and the limit L/L☉ = T/T☉ = 1 gives R/R☉ = 1, the Sun itself.</p>
+</div>
+<div class="calc-widget" data-sb-calc>
+  <div class="animation-heading"><strong>Calculator: radius and density from L, T and M</strong><span>STEFAN–BOLTZMANN LAW</span></div>
+  <p>Choose a preset or move the sliders. The star appears as a marker on the H-R diagram above. The lecture asks you to do the white-dwarf case yourself; try it before revealing the answer.</p>
+  <div class="calc-presets" role="group" aria-label="Presets">
+    <button type="button" data-sb-preset="sun">Sun</button>
+    <button type="button" data-sb-preset="ul">Example 1: upper left</button>
+    <button type="button" data-sb-preset="rg">Example 2: red giant</button>
+    <button type="button" data-sb-preset="wd">Your turn: white dwarf</button>
+  </div>
+  <div class="calc-grid">
+    <label>log₁₀(L/L☉) <input type="range" min="-4" max="6" step="0.1" value="0" data-sb-logl><output data-sb-logl-out>0.0</output></label>
+    <label>T/T☉ <input type="range" min="0.4" max="9" step="0.05" value="1" data-sb-t><output data-sb-t-out>1.00</output></label>
+    <label>M/M☉ <input type="range" min="0.1" max="60" step="0.1" value="1" data-sb-m><output data-sb-m-out>1.0</output></label>
+  </div>
+  <div class="calc-results" aria-live="polite">
+    <div><span>R/R☉</span><strong data-sb-r>1.00</strong></div>
+    <div><span>ρ/ρ☉</span><strong data-sb-rho>1.00</strong></div>
+    <div><span>Surface T</span><strong data-sb-tk>5,772 K</strong></div>
+  </div>
+  <div class="animation-readout" data-sb-readout>Sun: L/L☉ = 1 and T/T☉ = 1 give R/R☉ = 1.</div>
+  <details class="physics-note" data-sb-answer><summary>Reveal the white-dwarf answer</summary>
+    <p>Typical white-dwarf values (<span class="supp-tag">SUPPLEMENTARY</span>, chosen for practice): L/L☉ = 10⁻², T/T☉ = 3, M/M☉ = 0.6.</p>
+    <ol class="derivation"><li>R/R☉ = (10⁻²)<sup>1/2</sup> × 3<sup>−2</sup> = 0.1 / 9 ≈ 0.011, roughly the size of the Earth (R<sub>Earth</sub>/R☉ ≈ 0.009).</li><li>ρ/ρ☉ = 0.6 / (0.0111)³ = 0.6 / (1.37 × 10⁻⁶) ≈ 4.4 × 10⁵.</li><li>Interpretation: hot but faint means very small, so the density is enormous. This is the opposite extreme to the red giant.</li></ol>
+  </details>
+</div>
+<figure class="lecture-figure"><img src="06-hr-diagram-calculations.jpg" alt="Lecture slide with handwritten Stefan's law calculations for upper-left and upper-right regions of the H-R diagram" loading="lazy"><figcaption>The lecture's handwritten calculations with Stefan's law. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 7, slide 8.</span></figcaption></figure>
+<h3>Applications of the H-R diagram</h3>
+<p><strong>Distances to stars: spectroscopic or photometric parallax.</strong> Measure the spectral class or colour of a star on Earth. Read its luminosity from the H-R diagram. Comparing that luminosity with the observed brightness gives the star's distance.</p>
+<div class="equation">F = L / (4πd²) &nbsp;&nbsp;⟹&nbsp;&nbsp; d = [ L / (4πF) ]<sup>1/2</sup></div>
+<p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The inverse-square relation above makes the lecture's “compare with observed brightness” quantitative. F is the measured energy flux at Earth (W m⁻²) and d is the distance.</p>
+<p><strong>Luminosity and surface temperature.</strong> Along the main sequence, the lecture gives the relation</p>
+<div class="equation">L ∝ T<sup>5.5</sup></div>
+<p class="note">This is an approximate, empirical scaling along the main sequence; the exponent depends on the range of stars considered. It is not a law for every star: giants and white dwarfs do not follow it.</p>
+<figure class="lecture-figure"><img src="07-hr-diagram-applications.jpg" alt="Lecture slide listing applications of the H-R diagram: stellar distances, the L proportional to T to the 5.5 relation, and stellar structure" loading="lazy"><figcaption>Applications of the H-R diagram. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 7, slide 9.</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Plotting luminosity against temperature shows that stars cluster: ~90 % on the main sequence, the rest mostly red giants, supergiants and white dwarfs. From L/L☉ and T/T☉ the Stefan–Boltzmann law gives R/R☉, and with M/M☉ the mean density. The diagram also gives distances (spectroscopic parallax) and reveals a star's evolutionary stage.</div>
+</section>
+
+<!-- ============================================================ 5. MASS-LUMINOSITY -->
+<section class="lesson-card topic-panel" data-topic="mass-luminosity" hidden>
+<div class="source-tag">LECTURE 08 · M–L RELATION AND THE FUTURE OF THE SUN · PRINTED PP. 82–86</div>
+<h2>5. The mass–luminosity relation</h2>
+<h3>Modelling a star</h3>
+<p>Lecture 8 adds a point to the H-R discussion. A theoretical model of a star is built by solving a set of <strong>four partial differential equations</strong> for radius, luminosity, pressure and temperature. They describe the star's structure as a function of distance from the centre and of time. A time sequence of such solutions is an <strong>evolutionary track</strong> on the H-R diagram.</p>
+<p class="note"><span class="supp-tag">SUPPLEMENTARY</span> In standard textbooks these are the equations of mass continuity, hydrostatic equilibrium, energy generation and energy transport.</p>
+<p>Energy is generated by gravitational contraction and nuclear reactions. Contraction converts gravitational energy into thermal pressure, and the thermal motion initiates nuclear reactions. Energy is lost mainly through radiation from the surface. Neutrinos also escape without depositing their energy, and sometimes gamma rays do too. The greater the total mass, the greater the core temperature and pressure, so energy is generated faster and the luminosity is greater.</p>
+<p>The professor stresses one more point. Stellar models carry uncertainties from incomplete knowledge of mass loss, energy transport, rotation and magnetic fields. But a key source of uncertainty in calculated energy generation is the nuclear-physics input: energy levels, spins and parities, reaction rates and cross-sections. The binding-energy curve, Q-values and nuclear reactions you studied earlier are exactly the quantities that decide stellar energy generation.</p>
+<h3>L ∝ M³·⁵ on the main sequence</h3>
+<p>The H-R diagram does not show mass directly. But if L/L☉ is plotted against M/M☉ for all stars with data (masses come from studying binary stars: two stars bound by gravity), the points fall on a straight line on log–log axes. That means a power law. About 90 % of stars, those on the main sequence, follow</p>
+<div class="equation">L / L☉ ≈ (M / M☉)<sup>3.5</sup></div>
+<p>for M/M☉ ≈ 0.1–50, with L/L☉ spanning about 10⁻² to 10⁶ (lecture slide). Mass is therefore the most basic parameter determining a star's evolution: luminosity and temperature change over time as burning changes the chemical composition, but the mass sets the pace.</p>
+<p class="note">The Lecture 9 recap states this relation as <span class="src-flag" data-flag-ref="ml1">“M is proportional to L³·⁵”</span>.</p>
+<aside class="source-note correction" id="note-ml1"><span class="source-note-badge">6</span><div><strong>Correction</strong><p>The relation is L ∝ M³·⁵, as on the Lecture 8 slide and in the Lecture 8 transcript, not M ∝ L³·⁵. Luminosity rises steeply with mass.</p><p class="source-note-ref">Source: the course's own Lecture 8 slide (printed p. 85).</p></div></aside>
+<figure class="lecture-figure"><img src="08-mass-luminosity-relation.jpg" alt="Lecture slide showing the mass-luminosity relation on logarithmic axes" loading="lazy"><figcaption>The mass–luminosity relation. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 8, slide 3.</span></figcaption></figure>
+<div class="calc-widget" data-ml-widget>
+  <div class="animation-heading"><strong>Explore: why massive stars live fast</strong><span>L ∝ M³·⁵ · LOG–LOG</span></div>
+  <p>Move the mass slider. The marker moves along the line L/L☉ = (M/M☉)³·⁵. Watch how much faster the luminosity grows than the mass.</p>
+  <svg viewBox="0 0 660 320" role="img" aria-labelledby="ml-title" class="chart-svg" data-ml-svg><title id="ml-title">Log-log plot of luminosity versus mass for main-sequence stars, a straight line of slope 3.5, with a movable marker.</title></svg>
+  <div class="calc-grid"><label>M/M☉ <input type="range" min="-1" max="1.699" step="0.01" value="0" data-ml-logm><output data-ml-m-out>1.00</output></label></div>
+  <div class="calc-results" aria-live="polite">
+    <div><span>L/L☉ = (M/M☉)³·⁵</span><strong data-ml-l>1</strong></div>
+    <div><span>Fuel ÷ burning rate ∝ M/L</span><strong data-ml-t>1</strong></div>
+  </div>
+  <div class="animation-readout" data-ml-readout></div>
+  <details class="physics-note"><summary>Show physics</summary>
+    <p>The lecture's reasoning: more mass means more material to burn, but a much higher burning rate. A heavier star therefore uses up its fuel quicker and has a shorter lifetime. At the end it moves off the main sequence toward the giants or the white dwarfs.</p>
+    <p><span class="supp-tag">SUPPLEMENTARY</span> Making this quantitative: the available fuel is proportional to M and the rate of use to L. The main-sequence lifetime therefore scales as t ∝ M/L ∝ M/M³·⁵ = M<sup>−2.5</sup>. A 10 M☉ star has 10 times the fuel but about 3,200 times the luminosity, so it lives roughly 300 times less long than the Sun.</p>
+    <p class="note">The exponent 3.5 is an average over the main sequence. Observed values are somewhat steeper or shallower in different mass ranges, which is why the slide's range (L/L☉ ≈ 10⁻² at M/M☉ = 0.1) differs from the strict power law (0.1³·⁵ ≈ 3 × 10⁻⁴).</p>
+  </details>
+</div>
+<h3>The anticipated future of the Sun</h3>
+<figure class="lecture-figure"><img src="09-anticipated-future-of-the-sun.jpg" alt="Lecture slide: anticipated future of the Sun, from hydrogen burning to red giant to white dwarf, on an H-R diagram" loading="lazy"><figcaption>Anticipated future of the Sun. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 8, slide 4 (the slide credits hyperphysics.phy-astr.gsu.edu).</span></figcaption></figure>
+<ol class="stage-list">
+<li><strong>Now:</strong> hydrogen burning at the centre. The lecture notes that the Sun has passed about half of its lifetime.</li>
+<li><strong>Core contraction:</strong> the core collapses. Rising temperature and kinetic energy give faster fusion at intermediate radii, the outer layers expand, and the surface cools and reddens.</li>
+<li><strong>Red giant:</strong> luminosity increases because of the much larger surface area, and much mass is lost. The core heats to about 10⁸ K.</li>
+<li><strong>Helium burning:</strong> helium fuses to carbon (the triple-alpha reaction of Lesson 3), with helium flashes over a few years.</li>
+<li><strong>White dwarf:</strong> contraction, perhaps with some variability, to a white dwarf.</li>
+</ol>
+<p>On the H-R diagram the Sun therefore moves from the main sequence up and to the right into the red-giant region, and finally down and to the left to the white dwarfs.</p>
+<div class="recap"><strong>Recap.</strong> For main-sequence stars, L ∝ M³·⁵. More mass means faster burning, a quicker run through the evolutionary stages and a shorter life. The Sun will become a red giant, burn helium to carbon, and end as a white dwarf.</div>
+</section>
+
+<!-- ============================================================ 6. HUBBLE + CMB -->
+<section class="lesson-card topic-panel" data-topic="hubble" hidden>
+<div class="source-tag">LECTURE 08 · HUBBLE'S LAW AND THE ECHO OF THE BIG BANG · PRINTED PP. 87–90</div>
+<h2>6. Hubble's law and the echo of the Big Bang</h2>
+<h3>Redshift: the Doppler shift of spectral lines</h3>
+<p>When the spectrum of a star is recorded, its spectral lines are shifted towards the red or the blue compared with laboratory lines, because the star is moving away from or towards the observer. The shift is defined as</p>
+<div class="equation">z = [ λ(v) − λ(0) ] / λ(0) = Δλ / λ</div>
+<p>Here λ(v) is the wavelength measured from the moving source and λ(0) is the wavelength the same line has at rest, as measured in the laboratory. z &gt; 0 is a redshift (moving away). For a source moving along the line of sight with speed v, the relativistic Doppler formula gives</p>
+<div class="equation">z = [ (1 + v/c) / (1 − v/c) ]<sup>1/2</sup> − 1 &nbsp;&nbsp;≈&nbsp;&nbsp; v/c &nbsp;&nbsp;for v/c ≪ 1</div>
+<div class="worked-example"><h4>Where does z ≈ v/c come from?</h4>
+<ol class="derivation">
+<li>Let β = v/c. Write the bracket as (1 + β)<sup>1/2</sup>(1 − β)<sup>−1/2</sup>.</li>
+<li>For β ≪ 1, use (1 + x)<sup>n</sup> ≈ 1 + nx: (1 + β/2)(1 + β/2) ≈ 1 + β + β²/4.</li>
+<li>Keep only first order in β: 1 + z ≈ 1 + β, so z ≈ β = v/c.</li>
+</ol></div>
+<div class="calc-widget" data-doppler-widget>
+  <div class="animation-heading"><strong>Explore: when does z ≈ v/c work?</strong><span>EXACT VS APPROXIMATE</span></div>
+  <svg viewBox="0 0 660 300" role="img" aria-labelledby="dz-title" class="chart-svg" data-dz-svg><title id="dz-title">Redshift z versus v over c: the exact relativistic curve rises steeply toward v equal to c, while the approximation z equals v over c is a straight line.</title></svg>
+  <div class="lc-key"><span><i class="key-line co"></i>exact relativistic z</span><span><i class="key-line ni dashed"></i>approximation z = v/c</span></div>
+  <div class="calc-grid"><label>v/c <input type="range" min="0" max="0.95" step="0.005" value="0.1" data-dz-beta><output data-dz-beta-out>0.100</output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>exact z</span><strong data-dz-exact></strong></div><div><span>approx. z = v/c</span><strong data-dz-approx></strong></div><div><span>error of approximation</span><strong data-dz-err></strong></div></div>
+</div>
+<h3>Hubble's law</h3>
+<figure class="lecture-figure"><img src="10-hubbles-law.jpg" alt="Lecture slide summarising Hubble's law and the expansion of the universe" loading="lazy"><figcaption>Hubble's law and the expansion of the Universe. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 8, slide 5.</span></figcaption></figure>
+<ul>
+<li>The measured spectra of all galaxies and clusters of galaxies show a <strong>red</strong> shift, and none a blue shift. The Universe is expanding, and the recession is fast.</li>
+<li>The redshift is proportional to the distance. The recession velocity v is proportional to the distance r from Earth:</li>
+</ul>
+<div class="equation">v = H r, &nbsp;&nbsp; H ≈ 70 km s⁻¹ Mpc⁻¹, &nbsp;&nbsp; 1 Mpc = 3,260,000 light years</div>
+<p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Modern measurements of the Hubble constant lie between about 67 and 73 km s⁻¹ Mpc⁻¹, depending on the method. The lecture's value of 70 sits in this range.</p>
+<ul><li>The expansion is <strong>isotropic</strong>: the same in every direction, so the Universe is more or less symmetric. Progressive redshifts point to an expanding, isotropic Universe.</li></ul>
+<div class="calc-widget" data-hubble-widget>
+  <div class="animation-heading"><strong>Calculator: Hubble's law</strong><span>v = H r</span></div>
+  <div class="calc-grid">
+    <label>Distance r (Mpc) <input type="range" min="1" max="1000" step="1" value="100" data-hb-d><output data-hb-d-out>100</output></label>
+    <label>H (km s⁻¹ Mpc⁻¹) <input type="range" min="60" max="80" step="1" value="70" data-hb-h><output data-hb-h-out>70</output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>recession speed v</span><strong data-hb-v></strong></div><div><span>v/c</span><strong data-hb-beta></strong></div><div><span>distance in light years</span><strong data-hb-ly></strong></div></div>
+  <div class="animation-readout" data-hb-readout></div>
+</div>
+<h3>The echo of the Big Bang: the 2.7 K radiation</h3>
+<figure class="lecture-figure"><img src="11-echo-of-the-big-bang.jpg" alt="Lecture slide on the cosmic microwave background, the remnant 2.7 K radiation" loading="lazy"><figcaption>The echo of the Big Bang: the remnant 2.7 K radiation. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 8, slide 6.</span></figcaption></figure>
+<p>Like Hubble's law, this is a fundamental feature of the Universe. Immediately after the Big Bang the temperature was enormous (about 10 billion degrees), followed by slow cooling, starting <span class="src-flag" data-flag-ref="c1">about 14 billion years ago</span>. Photons whose energy corresponds to a temperature of <span class="src-flag" data-flag-ref="c1">2.75 K</span>, with a density of <span class="src-flag" data-flag-ref="c1">about 430 photons per cm³</span>, are the most ancient signal ever detected: the universal background radiation.</p>
+<aside class="source-note correction" id="note-c1"><span class="source-note-badge">7</span><div><strong>Updated values</strong><p>Current measured values: CMB temperature T₀ = 2.7255 ± 0.0006 K; photon number density n<sub>γ</sub> ≈ 411 cm⁻³; age of the Universe ≈ 13.8 billion years (Planck 2018: 13.787 ± 0.020 Gyr). The Lecture 9 recap's “14.3 billion years” should likewise read about 13.8 billion years.</p><p class="source-note-ref">Sources: Particle Data Group, Astrophysical constants and parameters; Fixsen (2009), ApJ 707, 916; Planck Collaboration (2020), A&amp;A 641, A6.</p></div></aside>
+<ul>
+<li>In 1948 Gamow, recalled from alpha decay as the author of the quantum-tunnelling explanation, predicted the existence of these very-low-energy photons as remnants of the Big Bang. Others predicted them too.</li>
+<li>In 1965 an antenna at Bell Laboratories found this <strong>Cosmic Microwave Background (CMB)</strong>. The radiation lies in the microwave region. Penzias and Wilson received the Nobel Prize in Physics for the discovery.</li>
+<li>It pervades the whole Universe and strongly supports the Big Bang.</li>
+<li>Quasars, strong radio sources far beyond many galaxies and described as probes of the Universe, and galaxies also emit microwaves. The CMB is distinguished from them by its different intensity.</li>
+<li>The lecture notes that this radiation makes up about 1 % of the background hiss on an analogue television.</li>
+</ul>
+<div class="recap"><strong>Recap.</strong> Every distant galaxy shows a redshift that grows with distance: v = H₀r with H₀ ≈ 70 km s⁻¹ Mpc⁻¹, an isotropic expansion. The 2.7 K microwave background, predicted by Gamow and others and found in 1965, is the remnant of the hot early Universe.</div>
+</section>
+
+<!-- ============================================================ 7. THERMONUCLEAR -->
+<section class="lesson-card topic-panel" data-topic="thermonuclear" hidden>
+<div class="source-tag">LECTURES 08–09 · FROM ASTROPHYSICS TO THERMONUCLEAR REACTIONS · PRINTED PP. 90–94</div>
+<h2>7. From astrophysics to thermonuclear reactions</h2>
+<p>Observing the Universe is astronomy; explaining it is astrophysics. Having surveyed the selected properties of the Universe (abundance curve, H-R diagram, M–L relation, Hubble's law, the 2.7 K radiation), the lecture summarises the astrophysics and then begins, in the professor's words, “the actual part of the course”: the role of nuclear physics.</p>
+<figure class="lecture-figure"><img src="12-astrophysics-explaining-the-universe.jpg" alt="Lecture slide summarising early-universe nucleosynthesis ideas from Gamow, B2FH, Cameron, Hoyle and Tayler" loading="lazy"><figcaption>Astrophysics: explaining the Universe. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 8, slide 7.</span></figcaption></figure>
+<ul>
+<li>Gamow and his associates proposed nucleosynthesis in the early Universe. Fusion can happen even when the energy is not sufficient classically, thanks to quantum-mechanical tunnelling. The Universe expanded and cooled to about 7.5 × 10⁹ K (slide value).</li>
+<li>Their basic idea was conversion of neutrons into protons followed by <em>neutron-capture</em> reactions. This was later shown to be incorrect: the elements after hydrogen are formed mainly by <em>charged-particle</em> capture reactions.</li>
+<li>The 1957 papers of Burbidge, Burbidge, Fowler and Hoyle (B²FH) and of Cameron are essential reading (see Week 1 references). Hoyle's triple-alpha work explains the energy source of red giants.</li>
+<li>Hoyle and Tayler (1964) explained the cosmic helium abundance, a milestone in astrophysics.</li>
+</ul>
+<h3>Why “thermonuclear”?</h3>
+<div class="tn-cycle" role="img" aria-label="Cycle: gravitational contraction raises the temperature; thermal motion drives nuclear reactions; the energy released stabilises the star; when fuel is exhausted the star contracts again">
+  <div class="tn-step"><strong>1</strong>Hydrogen and helium gas condenses under gravity</div>
+  <div class="tn-step"><strong>2</strong>Gravitational energy → thermal energy (high temperature and pressure)</div>
+  <div class="tn-step"><strong>3</strong>Thermal motion gives nuclei enough kinetic energy to react</div>
+  <div class="tn-step"><strong>4</strong>Energy released by nuclear reactions stabilises the star for a long time</div>
+  <div class="tn-step"><strong>5</strong>Fuel is exhausted → the star contracts again → a new, hotter burning stage</div>
+</div>
+<p>Because the reactions are driven by the temperature of the surroundings, the thermal motion of the nuclei, they are called <strong>thermonuclear reactions</strong>. Understanding them is the key to both objectives of the course: energy production in stars and the synthesis of the elements.</p>
+<figure class="lecture-figure"><img src="13-thermonuclear-reactions-burning-stages.jpg" alt="Lecture slide listing the burning stages: hydrogen, helium, carbon oxygen neon, silicon, s r p processes and l-process" loading="lazy"><figcaption>Thermonuclear reactions and the burning stages. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 8, slide 8.</span></figcaption></figure>
+<div class="burning-ladder" role="list" aria-label="The six burning stages, from the lecture">
+  <div class="bl-step" role="listitem"><span class="bl-num">1</span><div><strong>Hydrogen burning</strong></div></div>
+  <div class="bl-step" role="listitem"><span class="bl-num">2</span><div><strong>Helium burning</strong></div></div>
+  <div class="bl-step" role="listitem"><span class="bl-num">3</span><div><strong>Carbon, oxygen and neon burning</strong><span>produces nuclei with A between 16 and 28</span></div></div>
+  <div class="bl-step" role="listitem"><span class="bl-num">4</span><div><strong>Silicon burning</strong><span>produces nuclei with A between 28 and 60</span></div></div>
+  <div class="bl-step" role="listitem"><span class="bl-num">5</span><div><strong>s-, r- and p-processes</strong><span>slow neutron capture, rapid neutron capture and proton capture; produce nuclei with A &gt; 60</span></div></div>
+  <div class="bl-step" role="listitem"><span class="bl-num">6</span><div><strong>l-process</strong><span>produces the light elements D, Li, Be and B</span></div></div>
+</div>
+<p>About the processes beyond silicon, the transcript says that <span class="src-flag" data-flag-ref="t1">“coming to the energy production s-process and r-process play very important role”</span>.</p>
+<aside class="source-note clarification" id="note-t1"><span class="source-note-badge">8</span><div><strong>Clarification</strong><p>The s- and r-processes are essential for <em>nucleosynthesis</em>: they make most of the nuclei heavier than iron. They contribute negligibly to a star's <em>energy production</em>, which comes from the burning stages 1–4. Neutron captures on heavy nuclei do release energy, but the amounts involved are tiny compared with hydrogen and helium burning. The slide itself describes these processes only by the mass range they produce (A &gt; 60).</p><p class="source-note-ref">Sources: Burbidge, Burbidge, Fowler &amp; Hoyle (1957), Rev. Mod. Phys. 29, 547; C. Iliadis, Nuclear Physics of Stars (2015).</p></div></aside>
+<div class="recap"><strong>Recap.</strong> Gravitational contraction heats stellar gas until thermal motion drives nuclear reactions. That is why they are called thermonuclear. The energy released holds the star up until the fuel runs out, the star contracts, and the next burning stage begins: H → He → C/O/Ne → Si, then s/r/p for A &gt; 60, plus the l-process for D, Li, Be and B.</div>
+</section>
+
+<!-- ============================================================ 8. Q-VALUE -->
+<section class="lesson-card topic-panel" data-topic="q-value" hidden>
+<div class="source-tag">LECTURE 09 · SOURCE OF NUCLEAR ENERGY AND Q-VALUE · PRINTED PP. 94–97</div>
+<h2>8. The Q-value: nuclear and atomic masses</h2>
+<h3>The source of nuclear energy</h3>
+<p>The lecture begins with the mass defect of a nucleus of mass M<sub>n</sub> with Z protons (mass M<sub>p</sub>) and N neutrons (mass M<sub>N</sub>):</p>
+<div class="equation">ΔM<sub>n</sub> = M<sub>n</sub> − Z M<sub>p</sub> − N M<sub>N</sub></div>
+<p>A bound nucleus is lighter than its separated nucleons, so this ΔM<sub>n</sub> is negative. The binding energy is its magnitude multiplied by c²: B = (Z M<sub>p</sub> + N M<sub>N</sub> − M<sub>n</sub>) c² = −ΔM<sub>n</sub>c². Fusion of two light nuclei releases energy. So does fission, where a heavy nucleus splits into two medium-mass nuclei plus neutrons and gamma rays; all commercial nuclear reactors use fission. No commercial fusion reactor exists yet. The lecture points to <strong>ITER</strong> (International Thermonuclear Experimental Reactor, France), the world's largest magnetic-confinement plasma experiment: an attempt to create a small Sun in the laboratory.</p>
+<h3>Nuclear Q-value</h3>
+<p>For a general reaction between nuclides 1 and 2 producing 3 and 4,</p>
+<div class="equation">1 + 2 → 3 + 4 &nbsp;&nbsp;&nbsp;&nbsp; Q<sub>n</sub> = (M<sub>n,1</sub> + M<sub>n,2</sub> − M<sub>n,3</sub> − M<sub>n,4</sub>) c²</div>
+<p>Q &gt; 0: energy is released as kinetic energy of the products. Q &lt; 0: energy must be supplied to the projectile to make the reaction happen.</p>
+<h3>Why atomic masses are used</h3>
+<p>The reaction is between nuclei, so ideally nuclear masses would be used. But the mass of a bare nucleus cannot be measured directly; atomic masses can. So in practice we calculate the atomic Q-value:</p>
+<div class="equation">Q<sub>a</sub> = (M<sub>a,1</sub> + M<sub>a,2</sub> − M<sub>a,3</sub> − M<sub>a,4</sub>) c²</div>
+<div class="worked-example"><h4>Derivation: how Q<sub>a</sub> and Q<sub>n</sub> are related</h4>
+<ol class="derivation">
+<li>An atom is a nucleus plus Z electrons, less the total electron binding energy B<sub>e</sub>(Z), which holds the electrons to the nucleus:<div class="equation">M<sub>a</sub> = M<sub>n</sub> + Z m<sub>e</sub> − B<sub>e</sub>(Z)/c²</div></li>
+<li>Multiply by c² and substitute this for each of the four atoms in Q<sub>a</sub>. The nuclear masses regroup into Q<sub>n</sub>, the electron masses into one term, and the binding energies into another:<div class="equation">Q<sub>a</sub> = Q<sub>n</sub> + m<sub>e</sub>c² (Z₁ + Z₂ − Z₃ − Z₄) − [ B<sub>e</sub>(Z₁) + B<sub>e</sub>(Z₂) − B<sub>e</sub>(Z₃) − B<sub>e</sub>(Z₄) ]</div></li>
+<li>In a reaction among nuclei only, charge is conserved: Z₁ + Z₂ = Z₃ + Z₄, so the electron-mass term vanishes. Define ΔB<sub>e</sub> = B<sub>e</sub>(Z₃) + B<sub>e</sub>(Z₄) − B<sub>e</sub>(Z₁) − B<sub>e</sub>(Z₂):<div class="equation">Q<sub>a</sub> = Q<sub>n</sub> + ΔB<sub>e</sub></div></li>
+<li>Atomic binding energies are eV to keV, while Q-values are typically MeV. So ΔB<sub>e</sub> is usually negligible, and Q<sub>a</sub> ≈ Q<sub>n</sub>.</li>
+</ol>
+<p class="note">In the lecture the bracket in step 2 is written as <span class="src-flag" data-flag-ref="q1">“+ B<sub>e</sub>(Z₁) + B<sub>e</sub>(Z₂) − B<sub>e</sub>(Z₃) − B<sub>e</sub>(Z₄)”</span>.</p>
+<aside class="source-note correction" id="note-q1"><span class="source-note-badge">9</span><div><strong>Correction (sign)</strong><p>With the lecture's own definition M<sub>a</sub> = M<sub>n</sub> + Zm<sub>e</sub> − B<sub>e</sub>(Z)/c², the binding energies of the initial atoms enter Q<sub>a</sub> with a <em>minus</em> sign and those of the final atoms with a plus sign, as in step 2 above. The final result Q<sub>a</sub> = Q<sub>n</sub> + ΔB<sub>e</sub> holds when ΔB<sub>e</sub> is defined as final minus initial electron binding energy. The term is negligible in practice either way.</p><p class="source-note-ref">Source: direct substitution of the lecture's own definition of M<sub>a</sub>.</p></div></aside>
+</div>
+<h3>Worked example: ¹⁷O(p,α)¹⁴N, two ways</h3>
+<div class="equation">p + <sup>17</sup>O → <sup>14</sup>N + α</div>
+<div class="q-tabs" data-q-tabs>
+  <div class="rc-tabs" role="tablist" aria-label="Choose a method">
+    <button type="button" role="tab" class="active" aria-selected="true" data-q-tab="me">Method 1: mass excess</button>
+    <button type="button" role="tab" aria-selected="false" data-q-tab="am">Method 2: atomic masses</button>
+  </div>
+  <div class="worked-example" data-q-panel="me">
+    <p>The <strong>mass excess</strong> of a nuclide of mass number A and atomic mass M is ΔM = (M − A·u)c², where u is the atomic mass unit. Because the total A is the same on both sides of a reaction (1 + 17 = 14 + 4), the A·u terms cancel and Q is simply</p>
+    <div class="equation">Q = ME<sub>p</sub> + ME(<sup>17</sup>O) − ME(<sup>14</sup>N) − ME(α)</div>
+    <ol class="derivation">
+      <li>Mass excesses (keV): ME<sub>p</sub> = 7288.97; ME(<sup>17</sup>O) = −808.81; ME(<sup>14</sup>N) = <span class="src-flag" data-flag-ref="q2">2683.42</span> → 2863.42; ME(α) = 2424.92.</li>
+      <li>Q = 7288.97 + (−808.81) − 2863.42 − 2424.92</li>
+      <li>= 6480.16 − 5288.34 = <strong>1191.82 keV ≈ 1.192 MeV</strong> (the lecture quotes 1191.83 keV; the last digit depends on rounding of the inputs).</li>
+    </ol>
+    <aside class="source-note correction" id="note-q2"><span class="source-note-badge">10</span><div><strong>Correction (typo)</strong><p>The mass excess of <sup class="nuclide-mass">14</sup>N is 2863.42 keV, not 2683.42 keV. The lecture's own result, 1191.83 keV, is obtained only with 2863.42; with 2683.42 the arithmetic would give 1371.8 keV.</p><p class="source-note-ref">Source: AME2020 atomic mass evaluation (Wang et al., Chinese Phys. C 45, 030003 (2021)): ME(<sup>14</sup>N) = 2863.4170 keV.</p></div></aside>
+    <p class="note">The lecture recommends the IAEA nuclear-data app (Livechart) for mass excesses and other nuclear properties. Values will be provided in the exam.</p>
+  </div>
+  <div class="worked-example" data-q-panel="am" hidden>
+    <p>Use atomic masses in u and multiply by 931.5 MeV per u:</p>
+    <ol class="derivation">
+      <li>Q = [M(<sup>1</sup>H) + M(<sup>17</sup>O) − M(<sup>14</sup>N) − M(<sup>4</sup>He)] × 931.5 MeV/u</li>
+      <li>= [1.007825 + 16.9991317 − 14.0030740 − 4.0026032] × 931.5</li>
+      <li>= 0.0012795 u × 931.5 MeV/u = <strong>1.19185 MeV</strong></li>
+    </ol>
+    <p>Both methods agree, as they must: the mass excess is just the atomic mass with A·u subtracted, and those terms cancel.</p>
+  </div>
+</div>
+<h3>When the binding-energy correction matters: positrons</h3>
+<p>The electron term cannot be ignored when a positron is involved. The lecture's example is the fundamental first step of hydrogen burning:</p>
+<div class="equation">p + p → d + e⁺ + ν<sub>e</sub></div>
+<ol class="derivation">
+<li>Atomic masses: Q<sub>a</sub> = [2M(<sup>1</sup>H) − M(<sup>2</sup>H)]c² = <strong>1.44 MeV</strong></li>
+<li>Nuclear masses: <span class="src-flag" data-flag-ref="q3">Q<sub>n</sub> = (M<sub>p</sub> + M<sub>p</sub> − M<sub>d</sub>)c² = 0.93 MeV</span></li>
+<li>Here only the nuclei are counted: Z₁ + Z₂ − Z₃ = 1 + 1 − 1 = 1, so Q<sub>a</sub> = Q<sub>n</sub> + m<sub>e</sub>c² = 0.93 + 0.51 = 1.44 MeV. The electron term no longer cancels.</li>
+</ol>
+<p>The lecture adds that this reaction has <strong>never been measured in the laboratory</strong>, for reasons discussed later in the course.</p>
+<aside class="source-note clarification" id="note-q3"><span class="source-note-badge">11</span><div><strong>Clarification</strong><p>Both numbers are arithmetically right, but neither is the kinetic energy released by the reaction as written. Counting every particle, including the positron's rest mass, gives Q = (2M<sub>p</sub> − M<sub>d</sub> − m<sub>e</sub>)c² = 0.93 − 0.51 = <strong>0.42 MeV</strong>, shared by the deuteron, positron and neutrino. When the positron then annihilates with an electron in the star, a further 2m<sub>e</sub>c² = 1.02 MeV is released: 0.42 + 1.02 = 1.44 MeV, which is the atomic-mass Q-value. That is why the atomic value is the one used for the star's energy budget.</p><p class="source-note-ref">Sources: SFU Physics 390 lecture notes (p + p → ²H + e⁺ + ν liberates 0.420 MeV); proton–proton chain reviews (Q = 1.442 MeV including annihilation).</p></div></aside>
+<div class="recap"><strong>Recap.</strong> Q = (initial mass − final mass)c². Nuclear masses cannot be measured directly, so atomic masses or mass excesses are used; since Q<sub>a</sub> = Q<sub>n</sub> + ΔB<sub>e</sub>, the difference is usually negligible. For ¹⁷O(p,α)¹⁴N, Q ≈ 1.192 MeV by both methods. When a positron appears (p + p → d + e⁺ + ν), the electron masses no longer cancel and must be handled with care.</div>
+</section>
+
+<!-- ============================================================ 9. CROSS-SECTION -->
+<section class="lesson-card topic-panel" data-topic="cross-section" hidden>
+<div class="source-tag">LECTURE 09 · REACTION CROSS-SECTION · PRINTED PP. 97–100</div>
+<h2>9. The reaction cross-section</h2>
+<p>The professor calls the cross-section the most crucial quantity of a nuclear reaction: “the whole Nuclear Astrophysics course lies in understanding this concept”. It is needed to find how many reactions occur per unit volume per unit time, whether in a star or in a laboratory experiment.</p>
+<p>In a star there is no “target” and “projectile”: both nuclei move in the stellar plasma. On Earth one nucleus is accelerated (by a Van de Graaff, Pelletron, cyclotron or synchrotron accelerator) and the other is usually at rest in a target. Results must be compared in the centre-of-mass system.</p>
+<h3>Classical picture: a geometrical area</h3>
+<div class="equation">σ = π (R<sub>p</sub> + R<sub>t</sub>)²</div>
+<p>Here R<sub>p</sub> and R<sub>t</sub> are the radii of the projectile and target nuclei. σ is the area the projectile “sees”: the bigger the area, the more probable the reaction. Cross-sections are measured in <strong>barns</strong>: 1 b = 10⁻²⁴ cm² = 10⁻²⁸ m², with millibarn, microbarn and nanobarn for smaller values.</p>
+<div class="calc-widget" data-geo-widget>
+  <div class="animation-heading"><strong>Calculator: classical (geometrical) cross-section</strong><span>R = r₀A<sup>1/3</sup></span></div>
+  <p>Pick a projectile and target. Nuclear radii are estimated with R = r₀A<sup>1/3</sup>.</p>
+  <div class="calc-presets" role="group" aria-label="Reaction presets">
+    <button type="button" data-geo-preset="1,1">¹H + ¹H</button>
+    <button type="button" data-geo-preset="1,238">¹H + ²³⁸U</button>
+    <button type="button" data-geo-preset="238,238">²³⁸U + ²³⁸U</button>
+  </div>
+  <div class="calc-grid">
+    <label>Projectile A <input type="range" min="1" max="238" step="1" value="1" data-geo-ap><output data-geo-ap-out>1</output></label>
+    <label>Target A <input type="range" min="1" max="238" step="1" value="1" data-geo-at><output data-geo-at-out>1</output></label>
+    <label>r₀ (fm) <input type="range" min="1.1" max="1.5" step="0.05" value="1.3" data-geo-r0><output data-geo-r0-out>1.30</output></label>
+  </div>
+  <svg viewBox="0 0 660 150" role="img" aria-labelledby="geo-title" class="chart-svg" data-geo-svg><title id="geo-title">Two nuclei drawn to relative scale with the geometrical cross-section disc of radius R projectile plus R target.</title></svg>
+  <div class="calc-results" aria-live="polite"><div><span>R<sub>p</sub> + R<sub>t</sub></span><strong data-geo-r></strong></div><div><span>σ</span><strong data-geo-fm></strong></div><div><span>σ in barns</span><strong data-geo-b></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The lecture does not state a radius rule. R = r₀A<sup>1/3</sup> with r₀ ≈ 1.3 fm is a standard estimate, and it reproduces the lecture's 0.2 b and 2.8 b.</p>
+</div>
+<p>The lecture's classical values:</p>
+<ul>
+<li>¹H + ¹H: σ = 0.2 × 10⁻²⁴ cm² = 0.2 b</li>
+<li>¹H + ²³⁸U: σ = 2.8 × 10⁻²⁴ cm² = 2.8 b</li>
+<li>²³⁸U + ²³⁸U: σ = <span class="src-flag" data-flag-ref="x1">4.8 × 10⁻²⁴ cm²</span></li>
+</ul>
+<aside class="source-note correction" id="note-x1"><span class="source-note-badge">12</span><div><strong>Correction</strong><p>With the same radius rule that reproduces the lecture's other two values (R = 1.3A<sup>1/3</sup> fm), ²³⁸U + ²³⁸U gives R<sub>p</sub> + R<sub>t</sub> = 2 × 8.06 = 16.1 fm, so σ = π(16.1 fm)² ≈ 816 fm² ≈ <strong>8.2 b</strong>, not 4.8 b. The lecture's conclusion is unaffected: all three are of the order of barns.</p><p class="source-note-ref">Source: direct calculation (try the calculator above with the ²³⁸U + ²³⁸U preset).</p></div></aside>
+<p>All three are of the order of a barn. But a nuclear reaction is a quantum-mechanical process and cannot be treated classically.</p>
+<h3>Quantum-mechanical picture: the de Broglie wavelength</h3>
+<p>Quantum mechanically, the relevant “size” is the reduced de Broglie wavelength ƛ of the relative motion. The scale of the cross-section is</p>
+<div class="equation">σ = πƛ², &nbsp;&nbsp;&nbsp; ƛ = [(m<sub>p</sub> + m<sub>t</sub>) / m<sub>t</sub>] · ħ / (2m<sub>p</sub>E<sub>l</sub>)<sup>1/2</sup></div>
+<p class="note">The transcript writes the numerator of ƛ as <span class="src-flag" data-flag-ref="x2">h</span>.</p>
+<aside class="source-note correction" id="note-x2"><span class="source-note-badge">13</span><div><strong>Correction</strong><p>The transcript writes this formula with h. The symbol ƛ (“lambda-bar”) is the <em>reduced</em> wavelength λ/2π = ħ/p, so the numerator is ħ = h/2π. Here m<sub>p</sub> and m<sub>t</sub> are the projectile and target masses, E<sub>l</sub> is the projectile's laboratory energy, and the factor (m<sub>p</sub> + m<sub>t</sub>)/m<sub>t</sub> converts the laboratory momentum (2m<sub>p</sub>E<sub>l</sub>)<sup>1/2</sup> into the centre-of-mass momentum.</p><p class="source-note-ref">Source: definition of the reduced de Broglie wavelength ƛ = ħ/p; C. E. Rolfs &amp; W. S. Rodney, Cauldrons in the Cosmos (1988), ch. 3 (§3.2, Cross section).</p></div></aside>
+<div class="worked-example"><h4>Where the formula comes from</h4>
+<ol class="derivation">
+<li>de Broglie: ƛ = ħ/p, where p is the momentum of the relative motion, i.e. in the centre-of-mass (CM) frame.</li>
+<li>Projectile with lab kinetic energy E<sub>l</sub>: p<sub>lab</sub> = (2m<sub>p</sub>E<sub>l</sub>)<sup>1/2</sup> (non-relativistic).</li>
+<li>CM momentum: p<sub>CM</sub> = μv = [m<sub>p</sub>m<sub>t</sub>/(m<sub>p</sub> + m<sub>t</sub>)]·(p<sub>lab</sub>/m<sub>p</sub>) = [m<sub>t</sub>/(m<sub>p</sub> + m<sub>t</sub>)] p<sub>lab</sub>.</li>
+<li>So ƛ = ħ/p<sub>CM</sub> = [(m<sub>p</sub> + m<sub>t</sub>)/m<sub>t</sub>] · ħ/(2m<sub>p</sub>E<sub>l</sub>)<sup>1/2</sup>. Since ƛ ∝ E<sup>−1/2</sup>, πƛ² ∝ 1/E: the quantum “size” grows as the energy drops.</li>
+</ol>
+<p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Example: for p + p at E<sub>l</sub> = 1 MeV, ħc = 197.3 MeV fm and (2m<sub>p</sub>c²E<sub>l</sub>)<sup>1/2</sup> = (2 × 938.3 × 1)<sup>1/2</sup> = 43.3 MeV, so ƛ = 2 × 197.3/43.3 ≈ 9.1 fm and πƛ² ≈ 260 fm² ≈ 2.6 b. This is an upper scale; the actual cross-sections of charged-particle reactions at low energy are far smaller, as the next comparison shows.</p></div>
+<h3>The cross-section depends on the interaction</h3>
+<p>At the same projectile energy, about 2 MeV, the cross-section changes dramatically with the force responsible:</p>
+<div class="xs-bars" data-xs-bars>
+  <svg viewBox="0 0 660 220" role="img" aria-labelledby="xs-title" class="chart-svg"><title id="xs-title">Bar chart on a logarithmic scale of cross-sections at about 2 MeV: strong force 0.5 barn, electromagnetic 10 to the minus 6 barn, weak 10 to the minus 20 barn.</title></svg>
+</div>
+<div class="table-scroll"><table class="data-table">
+<thead><tr><th scope="col">Reaction</th><th scope="col">Interaction</th><th scope="col">σ at ~2 MeV</th></tr></thead>
+<tbody>
+<tr><td><sup>15</sup>N(p,α)<sup>12</sup>C</td><td>strong</td><td>≈ 0.5 b</td></tr>
+<tr><td><sup>3</sup>He(α,γ)<sup>7</sup>Be</td><td>electromagnetic</td><td>≈ 10⁻⁶ b (a microbarn)</td></tr>
+<tr><td>p(p,e⁺ν)d</td><td>weak</td><td>≈ 10⁻²⁰ b (not yet measured; known from theory)</td></tr>
+</tbody></table></div>
+<p>The essence: a cross-section depends not only on the projectile's energy but also on the nature of the interaction. The weak p + p cross-section is about 20 orders of magnitude below a strong-interaction one. This is why it has never been measured, even though it is the first step of hydrogen burning in the Sun.</p>
+<h3>Defining σ from what an experiment measures</h3>
+<svg viewBox="0 0 660 230" role="img" aria-labelledby="beam-title" class="beam-svg">
+  <title id="beam-title">A particle beam of cross-sectional area A strikes a target containing N t nuclei; a detector at distance r subtends solid angle d Omega and counts reaction products.</title>
+  <rect x="40" y="90" width="230" height="50" rx="6" class="beam-rect"/><text x="60" y="80" class="anim-small">beam: N<tspan baseline-shift="sub" font-size="9">b</tspan> particles in time t, area A</text>
+  <path d="M60 115 H260" class="beam-arrow"/><path d="M250 108 L262 115 L250 122" class="beam-arrow"/>
+  <rect x="280" y="60" width="18" height="110" class="target-rect"/><text x="262" y="190" class="anim-small">target: N<tspan baseline-shift="sub" font-size="9">t</tspan> nuclei in the beam</text>
+  <path d="M298 115 L520 40" class="ejectile-path"/><text x="400" y="62" class="anim-small" transform="rotate(-18 400 62)">reaction products</text>
+  <rect x="515" y="22" width="60" height="34" rx="4" class="detector-rect" transform="rotate(-18 545 39)"/><text x="590" y="36" class="anim-small">detector</text>
+  <path d="M298 115 L520 115" class="dim-line"/><text x="400" y="132" class="anim-small">r</text>
+  <text x="560" y="80" class="anim-small">dF = r² dΩ</text>
+</svg>
+<p>A beam with N<sub>b</sub> particles arriving in time t over an area A falls on a target containing N<sub>t</sub> non-overlapping nuclei within the beam. A detector at distance r has a front area dF = r²dΩ, where dΩ is the solid angle it subtends at the reaction point. If N<sub>R</sub> reactions (each giving a detectable product) occur in time t, the cross-section is defined as</p>
+<div class="equation">σ = (N<sub>R</sub>/t) / [ (N<sub>b</sub>/(tA)) · N<sub>t</sub> ]</div>
+<ol class="derivation">
+<li>Numerator: number of reactions per unit time [s⁻¹].</li>
+<li>N<sub>b</sub>/(tA): incident particles per unit area per unit time, the beam flux [cm⁻² s⁻¹].</li>
+<li>N<sub>t</sub>: number of target nuclei, a pure number.</li>
+<li>Units: s⁻¹ / (cm⁻² s⁻¹) = <strong>cm²</strong>, an area, as it must be. σ is the probability that an interaction takes place, expressed as an effective area per target nucleus.</li>
+</ol>
+<p>This one definition describes reaction probabilities both in astrophysical plasmas and in laboratory measurements.</p>
+<div class="recap"><strong>Recap.</strong> Classically σ = π(R<sub>p</sub> + R<sub>t</sub>)², of the order of barns. Quantum mechanically the scale is πƛ², which grows as 1/E. In reality σ also depends enormously on the interaction: about 0.5 b for strong, 10⁻⁶ b for electromagnetic and 10⁻²⁰ b for weak at ~2 MeV. Operationally, σ is the reaction rate divided by (beam flux × number of target nuclei).</div>
+</section>
+
+<!-- ============================================================ 10. REACTION RATE -->
+<section class="lesson-card topic-panel" data-topic="reaction-rate" hidden>
+<div class="source-tag">LECTURE 10 · REACTION RATE · PRINTED PP. 101–106</div>
+<h2>10. The reaction rate</h2>
+<p>The Q-value tells us whether energy is released and how much per reaction. For a star, the question that matters is how many reactions take place per unit volume per unit time. This is the <strong>reaction rate</strong>, a fundamental quantity of nuclear astrophysics. It depends on two things: the <strong>cross-section</strong> (the probability of the reaction) and the <strong>velocity distribution</strong> of the particles in the stellar plasma.</p>
+<h3>Step 1: all particles with the same velocity</h3>
+<p>Consider the reaction 1 + 2 → 3 + 4 in a plasma, or in the laboratory with 1 as projectile and 2 as target; 4 is often a light particle (p, α, n or γ), and in scattering 3 = 1 and 4 = 2. Start from the definition of σ and divide the number of reactions by time and by the volume V:</p>
+<ol class="derivation">
+<li>From the definition of σ: N<sub>R</sub>/t = σ N<sub>t</sub> N<sub>b</sub>/(tA).</li>
+<li>The beam particles travel at speed v, so in time t they sweep a length vt; the beam volume is V = Avt, i.e. 1/(tA) = v/V.</li>
+<li>Rate per unit volume: r<sub>12</sub> = N<sub>R</sub>/(tV) = σ (N<sub>t</sub>/V)(N<sub>b</sub>/V) v.</li>
+<li>With number densities N₁ = N<sub>t</sub>/V and N₂ = N<sub>b</sub>/V (particles per cm³):</li>
+</ol>
+<div class="equation">r<sub>12</sub> = N₁ N₂ v σ(v) &nbsp;&nbsp; [reactions cm⁻³ s⁻¹]</div>
+<h3>Step 2: a distribution of relative velocities</h3>
+<p>In thermodynamic equilibrium the velocities are not all the same. Let P(v)dv be the probability that the relative velocity of the two interacting nuclei lies between v and v + dv, normalised so that</p>
+<div class="equation">∫₀<sup>∞</sup> P(v) dv = 1</div>
+<p>Averaging vσ(v) over this distribution gives</p>
+<div class="equation">r<sub>12</sub> = N₁N₂ ∫₀<sup>∞</sup> v P(v) σ(v) dv = N₁N₂ ⟨σv⟩<sub>12</sub></div>
+<p>⟨σv⟩<sub>12</sub> is the <strong>reaction rate per particle pair</strong>. It contains all the nuclear physics, while N₁N₂ is the number density of pairs.</p>
+<h3>Step 3: identical particles</h3>
+<p>If particles 1 and 2 are identical (for example p + p), N₁ particles form N₁(N₁ − 1)/2 ≈ N₁²/2 distinct pairs for large N₁; counting N₁N₂ would count every pair twice. Both cases are written together with the Kronecker symbol δ₁₂ (1 if identical, 0 if not):</p>
+<div class="equation">r<sub>12</sub> = N₁N₂ ⟨σv⟩<sub>12</sub> / (1 + δ<sub>12</sub>)</div>
+<p>The number of reactions per unit time per unit volume decides how the abundances of the elements evolve. In practice ⟨σv⟩ is multiplied by Avogadro's number; the lecture gives the units of the reaction rate per pair as <span class="src-flag" data-flag-ref="r1">“centimetre cube per mole per second”</span>.</p>
+<aside class="source-note clarification" id="note-r1"><span class="source-note-badge">14</span><div><strong>Clarification (units)</strong><p>The lecture states the units as cm³ mol⁻¹ s⁻¹ for ⟨σv⟩ itself. Those units belong to N<sub>A</sub>⟨σv⟩. The rate per particle pair ⟨σv⟩ is a cross-section times a velocity: cm² × cm s⁻¹ = <strong>cm³ s⁻¹</strong>. Multiplying by N<sub>A</sub> (mol⁻¹) gives cm³ mol⁻¹ s⁻¹.</p><p class="source-note-ref">Source: dimensional analysis of ⟨σv⟩ = ∫ v P(v) σ(v) dv.</p></div></aside>
+<h3>Step 4: the Maxwell–Boltzmann distribution</h3>
+<p>Kinetic energy in the stellar plasma comes from thermal motion, which is why these are thermonuclear reactions. In most cases the velocities of the nuclei follow the <strong>Maxwell–Boltzmann</strong> distribution. For the relative velocity, with reduced mass m₁₂ = m₁m₂/(m₁ + m₂), temperature T and Boltzmann constant k = 8.617 × 10⁻⁵ eV K⁻¹:</p>
+<div class="equation">P(v) dv = 4πv² ( m₁₂ / 2πkT )<sup>3/2</sup> exp( −m₁₂v² / 2kT ) dv</div>
+<div class="worked-example"><h4>Derivation: from velocity to energy</h4>
+<ol class="derivation">
+<li>Relative kinetic energy: E = ½m₁₂v², so v = (2E/m₁₂)<sup>1/2</sup>, v² = 2E/m₁₂, and dE = m₁₂v dv, i.e. dv = dE/(m₁₂v).</li>
+<li>Substitute: 4πv² dv = 4π v² dE/(m₁₂v) = 4π v dE/m₁₂ = 4π (2E/m₁₂)<sup>1/2</sup> dE/m₁₂.</li>
+<li>Combine the powers of m₁₂: (m₁₂)<sup>3/2</sup> × (m₁₂)<sup>−1/2</sup> × (m₁₂)<sup>−1</sup> = (m₁₂)⁰, so the mass cancels. Combine the constants: 4π × 2<sup>1/2</sup> / (2π)<sup>3/2</sup> = 2/π<sup>1/2</sup>.</li>
+<li>Result, the energy form of the distribution:<div class="equation">P(E) dE = (2/√π) · E<sup>1/2</sup> (kT)<sup>−3/2</sup> exp(−E/kT) dE</div></li>
+<li>Most probable velocity: set d[v²e<sup>−m₁₂v²/2kT</sup>]/dv = 0 → v<sub>T</sub> = (2kT/m₁₂)<sup>1/2</sup>, which corresponds to energy ½m₁₂v<sub>T</sub>² = kT.</li>
+<li>Most probable energy: set d[E<sup>1/2</sup>e<sup>−E/kT</sup>]/dE = 0 → ½E<sup>−1/2</sup> − E<sup>1/2</sup>/kT = 0 → <strong>E<sub>T</sub> = kT/2</strong>. The two maxima differ because a change of variable reshapes the distribution.</li>
+</ol></div>
+<div class="science-animation" data-mb-widget>
+  <div class="animation-heading"><strong>Explore: the Maxwell–Boltzmann energy distribution</strong><span>P(E) ∝ E<sup>1/2</sup>e<sup>−E/kT</sup></span></div>
+  <p>Change the temperature and watch the distribution shift and spread. The peak is always at E = kT/2, and the tail extends to many times kT. That tail matters because, as later lectures show, charged-particle reactions occur mainly in it.</p>
+  <svg viewBox="0 0 660 300" role="img" aria-labelledby="mb-title" class="chart-svg" data-mb-svg><title id="mb-title">Maxwell-Boltzmann energy distribution versus energy in keV for the selected temperature, with markers at kT over 2 and at kT.</title></svg>
+  <div class="calc-grid"><label>Temperature T (10⁶ K) <input type="range" min="1" max="100" step="1" value="15" data-mb-t><output data-mb-t-out>15</output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>kT</span><strong data-mb-kt></strong></div><div><span>peak E<sub>T</sub> = kT/2</span><strong data-mb-peak></strong></div><div><span>fraction with E &gt; 10 keV</span><strong data-mb-tail></strong></div></div>
+  <div class="animation-readout" data-mb-readout></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The Sun's central temperature is about 1.5 × 10⁷ K, giving kT ≈ 1.3 keV. The energy axis rescales with temperature; the dashed curve keeps the Sun’s core for comparison. The fraction above 10 keV is calculated from the exact distribution, so you can see how steeply the high-energy tail grows with temperature.</p>
+</div>
+<h3>Step 5: the reaction rate per pair</h3>
+<p>Since P(v)dv = P(E)dE and v = (2E/m₁₂)<sup>1/2</sup>, substitute into ⟨σv⟩ = ∫ v P(v) σ(v) dv:</p>
+<ol class="derivation">
+<li>⟨σv⟩ = ∫₀<sup>∞</sup> (2E/m₁₂)<sup>1/2</sup> σ(E) · (2/√π)(kT)<sup>−3/2</sup> E<sup>1/2</sup> e<sup>−E/kT</sup> dE</li>
+<li>Collect constants: (2/m₁₂)<sup>1/2</sup> × 2/√π = (8/πm₁₂)<sup>1/2</sup>, and E<sup>1/2</sup> × E<sup>1/2</sup> = E.</li>
+</ol>
+<div class="equation">⟨σv⟩<sub>12</sub> = ( 8 / πm₁₂ )<sup>1/2</sup> (kT)<sup>−3/2</sup> ∫₀<sup>∞</sup> E σ(E) e<sup>−E/kT</sup> dE</div>
+<p>Check the dimensions: (mass)<sup>−1/2</sup> × (energy)<sup>−3/2</sup> × (energy × area × energy) = area × (energy/mass)<sup>1/2</sup> = area × velocity, i.e. cm³ s⁻¹, as required. The reaction rate thus depends on the cross-section, which is different for each reaction, folded with the thermal energy distribution. The lecture asks you to derive this yourself and to put it in N<sub>A</sub>⟨σv⟩ form; the steps above give the full path.</p>
+<p>The lecture closes with a reminder: the Q-value helps in designing experiments, but the quantity that governs stellar energy production is the number of reactions per unit volume per unit time.</p>
+<div class="recap"><strong>Recap.</strong> r₁₂ = N₁N₂⟨σv⟩/(1 + δ₁₂), with ⟨σv⟩ = (8/πm₁₂)<sup>1/2</sup>(kT)<sup>−3/2</sup>∫Eσ(E)e<sup>−E/kT</sup>dE. The Maxwell–Boltzmann energy distribution peaks at kT/2, with the velocity distribution peaking at v<sub>T</sub> = (2kT/m₁₂)<sup>1/2</sup>. Next week: charged-particle and photon-induced reactions.</div>
+</section>
+
+<!-- ============================================================ REFERENCES -->
+<section class="lesson-card topic-panel" data-topic="references" hidden>
+  <div class="source-tag">FURTHER READING · SOURCE NOTES</div>
+  <h2>References and source notes</h2>
+  <p>The labels below distinguish material mentioned in the course from additional sources used to check values and corrections on this page.</p>
+  <h3>Mentioned in the lectures</h3>
+  <ul>
+    <li><strong>★ PROFESSOR RECOMMENDS</strong> · E. M. Burbidge, G. R. Burbidge, W. A. Fowler &amp; F. Hoyle (1957). “Synthesis of the Elements in Stars.” <em>Reviews of Modern Physics</em>, 29, 547–650. <a href="https://doi.org/10.1103/RevModPhys.29.547" target="_blank" rel="noopener noreferrer">DOI: 10.1103/RevModPhys.29.547</a> (Lecture 8: “please do not forget to go through the papers of Cameron and B²FH”).</li>
+    <li><strong>★ PROFESSOR RECOMMENDS</strong> · A. G. W. Cameron (1957). “Nuclear Reactions in Stars and Nucleogenesis.” <em>Publications of the Astronomical Society of the Pacific</em>, 69, 201–222. <a href="https://doi.org/10.1086/127051" target="_blank" rel="noopener noreferrer">DOI: 10.1086/127051</a></li>
+    <li><strong>MENTIONED</strong> · Kamiokande / Kamioka Observatory, Japan (Lecture 6). <a href="https://www-sk.icrr.u-tokyo.ac.jp/en/" target="_blank" rel="noopener noreferrer">Kamioka Observatory, ICRR, University of Tokyo</a></li>
+    <li><strong>MENTIONED</strong> · ITER, International Thermonuclear Experimental Reactor (Lecture 9). <a href="https://www.iter.org/" target="_blank" rel="noopener noreferrer">iter.org</a></li>
+    <li><strong>MENTIONED</strong> · IAEA nuclear data (Lectures 9–10, “the IAEA app”). <a href="https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html" target="_blank" rel="noopener noreferrer">IAEA Live Chart of Nuclides</a></li>
+    <li><strong>SLIDE CREDITS</strong> · The H-R diagram on Lecture 7, slide 6 credits astronomy.swin.edu.au (Swinburne University, COSMOS encyclopedia). The future-of-the-Sun diagram on Lecture 8, slide 4 credits hyperphysics.phy-astr.gsu.edu.</li>
+  </ul>
+  <h3>Books</h3>
+  <ul>
+    <li><strong>C. E. Rolfs &amp; W. S. Rodney (1988).</strong> <em>Cauldrons in the Cosmos: Nuclear Astrophysics.</em> University of Chicago Press. Chapter 3 covers Q-values, cross-sections and reaction rates in the order used in Lectures 9–10.</li>
+    <li><strong>C. Iliadis (2015).</strong> <em>Nuclear Physics of Stars</em>, 2nd edition. Wiley-VCH.</li>
+  </ul>
+  <h3>Additional sources used to check this page</h3>
+  <ul>
+    <li><strong>NNDC ENSDF, <sup>56</sup>Co ε decay</strong> (Huo Junde et al., Nucl. Data Sheets 112, 1513 (2011)): T½(<sup>56</sup>Co) = 77.236 d. <a href="https://www.nndc.bnl.gov/ensnds/56/Fe/ec_decay.pdf" target="_blank" rel="noopener noreferrer">NNDC</a></li>
+    <li><strong>C. M. Baglin &amp; T. D. MacMahon</strong>, “Data Evaluation for <sup>56</sup>Co ε+β⁺ Decay”, LBNL-58005: γ rays up to 3612 keV. <a href="https://escholarship.org/uc/item/3rp6t072" target="_blank" rel="noopener noreferrer">eScholarship</a></li>
+    <li><strong>IAEA-NDS</strong>, <sup>56</sup>Co main gamma lines 846.8 keV (99.9 %) and 1238.3 keV (67 %). <a href="https://www-nds.iaea.org/medical/medical-2020-05/fed56co8.html" target="_blank" rel="noopener noreferrer">IAEA</a></li>
+    <li><strong>NNDC ENSDF, <sup>8</sup>Be adopted levels</strong>: ground-state width Γ = 5.57(25) eV. <a href="https://www.nndc.bnl.gov/ensnds/8/Be/adopted.pdf" target="_blank" rel="noopener noreferrer">NNDC</a></li>
+    <li><strong>TUNL Nuclear Data Evaluation</strong>, Energy Levels of Light Nuclei A = 12 (Hoyle state 7.654 MeV, 0⁺). <a href="https://nucldata.tunl.duke.edu/nucldata/" target="_blank" rel="noopener noreferrer">TUNL</a></li>
+    <li><strong>NobelPrize.org</strong>, The Nobel Prize in Physics 1983 (Chandrasekhar and Fowler). <a href="https://www.nobelprize.org/prizes/physics/1983/summary/" target="_blank" rel="noopener noreferrer">nobelprize.org</a> · The Nobel Prize in Physics 2015 (Kajita and McDonald, neutrino oscillations). <a href="https://www.nobelprize.org/prizes/physics/2015/summary/" target="_blank" rel="noopener noreferrer">nobelprize.org</a></li>
+    <li><strong>M. Wang et al. (2021)</strong>, “The AME 2020 atomic mass evaluation (II)”, Chinese Phys. C 45, 030003: ME(<sup>14</sup>N) = 2863.417 keV. <a href="https://doi.org/10.1088/1674-1137/abddaf" target="_blank" rel="noopener noreferrer">DOI: 10.1088/1674-1137/abddaf</a></li>
+    <li><strong>Particle Data Group</strong>, Astrophysical constants and parameters: T☉ = 5772 K (nominal), CMB T₀ = 2.7255 K, n<sub>γ</sub> = 410.7 cm⁻³. <a href="https://pdg.lbl.gov/" target="_blank" rel="noopener noreferrer">pdg.lbl.gov</a></li>
+    <li><strong>Planck Collaboration (2020)</strong>, “Planck 2018 results. VI. Cosmological parameters”, A&amp;A 641, A6: age 13.787 ± 0.020 Gyr. <a href="https://doi.org/10.1051/0004-6361/201833910" target="_blank" rel="noopener noreferrer">DOI: 10.1051/0004-6361/201833910</a></li>
+  </ul>
+  <h3>All source notes on this page</h3>
+  <ol class="source-note-index" data-source-note-index></ol>
+  <h3>Original course figures</h3>
+  <ul>
+    <li>Lecture 6, slide 3: detection of neutrinos; Kamiokande.</li>
+    <li>Lecture 6, slide 4: supernova models and the <sup>56</sup>Ni → <sup>56</sup>Co → <sup>56</sup>Fe chain.</li>
+    <li>Lecture 6, slide 5: chart of light nuclides, Salpeter's suggestion, Hoyle's prediction.</li>
+    <li>Lecture 7, slides 6–9: H-R diagram, star-type table, Stefan's-law calculations, applications.</li>
+    <li>Lecture 8, slides 3–8: M–L relation, future of the Sun, Hubble's law, the 2.7 K radiation, astrophysics summary, burning stages.</li>
+    <li>Lectures 9 and 10 have no slide images in the transcript; their equations are reconstructed from the transcript text and checked as described in the source notes.</li>
+  </ul>
+</section>
+<p class="note">Course source: Prof. Anil Kumar Gourishetty, <em>Nuclear Astrophysics</em>, NPTEL, Module 02, Lectures 06–10. See the <a href="https://nptel.ac.in/courses/115107130" target="_blank" rel="noopener noreferrer">official NPTEL course page</a>.</p>
+</div>
+</main>
+<footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>WEEK 02 · STELLAR PROPERTIES AND REACTION FUNDAMENTALS</span></footer>
+<script src="week2.js"></script>
+</body>
+</html>

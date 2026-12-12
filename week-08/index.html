@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Week 08 | Detectors, Measurement Techniques and Reaction Kinematics</title><link rel="stylesheet" href="../styles.css">
+<!-- Site icons and link previews (Task 29) -->
+<meta name="description" content="Week 8 of the NPTEL Nuclear Astrophysics course companion: Detectors, measurement techniques and the kinematics of nuclear reactions. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta name="theme-color" content="#080d18">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://nithixzh.github.io/nuclear-astrophysics-learning/week-08/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nuclear Astrophysics · NPTEL course companion">
+<meta property="og:title" content="Week 08 | Detectors, Measurement Techniques and Reaction Kinematics"><meta property="og:url" content="https://nithixzh.github.io/nuclear-astrophysics-learning/week-08/">
+<meta property="og:description" content="Week 8 of the NPTEL Nuclear Astrophysics course companion: Detectors, measurement techniques and the kinematics of nuclear reactions. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta property="og:image" content="https://nithixzh.github.io/nuclear-astrophysics-learning/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nuclear Astrophysics: an interactive companion to the NPTEL course, with lessons, assignments, a formula handbook, a glossary and a final assessment.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="week2-page week4-page week5-page week6-page week7-page week8-page"><a class="skip-link" href="#topic-content">Skip to the lesson</a>
+<header class="site-header"><a class="brand" href="../"><span class="brand-mark">✦</span> NUCLEAR ASTROPHYSICS</a><span class="header-note">WEEK 08 · NPTEL COURSE COMPANION</span><nav class="site-tools" aria-label="Search and glossary"><a class="st-link st-search" href="../search/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="st-label">Search</span></a><a class="st-link st-glossary" href="../glossary/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="st-label">Glossary</span></a></nav></header>
+
+<main class="lesson-wrap lesson-layout"><h1 class="sr-only">Week 08: Detectors, measurement techniques and the kinematics of nuclear reactions</h1><nav class="topic-nav" aria-label="Week 8 topics">
+<div class="topic-nav-heading">WEEK 08 CONTENT</div>
+<button class="topic-button active" data-topic-target="overview">Module overview</button>
+<button class="topic-button" data-topic-target="inorganic">Inorganic scintillators and photomultipliers</button>
+<button class="topic-button" data-topic-target="halides">NaI(Tl), lanthanum halides and the choice of crystal</button>
+<button class="topic-button" data-topic-target="gammaint">How γ rays interact in a detector</button>
+<button class="topic-button" data-topic-target="response">The response of a γ-ray detector</button>
+<button class="topic-button" data-topic-target="neutrondet">Detecting neutrons</button>
+<button class="topic-button" data-topic-target="resolution">Energy resolution and the Fano factor</button>
+<button class="topic-button" data-topic-target="semicond">Semiconductor detectors and the choice of detector</button>
+<button class="topic-button" data-topic-target="activation">The activation method</button>
+<button class="topic-button" data-topic-target="kinlab">Reaction kinematics in the laboratory</button>
+<button class="topic-button" data-topic-target="capture">Radiative capture: the γ-ray energy</button>
+<button class="topic-button" data-topic-target="labcm">Laboratory and centre-of-mass frames</button>
+<button class="topic-button" data-topic-target="tof">The time-of-flight method</button>
+<button class="topic-button" data-topic-target="indirect">Indirect methods and facilities</button>
+<button class="topic-button" data-topic-target="references">References and source notes</button>
+<p class="topic-nav-hint">Choose a topic. Its lesson opens here.</p>
+</nav><div class="topic-content" id="topic-content">
+
+<!-- ============================================================ OVERVIEW -->
+<section class="outcomes topic-panel" data-topic="overview">
+<div class="eyebrow">WEEK 08 · MODULE 08</div>
+<h2 class="module-title">Detectors, measurement techniques <span>and the kinematics of nuclear reactions.</span></h2>
+<p>The last module of the course completes the experimenter's toolkit. It begins with the detectors that dominate nuclear astrophysics: inorganic scintillators read out by photomultipliers, semiconductor detectors and neutron detectors, and how each responds to the radiation that reaches it. It then turns to measurement techniques: the activation method, which counts the radioactive products of a reaction after the beam is switched off, and the time-of-flight method, which measures neutron energies. In between come the kinematics of a nuclear reaction, the relations between energies and angles that every experiment relies on, in the laboratory and in the centre-of-mass frame. The module ends with the indirect methods used when a direct measurement at stellar energies is impossible, and with the laboratories where these experiments are done.</p>
+<p class="source-tag">SOURCE: PROF. ANIL KUMAR GOURISHETTY · NPTEL COURSE · MODULE 08, LECTURES 36–40 · TRANSCRIPT PRINTED PP. 356–409</p>
+<h2>By the end of this module you should be able to</h2>
+<ul>
+<li>Explain how activators make inorganic scintillators efficient, why the emission spectrum must match the photomultiplier, and compare NaI(Tl), LaBr<sub>3</sub>:Ce and other crystals.</li>
+<li>Describe the photoelectric effect, Compton scattering and pair production, calculate the Compton edge, and predict the spectrum of a small, an intermediate and a large detector, including the effects of the surrounding materials.</li>
+<li>Explain how thermal neutrons are detected through <sup>10</sup>B, <sup>6</sup>Li and <sup>3</sup>He, and calculate how the reaction products share the Q-value.</li>
+<li>Calculate the statistical energy resolution from the W-value and the Fano factor, and explain why germanium detectors have the best resolution and must be cooled.</li>
+<li>Derive and use the activation equations for build-up, decay and counting, and state the advantages and limitations of the method.</li>
+<li>Use the kinematic relations for the ejectile energy, the threshold energy, double-valued kinematics and the γ-ray energy in radiative capture, including the Doppler and recoil shifts.</li>
+<li>Transform energies and angles between the laboratory and the centre-of-mass frame.</li>
+<li>Find neutron energies by time of flight, estimate the energy resolution, and use timing to separate prompt γ rays from neutron-induced background.</li>
+<li>Explain why indirect methods are needed, name the main ones, and describe Coulomb dissociation.</li>
+</ul>
+<h2>How to use this page</h2>
+<p>As before, the professor's original wording is <span class="src-flag" data-flag-ref="example">circled like this</span> wherever the transcript or a slide needs correcting or qualifying, with a numbered source note beside it. Material added to help explanation is labelled <span class="supp-tag">SUPPLEMENTARY</span>. Worked answers to the professor's questions are behind <em>Show answer</em> buttons. Click any lecture slide to enlarge it.</p>
+<aside class="source-note correction" id="note-example"><span class="source-note-badge">Example</span><div><strong>Correction</strong><p>A note shows what the lecture says, the checked value or formula, and how it was checked. All notes are collected under <em>References and source notes</em>.</p></div></aside>
+</section>
+
+<!-- ============================================================ 1. INORGANIC SCINTILLATORS -->
+<section class="lesson-card topic-panel" data-topic="inorganic" hidden>
+<div class="source-tag">LECTURE 36 · DETECTORS II · PRINTED PP. 356–358, 361–362</div>
+<h2>1. Inorganic scintillators and photomultipliers</h2>
+<p>In an inorganic scintillator the detection medium is a crystal. Sodium iodide doped with thallium has been in use since the 1940s, and a renaissance of new crystals began in the mid-1980s and still continues.</p>
+<h3>Why activators are needed</h3>
+<p>Radiation lifts electrons from the valence band to the conduction band. In a pure crystal, their return across the band gap emits photons inefficiently, and the photons are too energetic to be in the visible range. Small amounts of an <strong>activator</strong> (an impurity added on purpose, such as thallium in NaI) create energy states <em>inside</em> the band gap. Electrons from the conduction band and holes from the valence band are captured at these <strong>luminescence centres</strong>, and the transition from the activator's excited state to its ground state emits visible light efficiently. Some crystals, such as CeBr<sub>3</sub>, need no activator because the crystal lattice itself provides suitable states.</p>
+<figure class="lecture-figure"><img src="01-inorganic-scintillators.jpg" alt="Lecture slide: band diagram of an activated inorganic scintillator, with activator excited and ground states inside the band gap; emission spectra of several scintillators compared with the spectral response of photomultiplier tubes" loading="lazy"><figcaption>Activators in the band gap, and emission spectra against photomultiplier response. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 357).</span></figcaption></figure>
+<p>Inorganic scintillators have a high density and atomic number (high γ-ray efficiency) and a better light yield than organic scintillators. On average, creating one electron–hole pair costs about three times the band-gap energy; the rest goes into non-radiative processes.</p>
+<h3>Matching the light to the photosensor</h3>
+<p>The scintillation light is turned into an electrical signal by a <strong>photosensor</strong>: a photomultiplier tube (PMT), a silicon photomultiplier or an avalanche photodiode. To use the light well, the emission spectrum of the crystal must fall where the photosensor is most sensitive. A bialkali photomultiplier is most sensitive near 400 nm, which matches NaI(Tl) (emission peak near 415–420 nm); CsI(Tl), which emits near 550 nm, is a poor match for it.</p>
+<div class="calc-widget" data-pm>
+  <div class="animation-heading"><strong>Explore: how well does the crystal match the photomultiplier?</strong><span>SCHEMATIC SPECTRA · BIALKALI PHOTOCATHODE</span></div>
+  <p>Choose a crystal. The gold curve is its emission spectrum; the blue curve is the quantum efficiency of a bialkali photocathode (right-hand scale). The last box averages the quantum efficiency over the emitted light.</p>
+  <div class="calc-presets" role="group" aria-label="Scintillator"><button type="button" data-pm-x="nai" class="active">NaI(Tl)</button><button type="button" data-pm-x="csi">CsI(Tl)</button><button type="button" data-pm-x="labr">LaBr<sub>3</sub>:Ce</button><button type="button" data-pm-x="bgo">BGO</button></div>
+  <svg viewBox="0 0 660 250" role="img" aria-label="Emission spectrum of the chosen scintillator and quantum efficiency of a bialkali photocathode against wavelength from 250 to 700 nanometres; the photocathode is most sensitive near 400 nanometres." class="chart-svg" data-pm-svg></svg>
+  <div class="calc-results" aria-live="polite"><div><span>Emission peak</span><strong data-pm-peak></strong></div><div><span>Quantum efficiency at the peak</span><strong data-pm-qe></strong></div><div><span>Averaged over the emission</span><strong data-pm-avg></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The spectra are schematic bell curves with typical peak positions and widths (manufacturers' data: NaI(Tl) 415 nm, CsI(Tl) 550 nm, LaBr<sub>3</sub>:Ce 380 nm, BGO 480 nm); the bialkali curve is a typical shape with a 27 % maximum. CsI(Tl) is usually read out with a photodiode or a photocathode that extends further into the red.</p>
+</div>
+<h3>The photomultiplier tube</h3>
+<p>Light falling on the <strong>photocathode</strong> releases electrons by the photoelectric effect; a chain of dynodes multiplies them, so that a weak light flash becomes a measurable charge pulse. The tube is an evacuated glass envelope. The amplification is linear, the photocathode should be uniform, and its <strong>quantum efficiency</strong> (photoelectrons per incident photon) is only about 20–30 %. The photocathode responds to ultraviolet, visible and near-infrared light.</p>
+<figure class="lecture-figure"><img src="05-photomultiplier.jpg" alt="Lecture slide: the photomultiplier tube converts a weak light signal to a strong electrical signal; glass envelope for vacuum; linear charge amplification; uniform photocathode; quantum efficiency 20 to 30 percent; diagram of photocathode, dynodes and anode" loading="lazy"><figcaption>The photomultiplier tube. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 361).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Why can a photocathode not convert every photon into an electron? Show answer</summary>
+  <p>Three things must happen in turn, and each can fail. The photon must be <em>absorbed</em> in the photocathode, which has to be thin (some light is reflected or passes straight through). The released electron must then <em>travel to the surface</em>, losing energy in collisions on the way. Finally it must have enough energy left to <em>escape</em> over the surface potential barrier (the work function) into the vacuum. A thicker layer absorbs more light but lets fewer electrons escape, so the best compromise gives quantum efficiencies of about 20–30 % for bialkali photocathodes.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> Activators create luminescence centres in the band gap, making the emission efficient and visible. The emission spectrum must match the photosensor (NaI(Tl) and bialkali PMTs both peak near 400–420 nm). A photomultiplier multiplies photoelectrons linearly; its quantum efficiency is about 20–30 %.</div>
+</section>
+
+<!-- ============================================================ 2. NaI AND LaBr3 -->
+<section class="lesson-card topic-panel" data-topic="halides" hidden>
+<div class="source-tag">LECTURE 36 · DETECTORS II · PRINTED PP. 358–361</div>
+<h2>2. NaI(Tl), lanthanum halides and the choice of crystal</h2>
+<h3>Sodium iodide doped with thallium</h3>
+<p>In 1948 Robert Hofstadter showed that crystalline sodium iodide grown with a small amount of thallium iodide in the melt gives an exceptionally high light output compared with organic materials. Iodine (Z = 53) provides most of the γ-ray interaction; thallium is the activator that shifts the light into the visible range. NaI(Tl) is still dominant:</p>
+<ul>
+<li><strong>low cost</strong>, and crystals can be grown in many sizes and shapes (cylinders, cones, hexagons, for example by the Bridgman method), including large volumes for high-energy γ rays;</li>
+<li>light yield about <strong>38 000 photons per MeV</strong>; decay time <strong>230 ns</strong>; energy resolution about <strong>6–7 %</strong>;</li>
+<li>but it is <strong>hygroscopic</strong> and must be sealed, for example in aluminium, so it is used for γ rays rather than charged particles, and it is not very sensitive to neutrons;</li>
+<li>its light output is noticeably <strong>non-proportional</strong> to the deposited energy at low energies (below about 100 keV).</li>
+</ul>
+<p>An energy resolution quoted without an energy always refers to the 662 keV γ ray of <sup>137</sup>Cs, because the resolution depends strongly on energy.</p>
+<figure class="lecture-figure"><img src="02-nai-tl.jpg" alt="Lecture slide: NaI(Tl), Hofstadter 1948, low cost, hygroscopic, light yield about 38000 photons per MeV, decay time 230 ns, energy resolution about 6 percent; plots of relative light yield against electron energy showing non-proportionality at low energies" loading="lazy"><figcaption>NaI(Tl) and its non-proportional light yield. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 359).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>The non-proportionality is plotted against <em>electron</em> energy. Why not against γ-ray energy? Show answer</summary>
+  <p>A γ ray does not make light directly. In each of its interactions (photoelectric effect, Compton scattering, pair production) it gives its energy, fully or partly, to electrons, and it is these electrons slowing down in the crystal that create the electron–hole pairs whose recombination emits the light. A single γ ray can produce several electrons of different energies, so the fundamental quantity is the light produced by an electron of a given energy.</p>
+</details>
+<h3>Lanthanum halides</h3>
+<p>LaBr<sub>3</sub>:Ce and LaCl<sub>3</sub>:Ce are modern alternatives: density 5.08 g cm<sup>−3</sup> (LaBr<sub>3</sub>), light yield about 60 000 photons per MeV, fast, temperature-stable and mechanically strong, with an energy resolution of 2.6–3.2 % at 662 keV, about half that of NaI(Tl). Their drawbacks are crystal size (growth is difficult beyond about 3.5 inches in diameter because of the anisotropic crystal structure) and <strong>internal radioactivity</strong>. The lecture attributes the internal background around 1.4 MeV to <span class="src-flag" data-flag-ref="a1">“contaminants like actinium”</span>.</p>
+<aside class="source-note correction" id="note-a1"><span class="source-note-badge">1</span><div><strong>Correction</strong><p>The internal background near 1.4 MeV comes from lanthanum itself, not from a contaminant. Natural lanthanum contains 0.09 % of radioactive <sup>138</sup>La (half-life about 10<sup>11</sup> years). About two-thirds of its decays are electron captures to <sup>138</sup>Ba, which emits a 1436 keV γ ray (seen near 1470 keV in the crystal, together with the barium X-rays); one-third are β<sup>−</sup> decays to <sup>138</sup>Ce, which emits a 789 keV γ ray. This activity is intrinsic and cannot be removed. The actinium contamination (<sup>227</sup>Ac and its daughters, chemically similar to lanthanum) adds α particles, which appear above about 1.6 MeV on the γ-ray energy scale.</p><p class="source-note-ref">Source: ENSDF decay data for <sup>138</sup>La (NNDC, Brookhaven National Laboratory); G. F. Knoll, Radiation Detection and Measurement, 4th ed., Wiley (2010), ch. 8.</p></div></aside>
+<figure class="lecture-figure"><img src="03-lanthanum-halides.jpg" alt="Lecture slide: lanthanum halides LaBr3:Ce and LaCl3:Ce, high density, Z, yield and energy resolution 2.6 percent; internal radioactivity is a concern; spectra of cobalt-60 measured with BaF2, NaI and LaBr3, and the internal background spectrum of LaBr3" loading="lazy"><figcaption>The two <sup>60</sup>Co lines seen with BaF<sub>2</sub>, NaI(Tl) and LaBr<sub>3</sub>, and the internal background of LaBr<sub>3</sub>. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 360).</span></figcaption></figure>
+<p>The slide compares the 1173 and 1332 keV lines of <sup>60</sup>Co measured with three crystals: LaBr<sub>3</sub> resolves them best, then NaI(Tl), then BaF<sub>2</sub>. BaF<sub>2</sub> is denser than NaI (higher efficiency) but has a poorer resolution: the choice of crystal depends on the application.</p>
+<div class="calc-widget" data-co>
+  <div class="animation-heading"><strong>Explore: resolving the two <sup>60</sup>Co lines</strong><span>SCHEMATIC SPECTRUM · TYPICAL RESOLUTIONS</span></div>
+  <p>Choose a detector. The two γ rays of <sup>60</sup>Co, 1173.2 and 1332.5 keV, are 159 keV apart; whether they appear as two separate peaks depends on the energy resolution.</p>
+  <div class="calc-presets" role="group" aria-label="Detector"><button type="button" data-co-det="baf">BaF<sub>2</sub></button><button type="button" data-co-det="nai" class="active">NaI(Tl)</button><button type="button" data-co-det="labr">LaBr<sub>3</sub>:Ce</button><button type="button" data-co-det="hpge">HPGe</button></div>
+  <svg viewBox="0 0 660 250" role="img" aria-label="Schematic gamma-ray spectrum from 1000 to 1500 keV with the two cobalt-60 peaks; with better resolution the peaks are narrower, taller and better separated." class="chart-svg" data-co-svg></svg>
+  <div class="calc-results" aria-live="polite"><div><span>FWHM at 1332 keV</span><strong data-co-fw></strong></div><div><span>FWHM at 662 keV</span><strong data-co-fw6></strong></div><div><span>Line separation</span><strong data-co-sep></strong></div><div><span>Valley between the peaks</span><strong data-co-v></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Typical resolutions at 662 keV: BaF<sub>2</sub> 11 %, NaI(Tl) 6.5 %, LaBr<sub>3</sub>:Ce 2.9 %, scaled as √E; HPGe about 1.9 keV FWHM at 1332 keV. The background (a smeared Compton edge at 1118 keV) is schematic.</p>
+</div>
+<p>There is a trade-off between cost, timing, efficiency and resolution. The resolution of every crystal is limited by the number of photoelectrons it delivers (counting statistics, Week 7); LaBr<sub>3</sub>, LaCl<sub>3</sub> and YAlO<sub>3</sub>:Ce come closest to this theoretical limit.</p>
+<figure class="lecture-figure"><img src="04-resolution-vs-light.jpg" alt="Lecture slide: energy resolution at 662 keV of many scintillators plotted against luminosity in photoelectrons per MeV, with the theoretical limit from counting statistics; LaBr3 and LaCl3 lie closest to the limit" loading="lazy"><figcaption>Energy resolution against light output: the counting-statistics limit. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 361).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> NaI(Tl): cheap, large, 38 000 photons per MeV, 230 ns, about 6–7 % at 662 keV, hygroscopic. LaBr<sub>3</sub>:Ce: about 60 000 photons per MeV and 2.6–3.2 %, but limited in size and with intrinsic <sup>138</sup>La activity. The best crystal depends on the application.</div>
+</section>
+
+<!-- ============================================================ 3. GAMMA INTERACTIONS -->
+<section class="lesson-card topic-panel" data-topic="gammaint" hidden>
+<div class="source-tag">LECTURE 36 · DETECTORS II · PRINTED PP. 362–363</div>
+<h2>3. How γ rays interact in a detector</h2>
+<p>A γ ray is detected only through the electrons it sets in motion. Three processes matter:</p>
+<ul>
+<li><strong>Photoelectric absorption</strong> dominates at low energies (up to a few hundred keV). The γ ray disappears and an electron takes essentially all its energy hν. Its probability rises steeply with the atomic number of the medium, roughly as Z<sup>4</sup>–Z<sup>5</sup> (the slide writes Z<sup>4.5</sup>), which is why high-Z materials are preferred.</li>
+<li><strong>Compton scattering</strong> is the most probable process over the intermediate range: the γ ray scatters off an electron and keeps part of its energy.</li>
+<li><strong>Pair production</strong> dominates at high energies (above 5–10 MeV): the γ ray turns into an electron–positron pair in the field of a nucleus, which needs at least 2m<sub>0</sub>c<sup>2</sup> = 1.022 MeV.</li>
+</ul>
+<figure class="lecture-figure"><img src="06-gamma-interactions.jpg" alt="Lecture slide: response of scintillation detectors for gamma rays; photoelectric absorption predominates up to several hundred keV, pair production above 5 to 10 MeV, Compton scattering in between; the photoelectric probability goes as Z to the 4.5" loading="lazy"><figcaption>The three interactions and their energy ranges. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 362).</span></figcaption></figure>
+<h3>Compton scattering</h3>
+<p>Conservation of energy and momentum gives the energy of the γ ray scattered through an angle θ, and of the recoil electron:</p>
+<div class="equation">hν′ = hν / [1 + (hν/m<sub>0</sub>c<sup>2</sup>)(1 − cos θ)], &nbsp;&nbsp; E<sub>e</sub> = hν − hν′</div>
+<p>The electron energy ranges from zero (θ = 0) to a maximum at θ = 180°, the <strong>Compton edge</strong>; in between lies the <strong>Compton continuum</strong>. For the 662 keV γ ray of <sup>137</sup>Cs the edge is at 478 keV and a back-scattered γ ray keeps 184 keV.</p>
+<figure class="lecture-figure"><img src="07-compton-scattering.jpg" alt="Lecture slide: photoelectric absorption gives a single peak at h nu; Compton scattering geometry and the Compton continuum ending at the Compton edge, with formulas for the scattered photon energy and the electron energy" loading="lazy"><figcaption>Photoelectric peak, Compton continuum and Compton edge. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 362).</span></figcaption></figure>
+<div class="calc-widget" data-cmp>
+  <div class="animation-heading"><strong>Calculator: Compton scattering</strong><span>hν′ = hν / [1 + (hν/m₀c²)(1 − cos θ)]</span></div>
+  <p>Choose the γ-ray energy and the scattering angle. The grey curves are reference energies from 100 keV to 10 MeV. Notice that at large angles every high-energy γ ray keeps only about 200–250 keV.</p>
+  <svg viewBox="0 0 660 270" role="img" aria-label="Energy of the Compton-scattered gamma ray against scattering angle on a logarithmic scale for several incident energies; at large angles all curves approach about 250 keV." class="chart-svg" data-cmp-svg></svg>
+  <div class="calc-grid">
+    <label><span>γ-ray energy hν</span> <input type="range" min="-1" max="1" step="0.001" value="-0.1791" data-cmp-e><output data-cmp-e-out></output></label>
+    <label><span>Scattering angle θ</span> <input type="range" min="0" max="180" step="1" value="90" data-cmp-t><output data-cmp-t-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>Scattered γ ray hν′</span><strong data-cmp-es></strong></div><div><span>Electron energy</span><strong data-cmp-ee></strong></div><div><span>Compton edge (θ = 180°)</span><strong data-cmp-edge></strong></div><div><span>Back-scattered γ ray</span><strong data-cmp-back></strong></div></div>
+  <p class="note">For hν ≫ m<sub>0</sub>c<sup>2</sup> the back-scattered energy tends to m<sub>0</sub>c<sup>2</sup>/2 = 256 keV: this is the origin of the back-scatter peak (lesson 4).</p>
+</div>
+<h3>Pair production</h3>
+<p>The electron and positron share hν − 2m<sub>0</sub>c<sup>2</sup> as kinetic energy. The positron soon annihilates with an electron into two 511 keV photons, which may or may not escape from the detector. If both escape, the energy deposited is hν − 2m<sub>0</sub>c<sup>2</sup>: the <strong>double-escape peak</strong>.</p>
+<figure class="lecture-figure"><img src="08-pair-production.jpg" alt="Lecture slide: pair production, the electron and positron energies add up to h nu minus 2 m0 c squared, giving a peak 2 m0 c squared below the full energy" loading="lazy"><figcaption>Pair production and the double-escape peak. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 363).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Photoelectric absorption (low E, ∝ Z<sup>4–5</sup>), Compton scattering (intermediate E) and pair production (above about 5–10 MeV) all hand the γ-ray energy to electrons. The Compton continuum ends at the Compton edge; pair production gives escape peaks 511 and 1022 keV below the full energy.</div>
+</section>
+
+<!-- ============================================================ 4. DETECTOR RESPONSE -->
+<section class="lesson-card topic-panel" data-topic="response" hidden>
+<div class="source-tag">LECTURE 36 · DETECTORS II · PRINTED PP. 363–367</div>
+<h2>4. The response of a γ-ray detector</h2>
+<p>The spectrum a detector records for mono-energetic γ rays depends on its size, because the secondary photons (Compton-scattered γ rays and annihilation photons) may or may not escape. Energy resolution is ignored here to keep the shapes clear.</p>
+<ul>
+<li><strong>Small detector</strong> (1 or 2 inch), small compared with the mean free path of the secondary γ rays: every secondary photon escapes. A photoelectric peak at hν, a Compton continuum (single Compton scatter, then escape) and, for hν ≫ 2m<sub>0</sub>c<sup>2</sup>, a <strong>double-escape peak</strong> at hν − 2m<sub>0</sub>c<sup>2</sup>.</li>
+<li><strong>Intermediate detector</strong>: some secondary photons are absorbed. A <strong>single-escape peak</strong> at hν − m<sub>0</sub>c<sup>2</sup> appears (one 511 keV photon absorbed, one escaped), and <strong>multiple Compton events</strong> fill the region between the Compton edge and the full energy. A γ ray that loses all its energy “in instalments” (several Compton scatters ending in absorption) also lands at hν.</li>
+<li><strong>Large detector</strong>: nothing escapes, so every γ ray deposits its full energy: only one peak.</li>
+</ul>
+<p>Because the peak at hν also contains multiple-Compton and pair events, it is better called the <strong>full-energy peak</strong> than the photopeak.</p>
+<figure class="lecture-figure"><img src="09-small-detector.jpg" alt="Lecture slide: predicted response function of a small detector, with photoelectric absorption, single Compton scattering with escaping scattered gamma ray, and pair production with both annihilation photons escaping; spectrum with Compton continuum, double escape peak and photopeak" loading="lazy"><figcaption>Small detector. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 364).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="10-intermediate-detector.jpg" alt="Lecture slide: intermediate size detector, with multiple Compton scattering and single escaping annihilation photon; spectrum with double escape, single escape and full energy peaks and multiple Compton events" loading="lazy"><figcaption>Intermediate detector. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 365).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="11-large-detector.jpg" alt="Lecture slide: large size detector with no escape from the active volume; the spectrum has only the full-energy peak" loading="lazy"><figcaption>Large detector: only the full-energy peak. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 366).</span></figcaption></figure>
+<div class="science-animation" data-resp>
+  <div class="animation-heading"><strong>Animation: building up a spectrum, one γ ray at a time</strong><span>SIMPLIFIED MONTE CARLO · 6.13 MeV IN NaI</span></div>
+  <p>Choose a crystal size. Press <strong>One γ ray</strong> to follow a single 6.13 MeV γ ray (the line of <sup>16</sup>O) through the crystal: its interactions are numbered in the order they happen (yellow: Compton scattering or photoelectric absorption; pink: pair production), arrows show where each photon goes, and the line below the picture tells its story. Press <strong>Play</strong> to send in many γ rays: the first few go slowly, then the histogram of deposited energy builds up quickly. Earlier histories remain as faint traces.</p>
+  <div class="calc-presets" role="group" aria-label="Crystal size"><button type="button" data-resp-size="small">Small</button><button type="button" data-resp-size="inter" class="active">Intermediate</button><button type="button" data-resp-size="large">Large</button></div>
+  <svg viewBox="0 0 660 312" role="img" aria-label="Left: a crystal with the path of the latest gamma ray, its interactions numbered in order and arrows showing where each photon goes, with a legend. Right: a histogram of deposited energy from 0 to 6.5 MeV with colour-coded marks at the full-energy peak, the Compton edge, the single-escape and the double-escape peak." class="chart-svg" data-resp-svg></svg>
+  <p class="resp-last" data-resp-last aria-live="polite"></p>
+  <div class="animation-controls"><button type="button" data-resp-one>One γ ray</button><button type="button" data-resp-play>Play</button><button type="button" data-resp-add>Add 2000 γ rays</button><button type="button" data-resp-reset>Reset</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>γ rays so far</span><strong data-resp-n></strong></div><div><span>Full-energy peak</span><strong data-resp-fe></strong></div><div><span>Single-escape peak</span><strong data-resp-se></strong></div><div><span>Double-escape peak</span><strong data-resp-de></strong></div></div>
+  <div class="animation-readout" data-resp-readout></div>
+  <p class="note anim-caveat"><strong>Please note:</strong> this is a simplified illustration, not a detector simulation. Only γ rays that interact are followed; the cross-sections are approximate values for NaI; the escape of a secondary photon is a fixed probability for each size (90 %, 45 %, 0 %) instead of being tracked through a real geometry; electrons are assumed to deposit all their energy; and the energy resolution is ignored. For the full treatment, see G. F. Knoll, <em>Radiation Detection and Measurement</em>, 4th ed., chapter 10, or C. Iliadis, <em>Nuclear Physics of Stars</em> (2nd ed., Wiley-VCH, 2015), chapter 4.</p>
+</div>
+<details class="physics-note show-answer"><summary>Why does a small detector show a double-escape peak but hardly any single-escape peak? Show answer</summary>
+  <p>In a small detector, a 511 keV annihilation photon almost always escapes. Both photons escaping (double escape) is then the most likely outcome, and one escaping while the other is absorbed (single escape) is rare. As the detector grows, the absorption of one photon becomes common and the single-escape peak grows; in a very large detector both are absorbed and the event joins the full-energy peak.</p>
+</details>
+<h3>Effects of the surrounding materials</h3>
+<p>γ rays from the source also strike the shielding, the source holder and other nearby material. Three extra features can appear in the spectrum:</p>
+<ul>
+<li>a <strong>characteristic X-ray peak</strong>, from photoelectric absorption in the shielding (for example lead X-rays near 75 keV);</li>
+<li>a <strong>back-scatter peak</strong>, from γ rays Compton-scattered through large angles in the surroundings; since the scattered energy is almost independent of angle at large angles, they pile up at about 200–250 keV;</li>
+<li>a <strong>511 keV annihilation peak</strong>, from pair production in the surroundings.</li>
+</ul>
+<figure class="lecture-figure"><img src="12-surrounding-materials.jpg" alt="Lecture slide: effects of surrounding materials, back-scattered gamma rays; diagram of source, detector and shielding with characteristic X-rays, back-scatter and annihilation photons; spectrum with X-ray, back-scatter and annihilation peaks; plot of scattered photon energy against scattering angle" loading="lazy"><figcaption>X-ray, back-scatter and annihilation peaks from the surroundings. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 366).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Small detectors: Compton continuum and double-escape peak. Intermediate: single and double escape, multiple Compton events. Large: only the full-energy peak. Surroundings add X-ray, back-scatter (about 200–250 keV) and 511 keV peaks.</div>
+</section>
+
+<!-- ============================================================ 5. NEUTRON DETECTION -->
+<section class="lesson-card topic-panel" data-topic="neutrondet" hidden>
+<div class="source-tag">LECTURE 36 · DETECTORS II · PRINTED PP. 366–368</div>
+<h2>5. Detecting neutrons</h2>
+<p>Neutrons have mass but no charge. They interact with matter in two ways: <strong>scattering</strong> (elastic or inelastic) and <strong>absorption</strong>, which can lead to fission or to the emission of neutrons, charged particles or γ rays. A neutron detector therefore always works indirectly: it detects the charged particles that a neutron sets free.</p>
+<ul>
+<li>Detectors for <strong>thermal neutrons</strong> use nuclei with very large absorption cross-sections that emit charged particles with a large Q-value.</li>
+<li>Materials that are good for slow neutrons are usually poor for fast ones, because the cross-sections fall steeply with energy.</li>
+</ul>
+<p>The standard reactions for thermal neutrons:</p>
+<div class="equation">n + <sup>10</sup>B → <sup>7</sup>Li + α &nbsp;(Q = 2.792 MeV, ground state, 6 %; 2.310 MeV, first excited state, 94 %)</div>
+<div class="equation">n + <sup>6</sup>Li → <sup>3</sup>H + α &nbsp;(Q = 4.78 MeV) &nbsp;&nbsp; n + <sup>3</sup>He → <sup>3</sup>H + p &nbsp;(Q = 0.764 MeV)</div>
+<p>Gadolinium is also used. The lecture adds that <sup>3</sup>He detects thermal neutrons through <span class="src-flag" data-flag-ref="b1">“recoil protons”</span>.</p>
+<aside class="source-note correction" id="note-b1"><span class="source-note-badge">2</span><div><strong>Correction</strong><p>In <sup>3</sup>He(n,p)<sup>3</sup>H the proton is a reaction product, not a recoil. The neutron is absorbed, and the proton and the triton share the 0.764 MeV Q-value: 0.573 MeV for the proton and 0.191 MeV for the triton (calculator below). Recoil protons, knocked on by elastic scattering, are how <em>fast</em> neutrons are detected in hydrogen-rich materials.</p><p class="source-note-ref">Source: G. F. Knoll, Radiation Detection and Measurement, 4th ed., Wiley (2010), ch. 14; kinematics as in lesson 9.</p></div></aside>
+<p>For fast neutrons, the lecture says that <span class="src-flag" data-flag-ref="b2">“the widely used component is chlorine which has very good absorption cross section for the fast neutrons”</span>.</p>
+<aside class="source-note clarification" id="note-b2"><span class="source-note-badge">3</span><div><strong>Clarification</strong><p>No nucleus has a large absorption cross-section for fast neutrons: absorption cross-sections fall steeply with energy (roughly as 1/v at low energies). Fast neutrons are usually detected by <strong>elastic scattering on hydrogen</strong>, through the recoil protons in organic scintillators or in hydrogen and <sup>4</sup>He proportional counters, or after moderation. <sup>35</sup>Cl(n,p)<sup>35</sup>S is used in chlorine-containing scintillators (for example Cs<sub>2</sub>LiYCl<sub>6</sub>:Ce) for fast-neutron spectroscopy, but its cross-section is small.</p><p class="source-note-ref">Source: G. F. Knoll, Radiation Detection and Measurement, 4th ed., Wiley (2010), ch. 15 (fast-neutron detection and spectroscopy).</p></div></aside>
+<figure class="lecture-figure"><img src="13-neutron-response.jpg" alt="Lecture slide: response to neutrons; target nucleus plus neutron gives recoil nucleus, proton, alpha particle or fission fragments; boron-10 plus neutron gives lithium-7 plus alpha with Q-values 2.792 MeV to the ground state and 2.310 MeV to the excited state; lithium-6 Q-value 4.78 MeV; helium-3 Q-value 0.764 MeV; pulse-height spectrum" loading="lazy"><figcaption>Neutron detection reactions and the pulse-height spectrum of a <sup>10</sup>B detector. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 368).</span></figcaption></figure>
+<div class="science-animation" data-nd>
+  <div class="animation-heading"><strong>Animation: how a thermal neutron is detected</strong><span>MOMENTUM CONSERVATION · SPEEDS TO SCALE</span></div>
+  <p>Choose a detector nucleus and press Play or step through. The neutron is captured, and the two charged products fly apart back to back; the distances they travel in the picture are proportional to their speeds.</p>
+  <div class="calc-presets" role="group" aria-label="Detector nucleus"><button type="button" data-nd-r="b10" class="active"><sup>10</sup>B</button><button type="button" data-nd-r="li6"><sup>6</sup>Li</button><button type="button" data-nd-r="he3"><sup>3</sup>He</button></div>
+  <svg viewBox="0 0 660 260" role="img" aria-label="A neutron approaches a nucleus, is captured to form an excited compound nucleus, which breaks into two charged particles flying apart in opposite directions; the lighter particle travels farther." class="chart-svg" data-nd-svg></svg>
+  <div class="animation-controls"><button type="button" data-nd-play>Play</button><button type="button" data-nd-prev>◀ Back</button><button type="button" data-nd-next>Next ▶</button><button type="button" data-nd-reset>Reset</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>Q-value</span><strong data-nd-q></strong></div><div><span>Product 1</span><strong data-nd-e1></strong></div><div><span>Product 2</span><strong data-nd-e2></strong></div><div><span>Speed ratio v₁/v₂</span><strong data-nd-v></strong></div></div>
+  <div class="animation-readout" data-nd-readout></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> A thermal neutron brings almost no momentum, so the products have equal and opposite momenta and E<sub>1</sub>/E<sub>2</sub> = m<sub>2</sub>/m<sub>1</sub>: E<sub>1</sub> = Q m<sub>2</sub>/(m<sub>1</sub> + m<sub>2</sub>). This is the exothermic, E<sub>x</sub> ≈ 0 case of the kinematics in lesson 9. For <sup>10</sup>B (excited branch) the α particle gets 1.47 MeV and <sup>7</sup>Li 0.84 MeV; the 478 keV γ ray usually escapes. Masses from the 2020 Atomic Mass Evaluation.</p>
+</div>
+<div class="recap"><strong>Recap.</strong> Neutrons are detected through the charged particles they release. Thermal neutrons: <sup>10</sup>B(n,α) (Q = 2.31 and 2.79 MeV), <sup>6</sup>Li(n,α) (4.78 MeV), <sup>3</sup>He(n,p) (0.764 MeV), Gd. The products share Q in inverse proportion to their masses. Fast neutrons: mostly recoil protons from elastic scattering on hydrogen.</div>
+</section>
+
+<!-- ============================================================ 6. RESOLUTION AND FANO -->
+<section class="lesson-card topic-panel" data-topic="resolution" hidden>
+<div class="source-tag">LECTURE 36 · DETECTORS II · PRINTED P. 369</div>
+<h2>6. Energy resolution and the Fano factor</h2>
+<p>A particle that deposits energy E creates on average n = E/W charge carriers, where W is the mean energy per electron–ion pair (gas) or electron–hole pair (semiconductor). The energy-loss processes are random, so n fluctuates from event to event. Since n is large, the fluctuation is Gaussian. If it were Poissonian, the standard deviation would be √n and the full width at half maximum 2.35√n, so</p>
+<div class="equation">ΔE/E = Δn/n = 2.35/√n = 2.35 (W/E)<sup>1/2</sup></div>
+<p>Fano showed that the observed fluctuations are <em>smaller</em> than this, because the events are not independent: the total energy is fixed. The <strong>Fano factor</strong> F ≤ 1 corrects for this:</p>
+<div class="equation">FWHM: &nbsp; ΔE/E = 2.35 (F W/E)<sup>1/2</sup></div>
+<p>The lecture gives <span class="src-flag" data-flag-ref="c1">“0.4 for the gas” (“for argon”)</span> and 0.1 for semiconductors.</p>
+<aside class="source-note clarification" id="note-c1"><span class="source-note-badge">4</span><div><strong>Clarification</strong><p>F ≤ 0.4 is an old upper estimate for gases. Measured Fano factors of common counting gases lie between about 0.05 and 0.2 (argon about 0.2). For silicon and germanium F is about 0.1. Scintillators are different: their resolution is set by the number of photoelectrons, which follows Poisson statistics (effectively F = 1), plus other effects.</p><p class="source-note-ref">Source: G. F. Knoll, Radiation Detection and Measurement, 4th ed., Wiley (2010), ch. 6 (gases) and ch. 11 (semiconductors).</p></div></aside>
+<figure class="lecture-figure"><img src="14-resolution-fano.jpg" alt="Lecture slide: resolution; n equals E over W; fluctuations due to random energy losses; FWHM equals 2.35 square root of n; fractional energy resolution 2.35 square root of F W over E; F up to 0.4 for gases and 0.1 for semiconductors; silicon band gap 1.1 eV, room temperature; germanium needs cooling" loading="lazy"><figcaption>Statistical resolution and the Fano factor. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 369).</span></figcaption></figure>
+<div class="calc-widget" data-fano>
+  <div class="animation-heading"><strong>Calculator: the statistical limit of energy resolution</strong><span>FWHM = 2.35 (F W E)<sup>1/2</sup></span></div>
+  <p>Choose a detector medium, the deposited energy and, if you like, a different Fano factor. The chart compares all four media; the chosen one is highlighted.</p>
+  <div class="calc-presets" role="group" aria-label="Detector medium"><button type="button" data-fano-d="gas">Argon gas</button><button type="button" data-fano-d="si">Silicon</button><button type="button" data-fano-d="ge" class="active">Germanium</button><button type="button" data-fano-d="nai">NaI(Tl)</button></div>
+  <svg viewBox="0 0 660 260" role="img" aria-label="Statistical full width at half maximum against deposited energy from 10 keV to 10 MeV on logarithmic axes for argon gas, silicon, germanium and NaI(Tl); germanium gives the smallest width, NaI the largest." class="chart-svg" data-fano-svg></svg>
+  <div class="calc-grid">
+    <label><span>Energy deposited</span> <input type="range" min="1" max="4" step="0.01" value="3.1245" data-fano-e><output data-fano-e-out></output></label>
+    <label><span>Fano factor F</span> <input type="range" min="0.05" max="1" step="0.01" value="0.1" data-fano-f><output data-fano-f-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>Charge carriers n = E/W</span><strong data-fano-n></strong></div><div><span>FWHM</span><strong data-fano-fw></strong></div><div><span>FWHM / E</span><strong data-fano-rel></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> W: argon 26.3 eV, silicon 3.62 eV, germanium (77 K) 2.96 eV. For NaI(Tl) the carriers are photoelectrons: 38 photons per keV × 60 % light collection × 20 % quantum efficiency, so W = 219 eV per photoelectron, F = 1. Real detectors also have electronic noise and incomplete charge collection: an HPGe detector gives about 1.8 keV at 1332 keV (statistics alone: 1.5 keV), and a silicon detector about 11 keV for 5 MeV α particles (statistics alone: 3.5 keV).</p>
+</div>
+<div class="recap"><strong>Recap.</strong> ΔE/E = 2.35 (FW/E)<sup>1/2</sup>. A small W (about 3 eV in semiconductors against about 30 eV in gases) and a small Fano factor (about 0.1) give semiconductors the best resolution.</div>
+</section>
+
+<!-- ============================================================ 7. SEMICONDUCTORS -->
+<section class="lesson-card topic-panel" data-topic="semicond" hidden>
+<div class="source-tag">LECTURES 36–37 · SEMICONDUCTOR DETECTORS · PRINTED PP. 369–373</div>
+<h2>7. Semiconductor detectors and the choice of detector</h2>
+<p>Semiconductor detectors (silicon or germanium) have a much higher density than gas, so charged particles have short ranges: thin detectors suffice, and a small target chamber can hold them close to the target in vacuum. Their main properties:</p>
+<ul>
+<li><strong>No entrance window</strong> is needed, unlike a gas detector, so there is no straggling in a window.</li>
+<li><strong>Small W</strong> (about 3 eV, ten times less than in a gas) and a small Fano factor: <strong>excellent energy resolution</strong>, about 11 keV for 5 MeV α particles.</li>
+<li><strong>Good time resolution</strong> (nanoseconds) and short <strong>dead time</strong> (the time after an event during which the detector cannot register another), so they suit coincidence experiments.</li>
+<li>They do not detect neutrons, but neutrons <strong>damage</strong> the crystal by creating lattice defects: keep neutron sources away.</li>
+<li>Silicon (band gap 1.1 eV) works at room temperature; thicknesses range from microns to several millimetres. Germanium (band gap 0.66 eV) must be <strong>cooled with liquid nitrogen</strong>: Ge(Li) detectors in the past, high-purity germanium (HPGe) today, whose energy resolution for γ rays is unmatched.</li>
+</ul>
+<figure class="lecture-figure"><img src="15-semiconductor-detectors.jpg" alt="Lecture slide: semiconductor detectors, silicon or germanium; high density, better stopping power, small target chamber; no entrance window; small W and F give excellent resolution, 11 keV for 5 MeV alpha; good time resolution and short dead time for coincidence experiments; insensitive to neutrons but neutron damage is a concern; Ge(Li) and HPGe" loading="lazy"><figcaption>Semiconductor detectors. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 36 (printed p. 370).</span></figcaption></figure>
+<div class="calc-widget" data-ni>
+  <div class="animation-heading"><strong>Explore: why germanium must be cooled</strong><span>n<sub>i</sub> ∝ T<sup>3/2</sup> e<sup>−E<sub>g</sub>/2kT</sup></span></div>
+  <p>Move the temperature. The curves show the density of thermally created electron–hole pairs in pure silicon and germanium. These carriers produce a leakage current whose noise would swamp the signal.</p>
+  <svg viewBox="0 0 660 260" role="img" aria-label="Intrinsic carrier density on a logarithmic scale against temperature from 50 to 320 kelvin for germanium and silicon; germanium has far more carriers at room temperature, and cooling to 77 kelvin reduces them by about 17 orders of magnitude." class="chart-svg" data-ni-svg></svg>
+  <div class="calc-grid"><label><span>Temperature</span> <input type="range" min="50" max="320" step="1" value="300" data-ni-t><output data-ni-t-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Germanium, n<sub>i</sub></span><strong data-ni-ge></strong></div><div><span>Silicon, n<sub>i</sub></span><strong data-ni-si></strong></div><div><span>Germanium compared with 77 K</span><strong data-ni-r></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Normalised to n<sub>i</sub>(300 K) = 2.4 × 10<sup>13</sup> cm<sup>−3</sup> for Ge and 1.5 × 10<sup>10</sup> cm<sup>−3</sup> for Si (Knoll, ch. 11); the slow change of the band gap with temperature is ignored. The smaller gap of germanium gives it about 1600 times more carriers than silicon at room temperature.</p>
+</div>
+<details class="physics-note show-answer"><summary>Why must a germanium detector be cooled, but not a silicon detector? Show answer</summary>
+  <p>The number of electrons thermally excited across the band gap grows as e<sup>−E<sub>g</sub>/2kT</sup>. With E<sub>g</sub> = 0.66 eV, germanium at room temperature has so many such carriers that the leakage current and its noise would hide the small signal of a γ ray. Cooling to 77 K with liquid nitrogen reduces them to a negligible level. Silicon, with E<sub>g</sub> = 1.1 eV, has about a thousand times fewer and can be used at room temperature (although cooling still lowers its noise).</p>
+</details>
+<h3>Which detector for which radiation?</h3>
+<div class="table-scroll"><table class="data-table compare-table"><caption>Detectors widely used in nuclear astrophysics (Lectures 36–37)</caption><thead><tr><th scope="col">Detector</th><th scope="col">Best for</th><th scope="col">Strengths</th><th scope="col">Weaknesses</th></tr></thead><tbody>
+<tr><td>Ionization chamber (gas)</td><td>Charged particles</td><td>Can be made very large: large solid angle; 100 % efficiency for charged particles; position information with several anode wires (multi-wire chambers)</td><td>Large W and dead time; poorer resolution than semiconductors</td></tr>
+<tr><td>Silicon detector</td><td>Charged particles</td><td>100 % efficiency for charged particles; small W and F: excellent resolution; fast</td><td>Cannot be made very large (smaller acceptance); damaged by neutrons</td></tr>
+<tr><td>Scintillator (NaI(Tl), LaBr<sub>3</sub>:Ce, CeBr<sub>3</sub>)</td><td>γ rays</td><td>High density and light yield: high efficiency; large volumes</td><td>Moderate resolution; internal activity (LaBr<sub>3</sub>)</td></tr>
+<tr><td>HPGe</td><td>γ rays</td><td>Best energy resolution of all</td><td>Lower efficiency; must be cooled with liquid nitrogen; neutron damage</td></tr>
+</tbody></table></div>
+<div class="recap"><strong>Recap.</strong> Semiconductor detectors: dense, windowless, W ≈ 3 eV, F ≈ 0.1, excellent resolution and timing, damaged by neutrons; germanium must be cooled. Charged particles: ionization chambers or silicon. γ rays: scintillators for efficiency, HPGe for resolution.</div>
+</section>
+
+<!-- ============================================================ 8. ACTIVATION -->
+<section class="lesson-card topic-panel" data-topic="activation" hidden>
+<div class="source-tag">LECTURES 37–38 · ACTIVITY METHOD · PRINTED PP. 373–383</div>
+<h2>8. The activation method</h2>
+<p>When a reaction forms a compound nucleus that decays to its ground state through a <strong>complicated γ-ray cascade</strong>, measuring the cross-section by detecting the prompt γ rays needs many detectors (or one very large detector), careful corrections for angular correlations, and a fight against beam-induced background. The <strong>activation method</strong> (also called the activity method) avoids all of this, provided the product nucleus is <strong>radioactive</strong> with a half-life longer than a few seconds. It is mainly used for neutron-capture reactions, which build the elements beyond iron, but it works for charged-particle reactions too.</p>
+<h3>Two steps</h3>
+<ol>
+<li><strong>Irradiate</strong> the target with the beam. No detector is needed near the target.</li>
+<li><strong>Count</strong>: switch the beam off, carry the activated target to a low-background detector (HPGe when several close γ lines are emitted, a scintillator when there are one or two well-separated lines) and measure its residual activity.</li>
+</ol>
+<p>The lecture's example is <sup>14</sup>N(α,γ)<sup>18</sup>F. <sup>18</sup>F decays by positron emission with a half-life of 110 minutes, so the activated target emits 511 keV annihilation photons, which the detector counts. The lecture concludes that the technique is <span class="src-flag" data-flag-ref="d1">“valid only when the residual nucleus is decaying through positron otherwise it is not possible”</span>.</p>
+<aside class="source-note correction" id="note-d1"><span class="source-note-badge">5</span><div><strong>Correction</strong><p>Any radioactive product can be used, provided its decay emits radiation that can be counted. Positron emitters such as <sup>18</sup>F are convenient because every decay gives two 511 keV photons, but most neutron-capture products are β<sup>−</sup> emitters, counted through their γ rays. The standard example is <sup>197</sup>Au(n,γ)<sup>198</sup>Au: <sup>198</sup>Au (half-life 2.69 d) β<sup>−</sup>-decays and emits a 411.8 keV γ ray in 95.6 % of decays. It is the reference reaction for stellar neutron-capture measurements by activation (Week 7, lesson 4).</p><p class="source-note-ref">Source: ENSDF decay data for <sup>198</sup>Au and <sup>18</sup>F (NNDC); W. Ratynski and F. Käppeler, Phys. Rev. C 37, 595 (1988); C. Iliadis, Nuclear Physics of Stars, 2nd ed., Wiley-VCH (2015), ch. 4.</p></div></aside>
+<h3>The equations</h3>
+<p>During irradiation the number N<sub>Y</sub> of product nuclei changes as production minus decay:</p>
+<div class="equation">dN<sub>Y</sub>/dt = σ N<sub>X</sub> φ − λ N<sub>Y</sub></div>
+<p>where σ is the cross-section, N<sub>X</sub> the number of target nuclei, φ the beam flux (particles per unit area per unit time) and λ = ln 2 / T<sub>1/2</sub> the decay constant of Y. Two assumptions: the target is <strong>thin</strong> (the beam energy, and so σ, is constant through it) and it does <strong>not degrade</strong> (N<sub>X</sub> constant). Starting from N<sub>Y</sub>(0) = 0:</p>
+<div class="equation">N<sub>Y</sub>(t) = (σ N<sub>X</sub> φ/λ)(1 − e<sup>−λt</sup>)</div>
+<ul>
+<li>For λt ≪ 1, N<sub>Y</sub> ≈ σN<sub>X</sub>φ t grows linearly.</li>
+<li>For λt ≫ 1, N<sub>Y</sub> approaches the <strong>saturation</strong> value N<sub>Y</sub><sup>s</sup> = σN<sub>X</sub>φ/λ, at which production equals decay. After 6 half-lives it has reached 1 − 2<sup>−6</sup> = 98.4 %; irradiating longer gains almost nothing.</li>
+</ul>
+<p>The beam is stopped at t<sub>0</sub>; afterwards N<sub>Y</sub>(t) = N<sub>Y</sub>(t<sub>0</sub>) e<sup>−λ(t − t<sub>0</sub>)</sup>. Counting from t<sub>1</sub> to t<sub>2</sub> records a number of decays</p>
+<div class="equation">D(t<sub>1</sub>, t<sub>2</sub>) = ∫<sub>t<sub>1</sub></sub><sup>t<sub>2</sub></sup> λ N<sub>Y</sub>(t) dt = (σ N<sub>X</sub> φ/λ)(1 − e<sup>−λt<sub>0</sub></sup>)(e<sup>−λ(t<sub>1</sub> − t<sub>0</sub>)</sup> − e<sup>−λ(t<sub>2</sub> − t<sub>0</sub>)</sup>)</div>
+<p>(The slide writes the same result as (σN<sub>X</sub>φ/λ)(e<sup>λt<sub>0</sub></sup> − 1)(e<sup>−λt<sub>1</sub></sup> − e<sup>−λt<sub>2</sub></sup>).) Everything except σ is known or measured: N<sub>X</sub> from the target, φ from the beam, λ from the half-life, and t<sub>0</sub>, t<sub>1</sub>, t<sub>2</sub> are chosen. So measuring D gives σ. In practice D is obtained from the counts in a γ-ray peak divided by the detection efficiency and by the number of those γ rays per decay.</p>
+<figure class="lecture-figure"><img src="16-activation-method.jpg" alt="Lecture slide: activity method with nitrogen-14 alpha gamma fluorine-18, half-life 110 minutes; the differential equation for production and decay, its solution, the saturation value after about 6 half-lives, and the number of decays counted between t1 and t2; plot of N over N saturation against time with irradiation and counting periods" loading="lazy"><figcaption>The activation equations. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 37 (printed p. 377).</span></figcaption></figure>
+<div class="science-animation" data-act>
+  <div class="animation-heading"><strong>Animation: irradiate, wait, count</strong><span>N(t)/N<sub>sat</sub> = 1 − e<sup>−λt</sup>, THEN e<sup>−λ(t − t₀)</sup></span></div>
+  <p>Choose a product nucleus and the irradiation, waiting and counting times (in half-lives). Press Play to follow the number of radioactive nuclei; the shaded area is proportional to the decays counted.</p>
+  <div class="calc-presets" role="group" aria-label="Product nucleus"><button type="button" data-act-nuc="f18" class="active"><sup>18</sup>F (109.8 min)</button><button type="button" data-act-nuc="i128"><sup>128</sup>I (25.0 min)</button><button type="button" data-act-nuc="au198"><sup>198</sup>Au (2.69 d)</button></div>
+  <svg viewBox="0 0 660 260" role="img" aria-label="Number of product nuclei relative to saturation against time in half-lives: it rises during irradiation towards 1, then decays exponentially; the counting interval is shaded." class="chart-svg" data-act-svg></svg>
+  <div class="calc-grid">
+    <label><span>Irradiation time t₀</span> <input type="range" min="0.2" max="8" step="0.1" value="3" data-act-i><output data-act-i-out></output></label>
+    <label><span>Waiting time t₁ − t₀</span> <input type="range" min="0" max="3" step="0.1" value="0.3" data-act-w><output data-act-w-out></output></label>
+    <label><span>Counting time t₂ − t₁</span> <input type="range" min="0.2" max="6" step="0.1" value="2" data-act-c><output data-act-c-out></output></label>
+  </div>
+  <div class="animation-controls"><button type="button" data-act-play>Play</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>N(t₀)/N_sat</span><strong data-act-sat></strong></div><div><span>Decays counted D</span><strong data-act-d></strong></div><div><span>Fraction of all nuclei produced</span><strong data-act-eff></strong></div></div>
+  <div class="animation-readout" data-act-readout></div>
+  <p class="note">The last box is D divided by the total number produced, σN<sub>X</sub>φ t<sub>0</sub>. Irradiating much longer than a few half-lives wastes beam time; waiting long before counting loses activity; counting much longer than a few half-lives adds background but few decays.</p>
+</div>
+<h3>Advantages and limitations</h3>
+<ul>
+<li>Independent of the γ-ray decay scheme and free of angular correlations: no array of detectors is needed.</li>
+<li>No beam-induced background during counting.</li>
+<li>Limited to reactions whose product is radioactive, with a half-life from a few seconds (in practice minutes to days).</li>
+<li>Major issue: <strong>impurities</strong> in the beam or the target can make the same product. <sup>18</sup>F, for example, is also made by <sup>16</sup>O(<sup>3</sup>He,p)<sup>18</sup>F and <sup>18</sup>O(p,n)<sup>18</sup>F, and its decays cannot be told apart.</li>
+</ul>
+<figure class="lecture-figure"><img src="17-activation-features.jpg" alt="Lecture slide: the method is independent of the gamma decay scheme and free of angular correlations; no beam-induced background; limited to radioactive residual nuclei; half-lives should be more than a few seconds; major issue: impurities in beam and target can also produce fluorine-18, for example oxygen-16 helium-3 proton and oxygen-18 proton neutron" loading="lazy"><figcaption>Features of the activation method. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 37 (printed p. 378).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>How thick should an activation target be? Show answer</summary>
+  <p>Too thin, and the count rate is low: poor statistics, or very long beam times. Too thick, and three problems appear. (1) The incident neutrons are attenuated and scattered several times in the target, effects that are hard to correct for. (2) The delayed radiation (electrons or γ rays) emitted by the activated nuclei is absorbed in the target itself (self-absorption). (3) With charged-particle beams, the beam loses a lot of energy in the target, so the cross-section is averaged over a wide energy range and the energy resolution is poor. The thickness is a compromise between these.</p>
+</details>
+<figure class="lecture-figure"><img src="18-activation-thickness.jpg" alt="Lecture slide: what should be the thickness of the target, thick or thin? If too thin the count rate is low. Thick targets suffer significant attenuation of incident neutrons and multiple scattering; self-absorption of the delayed radiation; integration of the cross-section over a large energy range for charged particles" loading="lazy"><figcaption>Choosing the thickness of an activation target. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 38 (printed p. 382).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Activation: irradiate, then count the residual activity offline. N<sub>Y</sub>(t) = (σN<sub>X</sub>φ/λ)(1 − e<sup>−λt</sup>), saturation after about 6 half-lives; D(t<sub>1</sub>, t<sub>2</sub>) gives σ. No decay-scheme or beam-induced-background problems, but the product must be radioactive and impurities that make the same product must be excluded.</div>
+</section>
+
+<!-- ============================================================ 9. KINEMATICS (LAB) -->
+<section class="lesson-card topic-panel" data-topic="kinlab" hidden>
+<div class="source-tag">LECTURES 38–39 · KINEMATICS I–II · PRINTED PP. 383–389</div>
+<h2>9. Reaction kinematics in the laboratory</h2>
+<p>Consider the reaction x + X → y + Y: projectile x, target X at rest in the laboratory, ejectile y emitted at angle θ to the beam, residual nucleus Y recoiling at angle φ. If y is a γ ray the reaction is a <strong>radiative capture</strong>; if y = x (and so Y = X) it is <strong>elastic scattering</strong>.</p>
+<h3>Conservation laws</h3>
+<div class="equation">m<sub>x</sub>c<sup>2</sup> + E<sub>x</sub> + m<sub>X</sub>c<sup>2</sup> = m<sub>y</sub>c<sup>2</sup> + E<sub>y</sub> + m<sub>Y</sub>c<sup>2</sup> + E<sub>Y</sub></div>
+<div class="equation">(2m<sub>x</sub>E<sub>x</sub>)<sup>1/2</sup> = (2m<sub>Y</sub>E<sub>Y</sub>)<sup>1/2</sup> cos φ + (2m<sub>y</sub>E<sub>y</sub>)<sup>1/2</sup> cos θ, &nbsp;&nbsp; 0 = (2m<sub>Y</sub>E<sub>Y</sub>)<sup>1/2</sup> sin φ − (2m<sub>y</sub>E<sub>y</sub>)<sup>1/2</sup> sin θ</div>
+<p>(E denotes kinetic energies, non-relativistic momenta.) Eliminating the recoil energy E<sub>Y</sub> and angle φ gives the <strong>Q-value equation</strong>, which determines an unknown Q-value from the measured E<sub>x</sub>, E<sub>y</sub> and θ:</p>
+<div class="equation">Q = E<sub>y</sub>(1 + m<sub>y</sub>/m<sub>Y</sub>) − E<sub>x</sub>(1 − m<sub>x</sub>/m<sub>Y</sub>) − (2/m<sub>Y</sub>)(m<sub>x</sub>m<sub>y</sub>E<sub>x</sub>E<sub>y</sub>)<sup>1/2</sup> cos θ</div>
+<figure class="lecture-figure"><img src="19-kinematics-conservation.jpg" alt="Lecture slide: kinematics of x plus X going to y plus Y in the laboratory frame; radiative capture if y is a gamma ray, elastic scattering if y equals x; conservation of energy and of the parallel and perpendicular components of momentum" loading="lazy"><figcaption>Conservation of energy and momentum in the laboratory frame. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 38 (printed p. 384).</span></figcaption></figure>
+<h3>The ejectile energy</h3>
+<p>Solving the Q-value equation for E<sub>y</sub>:</p>
+<div class="equation">√E<sub>y</sub> = r ± (r<sup>2</sup> + s)<sup>1/2</sup>, &nbsp;&nbsp; r = (m<sub>x</sub>m<sub>y</sub>E<sub>x</sub>)<sup>1/2</sup> cos θ / (m<sub>y</sub> + m<sub>Y</sub>), &nbsp;&nbsp; s = [E<sub>x</sub>(m<sub>Y</sub> − m<sub>x</sub>) + m<sub>Y</sub>Q] / (m<sub>y</sub> + m<sub>Y</sub>)</div>
+<p>Only real, positive values of √E<sub>y</sub> are physical. For relativistic energies, each mass m is replaced by m + E/(2c<sup>2</sup>).</p>
+<figure class="lecture-figure"><img src="20-q-value-equation.jpg" alt="Lecture slide: eliminating E capital Y and phi gives the Q-value equation, used to determine an unknown Q-value; the ejectile energy as r plus or minus the square root of r squared plus s, with expressions for r and s; only real positive solutions are allowed; relativistic correction m plus E over 2 c squared" loading="lazy"><figcaption>The Q-value equation and the ejectile energy. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 38 (printed p. 385).</span></figcaption></figure>
+<h3>Exothermic and endothermic reactions</h3>
+<p><strong>Exothermic (Q &gt; 0), m<sub>x</sub> &lt; m<sub>Y</sub></strong>: s &gt; 0, so there is exactly one positive solution at every angle. For thermal neutrons (E<sub>x</sub> ≈ 0, so r → 0):</p>
+<div class="equation">E<sub>y</sub> ≈ s = Q m<sub>Y</sub>/(m<sub>y</sub> + m<sub>Y</sub>), &nbsp; the same at every angle</div>
+<p><strong>Endothermic (Q &lt; 0)</strong>: for small E<sub>x</sub>, s &lt; 0 and there is no solution: the reaction needs a minimum projectile energy. The minimum is lowest at θ = 0°, the <strong>threshold energy</strong>:</p>
+<div class="equation">E<sub>x</sub><sup>thresh</sup> = −Q (m<sub>Y</sub> + m<sub>y</sub>)/(m<sub>Y</sub> + m<sub>y</sub> − m<sub>x</sub>), &nbsp;&nbsp; E<sub>y</sub>(threshold) = E<sub>x</sub><sup>thresh</sup> m<sub>x</sub>m<sub>y</sub>/(m<sub>y</sub> + m<sub>Y</sub>)<sup>2</sup></div>
+<p>Just above threshold, ejectiles appear in a forward cone, and at each angle inside it there are <strong>two</strong> groups with different discrete energies (double-valued kinematics). Once E<sub>x</sub> exceeds −Q m<sub>Y</sub>/(m<sub>Y</sub> − m<sub>x</sub>), the slower group disappears and a single positive solution remains at every angle.</p>
+<figure class="lecture-figure"><img src="21-exothermic-endothermic.jpg" alt="Lecture slide: case 1, exothermic, one positive solution; for thermal neutrons E y is the same at all angles; case 2, endothermic, a minimum projectile energy at each angle, lowest at zero degrees: the threshold energy; above threshold two positive solutions for angles below 90 degrees, two particle groups of different energies in the forward direction" loading="lazy"><figcaption>Exothermic and endothermic reactions. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 39 (printed p. 388).</span></figcaption></figure>
+<div class="calc-widget" data-kin>
+  <div class="animation-heading"><strong>Explore: ejectile energy against angle</strong><span>√E<sub>y</sub> = r ± (r² + s)<sup>1/2</sup> · NON-RELATIVISTIC</span></div>
+  <p>Choose a reaction and move the projectile energy. For the endothermic (p,n) reactions, start at the threshold and watch the forward cone open: two neutron energies at each angle (gold and blue), until the slower branch disappears.</p>
+  <div class="calc-presets" role="group" aria-label="Reaction"><button type="button" data-kin-r="li7pn" class="active"><sup>7</sup>Li(p,n)<sup>7</sup>Be</button><button type="button" data-kin-r="h3pn"><sup>3</sup>H(p,n)<sup>3</sup>He</button><button type="button" data-kin-r="ddn"><sup>2</sup>H(d,n)<sup>3</sup>He</button><button type="button" data-kin-r="c13an"><sup>13</sup>C(α,n)<sup>16</sup>O</button></div>
+  <svg viewBox="0 0 660 270" role="img" aria-label="Energy of the ejectile against laboratory angle from 0 to 180 degrees; for endothermic reactions just above threshold there are two branches limited to a forward cone." class="chart-svg" data-kin-svg></svg>
+  <div class="calc-grid"><label><span>Projectile energy E<sub>x</sub> (lab)</span> <input type="range" min="1.85" max="2.4" step="0.001" value="1.912" data-kin-e><output data-kin-e-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Q-value</span><strong data-kin-q></strong></div><div><span>Threshold E<sub>x</sub></span><strong data-kin-th></strong></div><div><span>Double-valued up to</span><strong data-kin-up></strong></div><div><span>Largest ejectile angle</span><strong data-kin-max></strong></div><div><span>Ejectile energy at 0°</span><strong data-kin-e0></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> <sup>7</sup>Li(p,n)<sup>7</sup>Be has its threshold at E<sub>p</sub> = 1881 keV, where all neutrons go straight forward with 29.7 keV; it stays double-valued up to 1921 keV. At E<sub>p</sub> = 1912 keV, the neutrons in the forward cone have the quasi-Maxwellian spectrum with kT ≈ 25 keV used for activation measurements (Week 7, lesson 4). Q-values from atomic masses (AME 2020).</p>
+</div>
+<div class="recap"><strong>Recap.</strong> The Q-value equation links E<sub>x</sub>, E<sub>y</sub>, θ and Q. Exothermic: one ejectile energy per angle; for thermal neutrons E<sub>y</sub> = Qm<sub>Y</sub>/(m<sub>y</sub> + m<sub>Y</sub>) at all angles. Endothermic: threshold E<sub>x</sub><sup>thresh</sup> = −Q(m<sub>Y</sub> + m<sub>y</sub>)/(m<sub>Y</sub> + m<sub>y</sub> − m<sub>x</sub>); just above it, two energies at each angle in a forward cone.</div>
+</section>
+
+<!-- ============================================================ 10. RADIATIVE CAPTURE -->
+<section class="lesson-card topic-panel" data-topic="capture" hidden>
+<div class="source-tag">LECTURE 39 · KINEMATICS II · PRINTED PP. 389–393</div>
+<h2>10. Radiative capture: the γ-ray energy</h2>
+<p>For a radiative capture the ejectile is a γ ray, which has no rest mass. In the equations, its total energy m<sub>y</sub>c<sup>2</sup> + E<sub>y</sub> is replaced by E<sub>γ</sub>, and its momentum (2m<sub>y</sub>E<sub>y</sub>)<sup>1/2</sup> by E<sub>γ</sub>/c. Eliminating E<sub>Y</sub> and φ then gives the γ-ray energy as the sum of four terms:</p>
+<div class="equation">E<sub>γ</sub> = Q + (m<sub>X</sub>/m<sub>Y</sub>)E<sub>x</sub> + E<sub>γ</sub>(v<sub>Y</sub>/c) cos θ − E<sub>γ</sub><sup>2</sup>/(2m<sub>Y</sub>c<sup>2</sup>) = Q + E<sub>cm</sub> + ΔE<sub>Dopp</sub> − ΔE<sub>rec</sub></div>
+<ul>
+<li><strong>Q-value</strong>.</li>
+<li><strong>Centre-of-mass energy</strong> E<sub>cm</sub> = E<sub>x</sub> m<sub>X</sub>/(m<sub>x</sub> + m<sub>X</sub>) (≈ (m<sub>X</sub>/m<sub>Y</sub>)E<sub>x</sub>).</li>
+<li><strong>Doppler shift</strong>: the compound nucleus moves forward with v<sub>Y</sub> = v<sub>x</sub> m<sub>x</sub>/m<sub>Y</sub>, so γ rays emitted forward (θ &lt; 90°) have more energy, backward less.</li>
+<li><strong>Recoil shift</strong>: the emitting nucleus recoils and takes a small part of the energy.</li>
+</ul>
+<p>The last two terms are small corrections. Since E<sub>γ</sub> also appears on the right-hand side, for modest accuracy one uses E<sub>γ</sub> ≈ Q + E<sub>cm</sub> in them. In practical units the slide gives</p>
+<div class="equation">ΔE<sub>Dopp</sub> = <span class="src-flag" data-flag-ref="e1">0.00463</span> [(M<sub>x</sub>E<sub>x</sub>)<sup>1/2</sup>/M<sub>Y</sub>] E<sub>γ</sub> cos θ, &nbsp;&nbsp; ΔE<sub>rec</sub> = 5.36 × 10<sup>−4</sup> E<sub>γ</sub><sup>2</sup>/M<sub>Y</sub></div>
+<p>with energies in MeV and masses M in u.</p>
+<aside class="source-note correction" id="note-e1"><span class="source-note-badge">6</span><div><strong>Correction</strong><p>The numerical factor of the Doppler term is <strong>0.04634</strong>, not 0.00463. From ΔE<sub>Dopp</sub> = E<sub>γ</sub>(v<sub>Y</sub>/c) cos θ with v<sub>Y</sub>/c = (m<sub>x</sub>/m<sub>Y</sub>)(2E<sub>x</sub>/m<sub>x</sub>c<sup>2</sup>)<sup>1/2</sup>: ΔE<sub>Dopp</sub> = (2/931.494)<sup>1/2</sup> [(M<sub>x</sub>E<sub>x</sub>)<sup>1/2</sup>/M<sub>Y</sub>] E<sub>γ</sub> cos θ = 0.04634 [(M<sub>x</sub>E<sub>x</sub>)<sup>1/2</sup>/M<sub>Y</sub>] E<sub>γ</sub> cos θ. Check with the exact relativistic formula below: for <sup>12</sup>C(p,γ)<sup>13</sup>N at E<sub>p</sub> = 0.5 MeV, E<sub>γ</sub> is 6.10 keV higher at 0° than at 90°; the factor 0.04634 gives 6.10 keV, the factor 0.00463 only 0.61 keV. The recoil factor, 1/(2 × 931.494) = 5.37 × 10<sup>−4</sup>, is correct.</p><p class="source-note-ref">Source: derivation above, checked numerically against the exact formula; C. Iliadis, Nuclear Physics of Stars, 2nd ed., Wiley-VCH (2015), appendix C (kinematics).</p></div></aside>
+<figure class="lecture-figure"><img src="22-radiative-capture-energy.jpg" alt="Lecture slide: E x equals minus Q m Y over m Y minus m x, beyond which only a single positive solution; if y is a gamma ray use E gamma and E gamma over c; the gamma energy as the sum of four terms: Q-value, E cm, Doppler shift and recoil shift; v Y equals v x m x over m Y" loading="lazy"><figcaption>The γ-ray energy in radiative capture. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 39 (printed p. 389).</span></figcaption></figure>
+<p>For higher accuracy, the masses are replaced by m<sub>i</sub> + E<sub>i</sub>/(2c<sup>2</sup>), or one uses the exact relativistic expression:</p>
+<div class="equation">E<sub>γ</sub> = [Q(m<sub>x</sub>c<sup>2</sup> + m<sub>X</sub>c<sup>2</sup> + m<sub>Y</sub>c<sup>2</sup>)/2 + m<sub>X</sub>c<sup>2</sup>E<sub>x</sub>] / [m<sub>x</sub>c<sup>2</sup> + m<sub>X</sub>c<sup>2</sup> + E<sub>x</sub> − cos θ (E<sub>x</sub>(2m<sub>x</sub>c<sup>2</sup> + E<sub>x</sub>))<sup>1/2</sup>]</div>
+<figure class="lecture-figure"><img src="23-doppler-recoil.jpg" alt="Lecture slide: the Doppler and recoil shift formulas in MeV with masses in amu; E gamma appears on the right-hand side too, so for less accuracy E gamma is approximately Q plus m X over m Y times E x; for more accuracy masses are replaced by m plus E over 2 c squared; the exact expression for E gamma" loading="lazy"><figcaption>Doppler and recoil shifts, and the exact formula. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 39 (printed p. 391).</span></figcaption></figure>
+<div class="calc-widget" data-dop>
+  <div class="animation-heading"><strong>Calculator: the γ-ray energy seen by a detector at angle θ</strong><span>EXACT RELATIVISTIC FORMULA · TERMS FROM THE APPROXIMATION</span></div>
+  <p>Choose a capture reaction, the beam energy and the detector angle. The curve shows how far E<sub>γ</sub> lies above or below Q + E<sub>cm</sub>: a cosine-like Doppler shift, pulled down slightly by the recoil shift.</p>
+  <div class="calc-presets" role="group" aria-label="Capture reaction"><button type="button" data-dop-r="c12pg" class="active"><sup>12</sup>C(p,γ)<sup>13</sup>N</button><button type="button" data-dop-r="n14pg"><sup>14</sup>N(p,γ)<sup>15</sup>O</button><button type="button" data-dop-r="he3ag"><sup>3</sup>He(α,γ)<sup>7</sup>Be</button><button type="button" data-dop-r="c12ag"><sup>12</sup>C(α,γ)<sup>16</sup>O</button></div>
+  <svg viewBox="0 0 660 260" role="img" aria-label="Difference between the gamma-ray energy and Q plus the centre-of-mass energy, in keV, against detector angle from 0 to 180 degrees; positive at forward angles and negative at backward angles." class="chart-svg" data-dop-svg></svg>
+  <div class="calc-grid">
+    <label><span>Beam energy E<sub>x</sub> (lab)</span> <input type="range" min="0.05" max="3" step="0.01" value="0.5" data-dop-e><output data-dop-e-out></output></label>
+    <label><span>Detector angle θ</span> <input type="range" min="0" max="180" step="1" value="0" data-dop-t><output data-dop-t-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>Q + E<sub>cm</sub></span><strong data-dop-qe></strong></div><div><span>Doppler shift</span><strong data-dop-d></strong></div><div><span>Recoil shift</span><strong data-dop-rec></strong></div><div><span>E<sub>γ</sub> (exact)</span><strong data-dop-eg></strong></div><div><span>Largest recoil angle φ</span><strong data-dop-phi></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Capture to the ground state of the product, Q-values from atomic masses (AME 2020). A shift of a few keV is easily seen with an HPGe detector (resolution about 2 keV), so the Doppler shift must be taken into account when γ-ray energies are compared at different angles; it is also used to measure short lifetimes.</p>
+</div>
+<h3>The direction of the recoil nucleus</h3>
+<p>The recoil angle φ follows from momentum conservation:</p>
+<div class="equation">φ = arctan { sin θ / [E<sub>γ</sub><sup>−1</sup>(2m<sub>x</sub>c<sup>2</sup>E<sub>x</sub>)<sup>1/2</sup> − cos θ] }</div>
+<p>The lecture states that φ is largest when θ = 90° (γ ray emitted perpendicular to the beam), <span class="src-flag" data-flag-ref="e2">φ<sub>max</sub> = arctan[E<sub>γ</sub>/(2m<sub>x</sub>c<sup>2</sup>E<sub>x</sub>)<sup>1/2</sup>]</span>, so the recoil nuclei move forward inside a cone of half-angle φ<sub>max</sub>.</p>
+<aside class="source-note clarification" id="note-e2"><span class="source-note-badge">7</span><div><strong>Clarification</strong><p>Strictly, φ is largest when cos θ = E<sub>γ</sub>/(p<sub>x</sub>c), slightly before 90°, and then sin φ<sub>max</sub> = E<sub>γ</sub>/(p<sub>x</sub>c), where p<sub>x</sub>c = (2m<sub>x</sub>c<sup>2</sup>E<sub>x</sub>)<sup>1/2</sup> is the projectile's momentum. Because E<sub>γ</sub> ≪ p<sub>x</sub>c in typical experiments, the difference is tiny: for <sup>12</sup>C(p,γ)<sup>13</sup>N at E<sub>p</sub> = 0.5 MeV (p<sub>x</sub>c = 30.6 MeV, E<sub>γ</sub> = 2.40 MeV), the maximum is 4.50° at θ = 85°, against 4.49° from the formula. The calculator above finds the exact maximum.</p><p class="source-note-ref">Source: momentum conservation, checked numerically; C. Iliadis, Nuclear Physics of Stars, 2nd ed., Wiley-VCH (2015), appendix C.</p></div></aside>
+<figure class="lecture-figure"><img src="24-recoil-angle.jpg" alt="Lecture slide: the relationship between the photon emission angle theta and the recoil angle phi; phi is maximum when theta is 90 degrees; the recoil nucleus is emitted in the forward direction into a cone of half-angle phi max" loading="lazy"><figcaption>The recoil cone. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 39 (printed p. 392).</span></figcaption></figure>
+<h3>Excited states of the product</h3>
+<p>These relations assume no energy loss of the beam in the target. If the reaction populates an excited state of Y at excitation energy E<sub>exc</sub>, Q is replaced by Q = Q<sub>0</sub> − E<sub>exc</sub>, where Q<sub>0</sub> refers to the ground state. At a fixed angle, each populated level gives its own group of ejectiles (or γ rays), and the ground-state group has the highest energy.</p>
+<div class="recap"><strong>Recap.</strong> E<sub>γ</sub> = Q + E<sub>cm</sub> + ΔE<sub>Dopp</sub> − ΔE<sub>rec</sub>, with ΔE<sub>Dopp</sub> = 0.04634 [(M<sub>x</sub>E<sub>x</sub>)<sup>1/2</sup>/M<sub>Y</sub>] E<sub>γ</sub> cos θ and ΔE<sub>rec</sub> = 5.37 × 10<sup>−4</sup> E<sub>γ</sub><sup>2</sup>/M<sub>Y</sub> (MeV, u). The recoils move inside a narrow forward cone. For an excited final state, Q = Q<sub>0</sub> − E<sub>exc</sub>.</div>
+</section>
+
+<!-- ============================================================ 11. LAB AND CM FRAMES -->
+<section class="lesson-card topic-panel" data-topic="labcm" hidden>
+<div class="source-tag">LECTURE 39 · KINEMATICS II · PRINTED PP. 393–398</div>
+<h2>11. Laboratory and centre-of-mass frames</h2>
+<p>The motion of the centre of mass has no consequence for the nuclear reaction itself, so cross-sections, S-factors and reaction rates are given in the <strong>centre-of-mass (CM) frame</strong>, the frame in which the centre of mass is at rest. In a star both nuclei move; in the laboratory the target is at rest. Primed quantities refer to the CM frame, unprimed ones to the laboratory.</p>
+<h3>Before the collision</h3>
+<div class="equation">v<sub>c</sub> = m<sub>x</sub>v<sub>x</sub>/(m<sub>x</sub> + m<sub>X</sub>), &nbsp;&nbsp; v′<sub>x</sub> = v<sub>x</sub> − v<sub>c</sub> = m<sub>X</sub>v<sub>x</sub>/(m<sub>x</sub> + m<sub>X</sub>), &nbsp;&nbsp; v′<sub>X</sub> = −v<sub>c</sub></div>
+<p>The total momentum in the CM frame is zero: m<sub>x</sub>v′<sub>x</sub> = −m<sub>X</sub>v′<sub>X</sub>. The kinetic energies split as</p>
+<div class="equation">E<sub>x</sub> = E′<sub>i</sub> + E<sub>c</sub>, &nbsp;&nbsp; E′<sub>i</sub> = E<sub>x</sub> m<sub>X</sub>/(m<sub>x</sub> + m<sub>X</sub>) = ½ μ v<sub>x</sub><sup>2</sup>, &nbsp;&nbsp; E<sub>c</sub> = E<sub>x</sub> m<sub>x</sub>/(m<sub>x</sub> + m<sub>X</sub>)</div>
+<p>where μ = m<sub>x</sub>m<sub>X</sub>/(m<sub>x</sub> + m<sub>X</sub>) is the reduced mass. Only E′<sub>i</sub>, the CM energy, is available for the reaction; E<sub>c</sub> is the kinetic energy of the moving centre of mass.</p>
+<figure class="lecture-figure"><img src="25-lab-and-cm-frames.jpg" alt="Lecture slide: transformation between laboratory frame and CM frame; in the CM frame the centre of mass is at rest, the total linear momentum is zero, and y and Y recede in opposite directions, so there is only one scattering angle theta prime; sketches before and after the collision in both frames" loading="lazy"><figcaption>The same collision in the laboratory and CM frames. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 39 (printed p. 394).</span></figcaption></figure>
+<h3>After the collision</h3>
+<p>In the CM frame y and Y recede back to back, so a single angle θ′ describes the event. The total CM kinetic energy after the collision is E′<sub>f</sub> = E′<sub>i</sub> + Q, shared in inverse proportion to the masses:</p>
+<div class="equation">E′<sub>y</sub> = [m<sub>Y</sub>/(m<sub>y</sub> + m<sub>Y</sub>)] [Q + E<sub>x</sub>(1 − m<sub>x</sub>/(m<sub>x</sub> + m<sub>X</sub>))]</div>
+<p>Angles transform as</p>
+<div class="equation">tan θ = sin θ′ / (cos θ′ + γ), &nbsp;&nbsp; cos θ = (γ + cos θ′)/(1 + γ<sup>2</sup> + 2γ cos θ′)<sup>1/2</sup>, &nbsp;&nbsp; γ = v<sub>c</sub>/v′<sub>y</sub></div>
+<div class="equation">γ = { m<sub>x</sub>m<sub>y</sub>E<sub>x</sub> / [m<sub>Y</sub>(m<sub>y</sub> + m<sub>Y</sub>)Q + m<sub>Y</sub>(m<sub>Y</sub> + m<sub>y</sub> − m<sub>x</sub>)E<sub>x</sub>] }<sup>1/2</sup></div>
+<p>For elastic scattering (Q = 0, y = x, Y = X), γ = m<sub>x</sub>/m<sub>X</sub>. For radiative capture, cos θ = (cos θ′ + β)/(1 + β cos θ′) with β = [E<sub>x</sub>(E<sub>x</sub> + 2m<sub>x</sub>c<sup>2</sup>)]<sup>1/2</sup>/(m<sub>x</sub>c<sup>2</sup> + m<sub>X</sub>c<sup>2</sup> + E<sub>x</sub>), the velocity of the centre of mass in units of c.</p>
+<figure class="lecture-figure"><img src="26-lab-cm-angles.jpg" alt="Lecture slide: tan theta equals sin theta prime over cos theta prime plus gamma; cos theta in terms of theta prime and gamma; gamma as the ratio of the centre-of-mass velocity to the ejectile velocity in the CM frame, with its expression in masses, energies and Q; for radiative capture cos theta equals cos theta prime plus beta over 1 plus beta cos theta prime" loading="lazy"><figcaption>Transforming angles between the frames. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 39 (printed p. 398).</span></figcaption></figure>
+<div class="science-animation" data-cm>
+  <div class="animation-heading"><strong>Animation: one elastic collision, two frames</strong><span>NON-RELATIVISTIC · VELOCITIES TO SCALE</span></div>
+  <p>Choose the projectile and target and the CM scattering angle θ′, then press Play. Left: the laboratory, with the target at rest and the centre of mass (✕) moving. Right: the CM frame, where the nuclei approach and leave back to back.</p>
+  <div class="calc-presets" role="group" aria-label="Projectile and target"><button type="button" data-cm-p="p12c" class="active">p on <sup>12</sup>C</button><button type="button" data-cm-p="a12c">α on <sup>12</sup>C</button><button type="button" data-cm-p="nn">n on p (equal masses)</button><button type="button" data-cm-p="c12p"><sup>12</sup>C on p (inverse)</button></div>
+  <svg viewBox="0 0 660 290" role="img" aria-label="Two panels: on the left the laboratory frame, with a projectile hitting a target at rest and both moving off at angles theta and phi; on the right the centre-of-mass frame, with both particles approaching each other and leaving back to back at angle theta prime." class="chart-svg" data-cm-svg></svg>
+  <div class="calc-grid"><label><span>CM scattering angle θ′</span> <input type="range" min="0" max="180" step="1" value="60" data-cm-t><output data-cm-t-out></output></label></div>
+  <div class="animation-controls"><button type="button" data-cm-play>Play</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>Laboratory angle θ</span><strong data-cm-lab></strong></div><div><span>Recoil angle φ (lab)</span><strong data-cm-rec></strong></div><div><span>γ = m<sub>x</sub>/m<sub>X</sub></span><strong data-cm-g></strong></div><div><span>Projectile keeps (lab)</span><strong data-cm-ey></strong></div></div>
+  <div class="animation-readout" data-cm-readout></div>
+</div>
+<div class="recap"><strong>Recap.</strong> v<sub>c</sub> = m<sub>x</sub>v<sub>x</sub>/(m<sub>x</sub> + m<sub>X</sub>); the CM energy is E<sub>x</sub>m<sub>X</sub>/(m<sub>x</sub> + m<sub>X</sub>). In the CM frame the products leave back to back; tan θ = sin θ′/(cos θ′ + γ). When γ &gt; 1 (heavy projectile, inverse kinematics), all products go forward in the laboratory.</div>
+</section>
+
+<!-- ============================================================ 12. TIME OF FLIGHT -->
+<section class="lesson-card topic-panel" data-topic="tof" hidden>
+<div class="source-tag">LECTURE 40 · TIME OF FLIGHT · PRINTED PP. 399–404</div>
+<h2>12. The time-of-flight method</h2>
+<p>The energy of a γ ray is easy to measure: it is transferred to electrons, and a calibrated detector gives the energy directly. Neutrons are harder. They act only through recoil nuclei or nuclear reactions, the laboratory sources (<sup>252</sup>Cf, Am–Be, Pu–Be) are not mono-energetic, and the s- and r-process studies need neutrons from a few keV to a few MeV. The lecture states that the Am–Be source gives neutrons <span class="src-flag" data-flag-ref="f1">“from 10 to 15 range”</span>.</p>
+<aside class="source-note correction" id="note-f1"><span class="source-note-badge">8</span><div><strong>Correction</strong><p>An Am–Be source emits a continuous neutron spectrum from thermal energies up to about 11 MeV, with a mean energy of about 4.2 MeV and several broad maxima between 3 and 8 MeV. The neutrons come from <sup>9</sup>Be(α,n)<sup>12</sup>C with α particles of 5.5 MeV. Pu–Be sources are similar. (For <sup>252</sup>Cf, see Week 7, source note 9.)</p><p class="source-note-ref">Source: ISO 8529-1:2001, Reference neutron radiations, characteristics and methods of production (Am–Be mean energy 4.16 MeV); G. F. Knoll, Radiation Detection and Measurement, 4th ed., Wiley (2010), ch. 1.</p></div></aside>
+<h3>Principle</h3>
+<p>A pulsed electron or proton beam strikes a target and produces neutrons, which are moderated and travel a flight path L to the sample. The start time (the beam pulse) and the stop time (detection of the reaction products at the sample) give the flight time t<sub>d</sub>, so</p>
+<div class="equation">v<sub>n</sub> = L/t<sub>d</sub>, &nbsp;&nbsp; E = ½ m<sub>n</sub>(L/t<sub>d</sub>)<sup>2</sup> &nbsp;⇒&nbsp; t(μs)/L(m) = 72.3/(E(eV))<sup>1/2</sup></div>
+<p>The resolution follows from the uncertainties of the length and the time:</p>
+<div class="equation">ΔE/E = 2 [(ΔL/L)<sup>2</sup> + (Δt/t)<sup>2</sup>]<sup>1/2</sup>, &nbsp;&nbsp; ΔE ≈ 0.028 (Δt/L) E<sup>3/2</sup></div>
+<p>(in the second form, the timing term alone: ΔE and E in MeV, Δt in ns, L in m). The timing term usually dominates. Resolutions better than 1 % have been reached up to energies of a few keV.</p>
+<figure class="lecture-figure"><img src="27-time-of-flight.jpg" alt="Lecture slide: time-of-flight method, better resolution for neutrons; neutron production by a pulsed electron or proton beam on a target with moderator, flight path to the sample and detectors; v equals L over t d, E equals half m v squared, t in microseconds over L in metres equals 72.3 over square root of E in eV; resolution formula; better than 1 percent for energies up to a few keV" loading="lazy"><figcaption>The time-of-flight method. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 40 (printed p. 402).</span></figcaption></figure>
+<div class="calc-widget" data-tf>
+  <div class="animation-heading"><strong>Calculator: time-of-flight resolution</strong><span>t(µs) = 72.3 L(m)/√E(eV) · ΔE/E = 2[(ΔL/L)² + (Δt/t)²]<sup>1/2</sup></span></div>
+  <p>Choose the flight path, the timing uncertainty, the uncertainty of the flight path and a neutron energy. The curve shows ΔE/E across the whole energy range; the dot marks the chosen energy.</p>
+  <svg viewBox="0 0 660 260" role="img" aria-label="Relative energy resolution of a time-of-flight measurement against neutron energy from 1 eV to 10 MeV on logarithmic axes; it worsens with energy and improves with a longer flight path." class="chart-svg" data-tf-svg></svg>
+  <div class="calc-grid">
+    <label><span>Flight path L</span> <input type="range" min="-0.3" max="2.3" step="0.01" value="1.7" data-tf-l><output data-tf-l-out></output></label>
+    <label><span>Timing uncertainty Δt</span> <input type="range" min="-1" max="2" step="0.01" value="0.7" data-tf-dt><output data-tf-dt-out></output></label>
+    <label><span>Flight-path uncertainty ΔL</span> <input type="range" min="0" max="10" step="0.1" value="1" data-tf-dl><output data-tf-dl-out></output></label>
+    <label><span>Neutron energy E</span> <input type="range" min="0" max="7" step="0.01" value="4.477" data-tf-e><output data-tf-e-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>Neutron flight time</span><strong data-tf-t></strong></div><div><span>γ flash flight time</span><strong data-tf-g></strong></div><div><span>ΔE/E</span><strong data-tf-r></strong></div><div><span>ΔE</span><strong data-tf-de></strong></div></div>
+  <p class="note">At low energies the flight path term ΔL/L sets a floor; at high energies the timing term grows as E<sup>1/2</sup>. Over 1 m, a 1 MeV neutron needs 72 ns and a γ ray 3.3 ns.</p>
+</div>
+<details class="physics-note show-answer"><summary>Should the flight path be long or short? Show answer</summary>
+  <p>Long for resolution, short for intensity. A longer path makes the flight time t larger for the same timing uncertainty Δt, so Δt/t and ΔE/E become smaller. But the neutrons spread out, so the number reaching the sample (the solid angle it subtends) falls roughly as 1/L<sup>2</sup>, and the count rate drops. The flight path is chosen as a compromise: good enough resolution at an acceptable count rate. Large facilities use tens to hundreds of metres.</p>
+</details>
+<h3>Examples, and separating prompt γ rays from neutrons</h3>
+<p>Time-of-flight spectra resolve narrow resonances such as the 4.9 eV resonance of <sup>197</sup>Au(n,γ)<sup>198</sup>Au, and the neutron-capture yields of nuclei such as <sup>144</sup>Sm. The arrival times also separate particles: over 1 m a γ ray takes about 3 ns, a 1 MeV neutron about 70 ns. In a (p,γ) experiment where the beam also produces neutrons through (p,n) reactions, a detector placed further away receives the prompt capture γ rays first, and the neutron-induced (delayed) γ rays much later, so the two can be separated by timing.</p>
+<figure class="lecture-figure"><img src="28-time-of-flight-examples.jpg" alt="Lecture slide: the 4.9 eV resonance of gold-197 neutron capture as a peak in the gamma-ray yield against time of flight, and the neutron capture yield of samarium-144 against neutron energy; handwritten notes: L equals 1 m, E equals 1 MeV, neutron about 70 ns, gamma about 3 ns" loading="lazy"><figcaption>Time-of-flight measurements. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 40 (printed p. 403); data from Nucl. Instrum. Methods 164 (1979) and Phys. Rev. C 48 (1993).</span></figcaption></figure>
+<h3>Charged-particle time of flight</h3>
+<p>The energy of charged particles can also be found by time of flight, with two detectors: a very thin ΔE detector gives the start signal as the particle passes through, and a thicker E detector placed some distance away gives the stop signal. This works for light particles of medium energy.</p>
+<details class="physics-note show-answer"><summary>Why does charged-particle time of flight not work for heavy particles or for low-energy light particles? Show answer</summary>
+  <p>Heavy particles lose energy so fast that they are stopped, or badly slowed, even in a very thin start detector, so they never reach the stop detector with a well-defined energy. Low-energy light particles are scattered in the start detector, so many miss the stop detector and those that arrive have a smeared energy and path length. Light particles of medium energy pass the thin detector with little loss and scattering.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> t(μs) = 72.3 L(m)/√E(eV); ΔE/E = 2[(ΔL/L)<sup>2</sup> + (Δt/t)<sup>2</sup>]<sup>1/2</sup>. A longer flight path improves resolution but lowers the count rate. Timing also separates prompt γ rays from neutron-induced background. Charged-particle TOF uses a thin ΔE start detector and an E stop detector.</div>
+</section>
+
+<!-- ============================================================ 13. INDIRECT METHODS -->
+<section class="lesson-card topic-panel" data-topic="indirect" hidden>
+<div class="source-tag">LECTURE 40 · INDIRECT METHODS · PRINTED PP. 404–409</div>
+<h2>13. Indirect methods and facilities</h2>
+<p>Since Hans Bethe proposed that fusion powers the Sun, it has been clear that the reactions that produce energy in stars also synthesize the elements, and that their cross-sections must be measured. The ideal is a <strong>direct measurement</strong> at the energies of the Gamow window. Its difficulties:</p>
+<ul>
+<li>the <strong>Coulomb barrier</strong> makes charged-particle cross-sections tiny at stellar energies, so one usually measures at higher energies and extrapolates the S-factor, with large uncertainties;</li>
+<li><strong>electron screening</strong>: in a star the nuclei are bare, but laboratory target atoms carry electrons, which alter the measured cross-section at the lowest energies;</li>
+<li>many stellar reactions involve <strong>radioactive nuclei</strong>, from which targets are hard to make (radioactive ion beams on stable targets help);</li>
+<li><strong>background</strong> from cosmic rays (reduced by going underground), natural radioactivity (for example the 1.46 MeV γ ray of <sup>40</sup>K) and the beam itself.</li>
+</ul>
+<p><strong>Indirect methods</strong> carry out a different reaction at higher energies, above the Coulomb barrier, and extract the information needed in the Gamow window. They cannot usually fix a reaction rate on their own, without direct measurements to normalise them.</p>
+<figure class="lecture-figure"><img src="29-indirect-methods.jpg" alt="Lecture slide: indirect methods: Coulomb dissociation, Trojan Horse Method, asymptotic normalization coefficient or one-nucleon transfer reactions, time-inverse nuclear reaction, beta-delayed particle emission; laboratory energies of 1 to 100 MeV per nucleon to extract nuclear structure information for evaluating cross-sections at low energies and stellar temperatures" loading="lazy"><figcaption>The main indirect methods. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 40 (printed p. 406).</span></figcaption></figure>
+<p>The main indirect methods, at laboratory energies of about 1–100 MeV per nucleon: <strong>Coulomb dissociation</strong>; the <strong>Trojan Horse Method</strong>; the <strong>asymptotic normalization coefficient</strong> (ANC) method, using one-nucleon transfer reactions; <strong>time-inverse reactions</strong>; and <strong>β-delayed particle emission</strong>.</p>
+<h3>Coulomb dissociation</h3>
+<p>Instead of measuring the capture b + c → a + γ, which may be impossible, one measures its inverse, the photodisintegration a + γ → b + c. A fast beam of nucleus a passes a heavy target, such as <sup>208</sup>Pb. Its strong, rapidly varying Coulomb field acts on a as a flux of (virtual) photons, which can break it up. The lecture compares this to a comet torn apart near Jupiter, <span class="src-flag" data-flag-ref="g1">“in 1994”</span>, “into about 21 pieces”.</p>
+<aside class="source-note correction" id="note-g1"><span class="source-note-badge">9</span><div><strong>Correction</strong><p>Comet Shoemaker–Levy 9 was torn apart by Jupiter's tidal (gravitational) forces during a close approach in <strong>July 1992</strong>; it was discovered, already in pieces, in March 1993. Its 21 fragments then struck Jupiter between 16 and 22 July 1994. The analogy holds: a body is broken up by the field of a heavy partner as it passes, without touching it.</p><p class="source-note-ref">Source: NASA Space Science Data Coordinated Archive (NSSDC), “Comet P/Shoemaker-Levy 9” (closest approach 7 July 1992, broken into at least 21 pieces by tidal forces; fragments A to W struck Jupiter 16–22 July 1994).</p></div></aside>
+<figure class="lecture-figure"><img src="30-coulomb-dissociation.jpg" alt="Lecture slide: Coulomb dissociation, a very important tool to study electromagnetic properties of nuclear transitions, analogous to what happened to the comet as it disintegrated during its approach to Jupiter in 1994, into 21 pieces; instead of b plus c going to a plus gamma, choose a plus gamma going to b plus c; image of Jupiter" loading="lazy"><figcaption>Coulomb dissociation: measure the inverse reaction. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 40 (printed p. 407).</span></figcaption></figure>
+<p>The excitation is like inelastic scattering in which a charged particle transfers energy to the nucleus through the electromagnetic field only. The impact parameter b is selected (indirectly, through the kinematics) to exceed the sum of the radii of the two nuclei, so the nuclear force plays no part. Coulomb excitation probes the same matrix elements as real photons, which makes it ideal for radiative capture. Examples: <sup>7</sup>Be + <sup>208</sup>Pb → α + <sup>3</sup>He + <sup>208</sup>Pb gives <sup>3</sup>He(α,γ)<sup>7</sup>Be; <sup>16</sup>O + <sup>208</sup>Pb → α + <sup>12</sup>C + <sup>208</sup>Pb gives <sup>12</sup>C(α,γ)<sup>16</sup>O. The breakup products are detected in coincidence, and the capture cross-section follows by the <strong>reciprocity theorem</strong> (detailed balance). Such experiments run at rare-isotope beam facilities at about 50–100 MeV per nucleon.</p>
+<figure class="lecture-figure"><img src="31-coulomb-dissociation-examples.jpg" alt="Lecture slide: Coulomb excitation is inelastic scattering in which a charged particle transfers energy to the nucleus through the electromagnetic field, possible below the Coulomb barrier, no nuclear force; probes the same matrix elements as real photons; above the barrier, impact parameters larger than the sum of the radii are selected; examples beryllium-7 and oxygen-16 on lead-208; experiments at rare isotope beam facilities around 50 to 100 MeV per nucleon" loading="lazy"><figcaption>How Coulomb dissociation works, with two examples. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 40 (printed p. 408).</span></figcaption></figure>
+<div class="science-animation" data-cd>
+  <div class="animation-heading"><strong>Animation: Coulomb dissociation of <sup>7</sup>Be</strong><span>SCHEMATIC · NOT TO SCALE</span></div>
+  <p>Press Play or step through. Top: in the laboratory, <sup>7</sup>Be passes <sup>208</sup>Pb, absorbs a virtual photon and breaks up. Bottom: the reaction it stands in for, radiative capture in a star.</p>
+  <svg viewBox="0 0 660 300" role="img" aria-label="Top: a beryllium-7 nucleus passes a lead nucleus at a distance, absorbs a virtual photon and breaks into an alpha particle and a helium-3 nucleus, which fly forward to detectors. Bottom: an alpha particle and a helium-3 nucleus fuse into beryllium-7 and emit a gamma ray." class="chart-svg" data-cd-svg></svg>
+  <div class="animation-controls"><button type="button" data-cd-play>Play</button><button type="button" data-cd-prev>◀ Back</button><button type="button" data-cd-next>Next ▶</button><button type="button" data-cd-reset>Reset</button></div>
+  <div class="animation-readout" data-cd-readout></div>
+  <p class="note anim-caveat"><strong>Please note:</strong> this animation is a simplified illustration. The virtual photon is drawn as a particle for clarity; in reality the passing nucleus feels a time-dependent electric field. Distances, sizes and speeds are not to scale, and the steps that connect the measured breakup to the capture cross-section (the virtual-photon spectrum, nuclear contributions, post-acceleration effects) are left out. For the full picture, refer to C. Iliadis, <em>Nuclear Physics of Stars</em> (2nd ed., Wiley-VCH, 2015), chapter 4, and G. Baur and H. Rebel, Annu. Rev. Nucl. Part. Sci. 46, 321 (1996).</p>
+</div>
+<h3>Facilities</h3>
+<ul>
+<li><strong>LUNA</strong> (Laboratory for Underground Nuclear Astrophysics), Gran Sasso, Italy: underground, so cosmic-ray background is reduced by orders of magnitude.</li>
+<li><strong>ERNA</strong> (European Recoil mass separator for Nuclear Astrophysics), Italy: detects the recoiling product nuclei directly.</li>
+<li><strong>CASPAR</strong> (Compact Accelerator System for Performing Astrophysical Research), USA, at the Sanford Underground Research Facility.</li>
+<li><strong>FRENA</strong> (Facility for Research in Experimental Nuclear Astrophysics), Saha Institute of Nuclear Physics, Kolkata, India: a 3 MV tandem accelerator (terminal voltage 0.2–3.0 MV) with high DC beam currents (protons up to 300 μA, He<sup>2+</sup> up to 100 μA, heavier ions 20–60 μA) and energy steps smaller than 1 keV.</li>
+</ul>
+<figure class="lecture-figure"><img src="32-frena.jpg" alt="Lecture slide: FRENA, Facility for Research in Experimental Nuclear Astrophysics, SINP Kolkata; layout of the 3 MV tandem accelerator with ion sources, magnets and beam lines; terminal voltage 0.2 to 3.0 MV; typical DC beam currents H plus 300 microamperes, He 2 plus 100 microamperes, heavier ions 20 to 60 microamperes; energy steps of less than a keV" loading="lazy"><figcaption>FRENA at SINP, Kolkata. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 40 (printed p. 409).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Direct measurements are limited by the Coulomb barrier, electron screening, radioactive nuclei and background; indirect methods (Coulomb dissociation, Trojan Horse, ANC, time-inverse reactions, β-delayed particle emission) work at higher energies. Coulomb dissociation measures photodisintegration in the Coulomb field of a heavy nucleus and converts it to a capture cross-section by reciprocity.</div>
+</section>
+
+<!-- ============================================================ REFERENCES -->
+<section class="lesson-card topic-panel" data-topic="references" hidden>
+  <div class="source-tag">FURTHER READING · SOURCE NOTES</div>
+  <h2>References and source notes</h2>
+  <h3>Mentioned in the lectures</h3>
+  <ul>
+    <li>C. Iliadis (2015). <em>Nuclear Physics of Stars</em>, 2nd edition. Wiley-VCH. The kinematics of Lectures 38–39 follow it (slides cite Iliadis 2007, the 1st edition).</li>
+    <li>R. Hofstadter (1948). “Alkali halide scintillation counters.” <em>Phys. Rev.</em> 74, 100: the discovery of NaI(Tl).</li>
+    <li>Coulomb dissociation reviews cited on the slides: arXiv:0908.4307; <em>Rep. Prog. Phys.</em> 77, 106901 (2014).</li>
+    <li>Facilities: <a href="https://luna.lngs.infn.it/" target="_blank" rel="noopener noreferrer">LUNA</a>; <a href="https://www.saha.ac.in/web/frena-about-frena" target="_blank" rel="noopener noreferrer">FRENA, SINP Kolkata</a>; <a href="https://www.jinaweb.org/" target="_blank" rel="noopener noreferrer">JINA</a>.</li>
+  </ul>
+  <h3>Additional sources used to check this page</h3>
+  <ul>
+    <li><strong>G. F. Knoll (2010)</strong>, Radiation Detection and Measurement, 4th ed., Wiley: scintillators and photomultipliers (ch. 8–9), γ-ray spectroscopy (ch. 10), semiconductor detectors (ch. 11–12), neutron detection (ch. 14–15), Fano factor (ch. 6).</li>
+    <li><strong>ENSDF / NNDC</strong> (Brookhaven National Laboratory): decay data for <sup>138</sup>La, <sup>18</sup>F and <sup>198</sup>Au. <a href="https://www.nndc.bnl.gov/" target="_blank" rel="noopener noreferrer">nndc.bnl.gov</a></li>
+    <li><strong>AME 2020</strong>: W. J. Huang et al., Chin. Phys. C 45, 030002 (2021), and M. Wang et al., Chin. Phys. C 45, 030003 (2021): atomic masses for all Q-values on this page.</li>
+    <li><strong>ISO 8529-1:2001</strong>, Reference neutron radiations: the Am–Be neutron spectrum.</li>
+    <li><strong>W. Ratynski and F. Käppeler (1988)</strong>, Phys. Rev. C 37, 595: activation with <sup>197</sup>Au and the <sup>7</sup>Li(p,n)<sup>7</sup>Be quasi-Maxwellian spectrum.</li>
+    <li><strong>G. Baur and H. Rebel (1996)</strong>, Annu. Rev. Nucl. Part. Sci. 46, 321: Coulomb dissociation as a tool for nuclear astrophysics.</li>
+    <li><strong>NASA NSSDC</strong>: Comet P/Shoemaker-Levy 9. <a href="https://nssdc.gsfc.nasa.gov/planetary/comet_body.html" target="_blank" rel="noopener noreferrer">nssdc.gsfc.nasa.gov</a></li>
+  </ul>
+  <h3>All source notes on this page</h3>
+  <ol class="source-note-index" data-source-note-index></ol>
+  <h3>Original course figures</h3>
+  <ul>
+    <li>Lecture 36 (printed pp. 357–370): inorganic scintillators; NaI(Tl); lanthanum halides; resolution against light output; photomultiplier; γ-ray interactions; Compton scattering; pair production; detector response for small, intermediate and large detectors; surrounding materials; neutron response; resolution and Fano factor; semiconductor detectors.</li>
+    <li>Lectures 37–38 (printed pp. 377, 378, 382): the activation equations; features of the method; target thickness.</li>
+    <li>Lectures 38–39 (printed pp. 384–398): conservation laws; the Q-value equation; exothermic and endothermic reactions; radiative capture; Doppler and recoil shifts; the recoil cone; laboratory and CM frames; angle transformation.</li>
+    <li>Lecture 40 (printed pp. 402–409): time of flight; time-of-flight examples; indirect methods; Coulomb dissociation; FRENA.</li>
+  </ul>
+</section>
+<p class="note">Course source: Prof. Anil Kumar Gourishetty, <em>Nuclear Astrophysics</em>, NPTEL, Module 08, Lectures 36–40. See the <a href="https://nptel.ac.in/courses/115107130" target="_blank" rel="noopener noreferrer">official NPTEL course page</a>.</p>
+</div>
+</main>
+<footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>WEEK 08 · DETECTORS, TECHNIQUES AND KINEMATICS</span></footer>
+<script src="week8.js"></script>
+</body>
+</html>

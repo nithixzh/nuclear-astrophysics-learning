@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Week 05 | Neutron Reactions and Hydrogen Burning: pp Chains and CNO Cycles</title><link rel="stylesheet" href="../styles.css">
+<!-- Site icons and link previews (Task 29) -->
+<meta name="description" content="Week 5 of the NPTEL Nuclear Astrophysics course companion: Neutron reactions and hydrogen burning: pp chains and CNO cycles. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta name="theme-color" content="#080d18">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://nithixzh.github.io/nuclear-astrophysics-learning/week-05/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nuclear Astrophysics · NPTEL course companion">
+<meta property="og:title" content="Week 05 | Neutron Reactions and Hydrogen Burning: pp Chains and CNO Cycles"><meta property="og:url" content="https://nithixzh.github.io/nuclear-astrophysics-learning/week-05/">
+<meta property="og:description" content="Week 5 of the NPTEL Nuclear Astrophysics course companion: Neutron reactions and hydrogen burning: pp chains and CNO cycles. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta property="og:image" content="https://nithixzh.github.io/nuclear-astrophysics-learning/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nuclear Astrophysics: an interactive companion to the NPTEL course, with lessons, assignments, a formula handbook, a glossary and a final assessment.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="week2-page week4-page week5-page"><a class="skip-link" href="#topic-content">Skip to the lesson</a>
+<header class="site-header"><a class="brand" href="../"><span class="brand-mark">✦</span> NUCLEAR ASTROPHYSICS</a><span class="header-note">WEEK 05 · NPTEL COURSE COMPANION</span><nav class="site-tools" aria-label="Search and glossary"><a class="st-link st-search" href="../search/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="st-label">Search</span></a><a class="st-link st-glossary" href="../glossary/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="st-label">Glossary</span></a></nav></header>
+
+<main class="lesson-wrap lesson-layout"><h1 class="sr-only">Week 05: Neutron reactions and hydrogen burning: pp chains and CNO cycles</h1><nav class="topic-nav" aria-label="Week 5 topics">
+<div class="topic-nav-heading">WEEK 05 CONTENT</div>
+<button class="topic-button active" data-topic-target="overview">Module overview</button>
+<button class="topic-button" data-topic-target="neutrons">Neutron-induced reactions and the 1/v law</button>
+<button class="topic-button" data-topic-target="partialwaves">Higher partial waves and the energy window</button>
+<button class="topic-button" data-topic-target="stages">Nuclear burning stages</button>
+<button class="topic-button" data-topic-target="pp">Hydrogen burning and the p + p reaction</button>
+<button class="topic-button" data-topic-target="sunage">The p + p rate and the age of the Sun</button>
+<button class="topic-button" data-topic-target="deuterium">Deuterium burning</button>
+<button class="topic-button" data-topic-target="he3">³He burning and the pp-I chain</button>
+<button class="topic-button" data-topic-target="tdep">Temperature: pp chain versus CNO</button>
+<button class="topic-button" data-topic-target="chains">The three pp chains</button>
+<button class="topic-button" data-topic-target="cn">The CN cycle</button>
+<button class="topic-button" data-topic-target="cno">CNO bi-cycle and further cycles</button>
+<button class="topic-button" data-topic-target="hot">Hot CNO, NeNa and MgAl cycles</button>
+<button class="topic-button" data-topic-target="gamma">Shell model and gamma decay</button>
+<button class="topic-button" data-topic-target="references">References and source notes</button>
+<p class="topic-nav-hint">Choose a topic. Its lesson opens here.</p>
+</nav><div class="topic-content" id="topic-content">
+
+<!-- ============================================================ OVERVIEW -->
+<section class="outcomes topic-panel" data-topic="overview">
+<div class="eyebrow">WEEK 05 · MODULE 05</div>
+<h2 class="module-title">Neutron reactions and hydrogen burning: <span>pp chains and CNO cycles.</span></h2>
+<p>The module finishes the reaction types with neutron-induced non-resonant reactions, then begins the fourth part of the course: the burning stages of stars. Hydrogen burning comes first. Four protons become one <sup>4</sup>He nucleus, either through the pp chains or through the CNO cycles. The module ends with the shell model and gamma decay, which are needed to understand the (p,γ) reactions that run through all of hydrogen burning.</p>
+<p class="source-tag">SOURCE: PROF. ANIL KUMAR GOURISHETTY · NPTEL COURSE · MODULE 05, LECTURES 21–25 · TRANSCRIPT PRINTED PP. 204–266</p>
+<h2>By the end of this module you should be able to</h2>
+<ul>
+<li>Explain where stellar neutrons come from, why they are thermalised, and why their cross-sections follow the 1/v law, making ⟨σv⟩ independent of temperature.</li>
+<li>Describe how higher partial waves change the energy dependence of neutron cross-sections and the effective energy window.</li>
+<li>Explain why stars pass through distinct burning stages, and why hydrogen burning lasts so long and is seen in about 90 % of stars.</li>
+<li>Describe the p + p reaction (a weak-interaction process), its Q-value and energy sharing, and why its cross-section cannot be measured.</li>
+<li>Estimate the lifetime of a proton in the Sun and the Sun's hydrogen-burning lifetime from its luminosity.</li>
+<li>Derive the equilibrium abundances of deuterium and <sup>3</sup>He, and the energy released per p + p reaction.</li>
+<li>Describe the pp-I, pp-II and pp-III chains, their branching and their neutrino losses.</li>
+<li>Describe the CN cycle, the CNO bi-cycle, the hot CNO cycle and the NeNa and MgAl cycles, and explain why the pp chain dominates below about 20 MK and the CNO cycle above.</li>
+<li>Use spins and parities to find the allowed multipolarities (E1, M1, E2, …) of a gamma transition.</li>
+</ul>
+<h2>How to use this page</h2>
+<p>As before, the professor's original wording is <span class="src-flag" data-flag-ref="example">circled like this</span> wherever the transcript or a slide needs correcting or qualifying, with a numbered source note beside it. Material added to help explanation is labelled <span class="supp-tag">SUPPLEMENTARY</span>. Worked answers to the professor's questions are behind <em>Show answer</em> buttons. Most lessons have an animation or an interactive graph.</p>
+<aside class="source-note correction" id="note-example"><span class="source-note-badge">Example</span><div><strong>Correction</strong><p>A note shows what the lecture says, the checked value or formula, and how it was checked. All notes are collected under <em>References and source notes</em>.</p></div></aside>
+</section>
+
+<!-- ============================================================ 1. NEUTRONS -->
+<section class="lesson-card topic-panel" data-topic="neutrons" hidden>
+<div class="source-tag">LECTURE 21 · NEUTRON-INDUCED NON-RESONANT REACTIONS · PRINTED PP. 204–211</div>
+<h2>1. Neutron-induced reactions and the 1/v law</h2>
+<p>Charged-particle reactions (mainly with protons and α particles) synthesise the elements up to the iron peak. Almost all nuclei beyond the iron peak were made by neutron-induced reactions. Neutrons face no Coulomb barrier, so there is no Gamow peak for them; their reactions have other interesting features.</p>
+<h3>Where the neutrons come from</h3>
+<p>The neutrons are <strong>free</strong> neutrons, and free neutrons are not stable. The lecture contrasts their short lifetime, <span class="src-flag" data-flag-ref="n1">“about 10 minutes”</span>, with that of free protons, <span class="src-flag" data-flag-ref="n2">“expected to have around 1 billion years of life”</span>. So neutrons must be produced continuously in the star. The main sources are (α,n) reactions in the helium-burning phase:</p>
+<div class="equation"><sup>22</sup>Ne(α,n)<sup>25</sup>Mg, &nbsp; <sup>13</sup>C(α,n)<sup>16</sup>O, &nbsp; <sup>18</sup>O(α,n)<sup>21</sup>Ne</div>
+<aside class="source-note clarification" id="note-n1"><span class="source-note-badge">1</span><div><strong>Clarification</strong><p>“About 10 minutes” is the neutron's <em>half-life</em>, 10.2 min. Its <em>mean lifetime</em> is 878 s, about 14.6 min. Either way it is short compared with stellar timescales.</p><p class="source-note-ref">Source: Particle Data Group (2024): τ<sub>n</sub> = 878.4 ± 0.5 s; T<sub>1/2</sub> = τ ln 2 = 609 s.</p></div></aside>
+<aside class="source-note correction" id="note-n2"><span class="source-note-badge">2</span><div><strong>Correction</strong><p>The free proton is stable as far as is known: experiments searching for proton decay set lower limits on its lifetime of more than 10<sup>34</sup> years (Super-Kamiokande). It is not “around 1 billion years”; for comparison, the universe is about 1.4 × 10<sup>10</sup> years old.</p><p class="source-note-ref">Source: Particle Data Group, Review of Particle Physics (2024), proton partial mean life limits.</p></div></aside>
+<p>In the helium-burning core (with hydrogen still burning in a shell around it), these reactions release neutrons with energies of the order of MeV. Through elastic collisions with the surrounding nuclei the neutrons are <strong>thermalised</strong> within about 10<sup>−11</sup> s, after which their velocities follow the Maxwell–Boltzmann distribution. In the laboratory the same job is done by a <strong>moderator</strong>: water, heavy water or paraffin wax, materials rich in light nuclei such as hydrogen.</p>
+<div class="science-animation" data-thermal>
+  <div class="animation-heading"><strong>Animation: slowing a neutron down by elastic collisions</strong><span>SCHEMATIC · ENERGY LOSSES SAMPLED AT RANDOM</span></div>
+  <p>A fast neutron (gold) bounces off nuclei (grey). In each elastic collision it loses a random fraction of its energy; the lighter the target nucleus, the more it can lose. Choose the medium and press <em>Play</em>.</p>
+  <div class="calc-presets" role="group" aria-label="Medium"><button type="button" data-th-medium="star" class="active">Star (H and He), stop at kT = 26 keV</button><button type="button" data-th-medium="water">Water moderator (H), stop at 0.025 eV</button><button type="button" data-th-medium="graphite">Graphite moderator (C), stop at 0.025 eV</button></div>
+  <svg viewBox="0 0 660 240" role="img" aria-label="A neutron zigzagging between nuclei, losing energy at each collision." class="chart-svg" data-th-svg></svg>
+  <svg viewBox="0 0 660 200" role="img" aria-label="Neutron energy on a logarithmic scale after each collision, falling step by step to the thermal energy." class="chart-svg" data-th-chart></svg>
+  <div class="animation-controls"><button type="button" data-th-play>Play</button><button type="button" data-th-reset>Reset</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>Collisions so far</span><strong data-th-n></strong></div><div><span>Neutron energy</span><strong data-th-e></strong></div><div><span>Average number needed</span><strong data-th-avg></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> In an elastic collision with a nucleus of mass number A (isotropic in the centre-of-mass frame), the neutron keeps a fraction of its energy between α = [(A − 1)/(A + 1)]² and 1. On average ln E falls by ξ = 1 + [(A − 1)²/2A] ln[(A − 1)/(A + 1)] per collision: ξ = 1 for hydrogen, 0.725 for helium and 0.158 for carbon. The average number of collisions is ln(E<sub>0</sub>/E<sub>final</sub>)/ξ. Source: standard reactor physics, e.g. J. R. Lamarsh, Introduction to Nuclear Reactor Theory.</p>
+</div>
+<h3>The cross-section: a two-step process</h3>
+<p>A neutron-induced reaction X(n,a)Y (a = γ for radiative capture, or p, α, …) is treated as a two-step process, each step represented by a partial width:</p>
+<div class="equation">σ<sub>n</sub> = πƛ² Γ<sub>n</sub>(E<sub>n</sub>) Γ<sub>a</sub>(Q + E<sub>n</sub>) ≈ πƛ² Γ<sub>n</sub>(E<sub>n</sub>) Γ<sub>a</sub>(Q)</div>
+<p>The entrance width depends only on the neutron energy; the exit width depends on Q + E<sub>n</sub>. Since thermal neutron energies (about 30 keV) are much smaller than Q (MeV), the exit width is effectively constant. For s-wave neutrons (l = 0), which dominate at low energies:</p>
+<ol class="derivation">
+<li>ƛ² ∝ 1/E ∝ 1/v<sub>n</sub>².</li>
+<li>The s-wave entrance width is proportional to the neutron velocity: Γ<sub>n</sub> ∝ v<sub>n</sub>.</li>
+<li>So σ<sub>n</sub> ∝ (1/v<sub>n</sub>²) × v<sub>n</sub> = <strong>1/v<sub>n</sub></strong>: the famous <strong>1/v law</strong>, a smooth (non-resonant) energy dependence.</li>
+<li>Then σv is constant, and <strong>⟨σv⟩ = constant</strong>: the reaction rate per pair is, in principle, independent of temperature, and can be determined from σ measured at any single velocity.</li>
+</ol>
+<p>The 1/v law applies to (n,γ) and also to (n, charged particle) reactions, because the outgoing charged particles have high energies and their transmission through the barrier is roughly constant.</p>
+<figure class="lecture-figure"><img src="01-neutron-induced-reactions.jpg" alt="Lecture slide: neutron-induced non-resonant reactions, neutron sources, thermalisation and partial widths" loading="lazy"><figcaption>Neutron-induced non-resonant reactions. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 21 (printed p. 206).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="02-one-over-v-law.jpg" alt="Lecture slide: cross-section of neutron-induced reactions, the 1/v law and constant reaction rate" loading="lazy"><figcaption>The 1/v law and a temperature-independent ⟨σv⟩. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 21 (printed p. 210).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Stellar neutrons come from (α,n) reactions in helium burning, are thermalised in ~10<sup>−11</sup> s, and then follow the Maxwell–Boltzmann distribution. For s-wave neutrons σ ∝ 1/v, so ⟨σv⟩ is constant, independent of temperature. Neutron reactions matter mainly for nucleosynthesis, not for energy production.</div>
+</section>
+
+<!-- ============================================================ 2. PARTIAL WAVES -->
+<section class="lesson-card topic-panel" data-topic="partialwaves" hidden>
+<div class="source-tag">LECTURE 21 · HIGHER PARTIAL WAVES AND THE EFFECTIVE ENERGY WINDOW · PRINTED PP. 211–213</div>
+<h2>2. Higher partial waves and the effective energy window</h2>
+<p>The 1/v law fails when the s-wave neutrons are not at low energies, or when higher partial waves (l = 1, 2, …) contribute. For partial wave l the entrance width depends on energy as</p>
+<div class="equation">Γ<sub>l</sub> ∝ E<sup>l + 1/2</sup> &nbsp;⇒&nbsp; σ<sub>l</sub> ∝ (1/v²) Γ<sub>l</sub> ∝ E<sup>l − 1/2</sup>: &nbsp; σ<sub>0</sub> ∝ E<sup>−1/2</sup>, &nbsp; σ<sub>1</sub> ∝ E<sup>1/2</sup>, &nbsp; σ<sub>2</sub> ∝ E<sup>3/2</sup></div>
+<p>Inserting this into the reaction rate, the integrand becomes the <strong>effective energy window</strong> for neutrons:</p>
+<div class="equation">⟨σv⟩ = (8/πμ)<sup>1/2</sup> (kT)<sup>−3/2</sup> ∫₀<sup>∞</sup> E σ(E) e<sup>−E/kT</sup> dE &nbsp;∝&nbsp; ∫₀<sup>∞</sup> E<sup>l + 1/2</sup> e<sup>−E/kT</sup> dE</div>
+<p>As l increases, the maximum of the window shifts to higher energies. A typical thermal energy for neutron captures in stars is kT ≈ 30 keV.</p>
+<div class="science-animation" data-pw>
+  <div class="animation-heading"><strong>Explore: cross-sections and energy windows for l = 0, 1, 2</strong><span>σ<sub>l</sub> ∝ E<sup>l−1/2</sup> · WINDOW ∝ E<sup>l+1/2</sup>e<sup>−E/kT</sup></span></div>
+  <p>Top: how σ depends on energy for each partial wave (log scales, normalised at 30 keV). Bottom: the effective energy window for each l, each scaled to a peak of 1. Move kT to see the windows follow it.</p>
+  <div class="lc-key"><span><i class="key-line ni"></i>l = 0 (s-wave)</span><span><i class="key-line co"></i>l = 1 (p-wave)</span><span><i class="key-line sum"></i>l = 2 (d-wave)</span></div>
+  <svg viewBox="0 0 660 230" role="img" aria-label="Cross-section versus energy on logarithmic axes for l = 0, 1 and 2: falling as E to the minus one half, and rising as E to the one half and three halves." class="chart-svg" data-pw-xs></svg>
+  <svg viewBox="0 0 660 250" role="img" aria-label="Effective energy windows for l = 0, 1 and 2, peaking at one half, three halves and five halves of kT." class="chart-svg" data-pw-win></svg>
+  <div class="calc-grid"><label><span>kT (keV)</span> <input type="range" min="5" max="100" step="1" value="30" data-pw-kt><output data-pw-kt-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Window peak, l = 0</span><strong data-pw-p0></strong></div><div><span>l = 1</span><strong data-pw-p1></strong></div><div><span>l = 2</span><strong data-pw-p2></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Setting d(E<sup>l+1/2</sup>e<sup>−E/kT</sup>)/dE = 0 gives the peak of the window at E = (l + 1/2)kT.</p>
+</div>
+<h3>When ⟨σv⟩ is not constant</h3>
+<p>If ⟨σv⟩ is not constant, σv can be expanded in a Taylor series around E = 0 in powers of √E (that is, of v):</p>
+<div class="equation">σv = S(√E) ≈ S(0) + Ṡ(0)√E + ½S̈(0)E &nbsp;⇒&nbsp; σ(E) ≈ (μ/2E)<sup>1/2</sup> [ S(0) + Ṡ(0)√E + ½S̈(0)E ]</div>
+<p>Here S(0), Ṡ(0) and S̈(0) are the value and the first and second derivatives with respect to √E at zero energy. The first term alone is the 1/v law.</p>
+<figure class="lecture-figure"><img src="03-effective-energy-window.jpg" alt="Lecture slide: reaction rate integrand for different l values and the Taylor expansion of sigma v" loading="lazy"><figcaption>The effective energy window for neutrons. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 21 (printed p. 212); figure from C. Iliadis, Wiley-VCH.</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> For partial wave l, σ<sub>l</sub> ∝ E<sup>l−1/2</sup> and the effective energy window is E<sup>l+1/2</sup>e<sup>−E/kT</sup>, peaking at (l + ½)kT. If ⟨σv⟩ is not constant, σv is expanded in powers of √E.</div>
+</section>
+
+<!-- ============================================================ 3. BURNING STAGES -->
+<section class="lesson-card topic-panel" data-topic="stages" hidden>
+<div class="source-tag">LECTURES 21–22 · NUCLEAR BURNING STAGES · PRINTED PP. 213–222</div>
+<h2>3. Nuclear burning stages</h2>
+<p>A star is a network of nuclear processes, not a set of isolated reactions. The course has two goals: to understand how stars produce energy, and which reactions synthesise the elements. Both require following the network through the burning stages.</p>
+<ul>
+<li>The nuclides with the <strong>lowest Coulomb barrier</strong> (H, then He) burn first.</li>
+<li>When they are used up in the core, burning of the same fuel continues in a <strong>shell</strong> around the core: the fuel does not disappear completely.</li>
+<li>The <strong>total mass</strong> of the star decides which stages (H, He, C, Ne, O, Si) occur at all.</li>
+<li>The obvious first reactions all make unstable nuclei: p + p → <sup>2</sup>He, p + <sup>4</sup>He → <sup>5</sup>Li, <sup>4</sup>He + <sup>4</sup>He → <sup>8</sup>Be. Hydrogen burning must therefore proceed differently (Lesson 4).</li>
+</ul>
+<p>For a star of 25 solar masses (chosen because such stars help explain the solar-system abundances), the burning stages span about 2 orders of magnitude in central temperature and 8 orders of magnitude in central density. The durations are very different: hydrogen burning lasts 10<sup>6</sup>–10<sup>10</sup> years depending on the mass of the star, silicon burning only about a day. That is why about <strong>90 % of observed stars are burning hydrogen</strong>: the later stages are too brief to be caught often.</p>
+<h3>Energy released per gram of fuel</h3>
+<p>On the slide the energy released per gram is given as <span class="src-flag" data-flag-ref="s1">“≈ 6 × 10<sup>24</sup> MeV/g, 6 × 10<sup>23</sup> MeV/g, 3 × 10<sup>23</sup> MeV/g, 5 × 10<sup>17</sup> MeV/g”</span> for H, He, C and O burning; the transcript adds “much less for the oxygen”.</p>
+<aside class="source-note correction" id="note-s1"><span class="source-note-badge">3</span><div><strong>Correction</strong><p>Calculated from the Q-values (energy per reaction ÷ mass of fuel consumed × N<sub>A</sub>):</p>
+<div class="table-scroll"><table class="data-table"><caption>Energy released per gram of fuel</caption><thead><tr><th scope="col">Stage</th><th scope="col">Net process (Q)</th><th scope="col">MeV per gram</th></tr></thead><tbody>
+<tr><th scope="row">Hydrogen</th><td>4 <sup>1</sup>H → <sup>4</sup>He (26.73 MeV)</td><td>4.0 × 10<sup>24</sup></td></tr>
+<tr><th scope="row">Helium</th><td>3 <sup>4</sup>He → <sup>12</sup>C (7.27 MeV)</td><td>3.6 × 10<sup>23</sup></td></tr>
+<tr><th scope="row">Carbon</th><td><sup>12</sup>C + <sup>12</sup>C → <sup>20</sup>Ne + α (4.62 MeV)</td><td>1.2 × 10<sup>23</sup></td></tr>
+<tr><th scope="row">Oxygen</th><td><sup>16</sup>O + <sup>16</sup>O → <sup>28</sup>Si + α (9.59 MeV)</td><td>1.8 × 10<sup>23</sup></td></tr>
+</tbody></table></div>
+<p>Hydrogen burning releases about ten times more energy per gram than any later stage, but carbon and oxygen burning release about the same amount, not “much less”. The slide's oxygen value of 5 × 10<sup>17</sup> appears to be in erg/g (5 × 10<sup>17</sup> erg/g ≈ 3 × 10<sup>23</sup> MeV/g), and the hydrogen value is about 1.5 times too high.</p><p class="source-note-ref">Source: direct calculation from AME2020 mass excesses (1 u ↔ 6.022 × 10<sup>23</sup> per gram); C. Iliadis, Nuclear Physics of Stars (2015), ch. 5.</p></div></aside>
+<p>For hydrogen and helium burning almost all the energy is converted into light emitted from the surface. In the later stages a growing share is lost to neutrinos and antineutrinos, and this loss rises with temperature. Advanced burning stages synthesise nuclei with A ≈ 16–64; beyond the iron peak, synthesis is by neutron capture (s- and r-processes).</p>
+<figure class="lecture-figure"><img src="04-nuclear-burning-stages.jpg" alt="Lecture slide: nuclear burning stages, network of processes, lowest Coulomb barrier, unstable products of the first reactions" loading="lazy"><figcaption>Nuclear burning stages in stars. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 21 (printed p. 213).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="05-burning-durations-and-energy.jpg" alt="Lecture slide: energy per gram of fuel, duration of burning phases versus stellar mass, ninety per cent of stars burn hydrogen" loading="lazy"><figcaption>Durations of the burning phases and energy per gram. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 22 (printed p. 221); figure from C. Iliadis, Wiley-VCH.</span></figcaption></figure>
+<h3>The questions that open Lecture 22</h3>
+<p>The professor opens Lecture 22 with a list of questions: Which fuel releases more energy per gram consumed, and how does that relate to the Coulomb barrier? Which fuel is consumed most slowly, and why? How many observed stars are burning hydrogen? Can the age of the Sun be calculated from the p + p reaction? And how much energy is lost in each reaction to neutrinos?</p>
+<details class="physics-note show-answer"><summary>Short answers to the opening questions. Show answer</summary>
+  <p><strong>Energy per gram.</strong> Hydrogen, by far: about 4 × 10<sup>24</sup> MeV/g, roughly ten times any later stage (see the table in note 3). Fusing the lightest nuclei gains the most binding energy per nucleon.</p>
+  <p><strong>Coulomb barrier and burning order.</strong> Fuels with a low barrier (Z<sub>1</sub>Z<sub>2</sub> small) burn at lower temperature, so they burn first. Each later fuel has a higher barrier and needs a hotter core, and all of them release far less energy per gram than hydrogen.</p>
+  <p><strong>Slowest fuel.</strong> Hydrogen. Its first step, p + p → d + e<sup>+</sup> + ν, needs the weak interaction, so a proton survives about 10<sup>10</sup> years (Lesson 5). Hydrogen also releases the most energy per gram, so a star needs to burn less of it per second to shine. The later stages burn fast, under higher temperatures and growing neutrino losses: silicon burning lasts about a day.</p>
+  <p><strong>How many stars burn hydrogen.</strong> About 90 % of observed stars. A star spends most of its life burning hydrogen, so at any moment most stars are caught in that stage. The figure is tentative because it depends on the mix of stellar masses observed.</p>
+  <p><strong>Age of the Sun.</strong> Yes: from the luminosity and Q<sub>eff</sub> = 26.2 MeV, the Sun converts about 6 × 10<sup>11</sup> kg of hydrogen per second and can burn for about 10<sup>10</sup> years (Lesson 5).</p>
+  <p><strong>Energy lost to neutrinos.</strong> On average 0.263 MeV per p + p reaction, so about 0.53 MeV (2 %) of the 26.73 MeV in the pp-I chain; more in pp-II (4 %) and pp-III (28 %) (Lessons 4 and 9).</p>
+</details>
+<div class="recap"><strong>Recap.</strong> Stars burn the fuel with the lowest Coulomb barrier first, then continue it in a shell while the core moves on. The mass decides which stages occur. Hydrogen burning releases ~4 × 10<sup>24</sup> MeV/g, about ten times any later stage, and lasts by far the longest, so ~90 % of stars are seen burning hydrogen.</div>
+</section>
+
+<!-- ============================================================ 4. P + P -->
+<section class="lesson-card topic-panel" data-topic="pp" hidden>
+<div class="source-tag">LECTURE 22 · HYDROGEN BURNING AND THE p + p REACTION · PRINTED PP. 222–226</div>
+<h2>4. Hydrogen burning and the p + p reaction</h2>
+<p>Hydrogen burning is the fusion of four protons into a <sup>4</sup>He nucleus:</p>
+<div class="equation">4 <sup>1</sup>H → <sup>4</sup>He + 2e<sup>+</sup> + 2ν, &nbsp;&nbsp; Q = 26.731 MeV</div>
+<p>(calculated from mass excesses, including the annihilation of the two positrons). A simultaneous collision of four protons is far too improbable to explain the observed <sup>4</sup>He abundance, so the process goes in steps, through the <strong>pp chains</strong> or the <strong>CNO cycle</strong>. The pp chain operates at temperatures of about 8–55 MK; the lecture gives the Sun's interior as an example at <span class="src-flag" data-flag-ref="h1">“50 MK”</span>.</p>
+<aside class="source-note correction" id="note-h1"><span class="source-note-badge">4</span><div><strong>Correction</strong><p>The temperature at the centre of the Sun is about 15.7 MK (1.57 × 10<sup>7</sup> K), as the slide states (“Ex: 15 MK for Sun's interior”). 50 MK would be far too hot: at that temperature the CNO cycle would dominate (Lesson 8).</p><p class="source-note-ref">Source: Lecture 22 slide (printed p. 223); standard solar model (J. N. Bahcall et al., Astrophys. J. 621, L85 (2005)).</p></div></aside>
+<h3>Why p + p → d + e<sup>+</sup> + ν</h3>
+<p>The strong and electromagnetic options all produce unbound nuclei (<sup>2</sup>He, and <sup>3</sup>Li or <sup>5</sup>Li with a third particle). The only way forward is for one proton to turn into a neutron during the collision, a <strong>weak-interaction</strong> process:</p>
+<div class="equation">p + p → d + e<sup>+</sup> + ν, &nbsp;&nbsp; Q = 1.44 MeV (including the 1.02 MeV annihilation energy of the positron)</div>
+<ul>
+<li>The kinetic energy shared by the positron and the neutrino is Q − 2m<sub>0</sub>c² = 1.44 − 1.02 = 0.42 MeV.</li>
+<li>From Fermi's golden rule (density of final states), the neutrino carries on average <strong>0.263 MeV</strong>; this is the energy lost from the star per p + p reaction.</li>
+<li>An alternative, the <strong>pep</strong> reaction p + e<sup>−</sup> + p → d + ν (Q = 1.44 MeV), emits mono-energetic 1.44 MeV neutrinos, useful for solar-neutrino detection. Its rate is much lower, <span class="src-flag" data-flag-ref="h2">“by 4 order of magnitude”</span> according to the slide, so it plays no significant role in hydrogen burning.</li>
+</ul>
+<aside class="source-note clarification" id="note-h2"><span class="source-note-badge">5</span><div><strong>Clarification</strong><p>In the Sun the pep reaction occurs about once for every 400 p + p reactions (standard solar model fluxes: pep 1.44 × 10<sup>8</sup> cm<sup>−2</sup> s<sup>−1</sup>, pp 5.98 × 10<sup>10</sup> cm<sup>−2</sup> s<sup>−1</sup>, a ratio of 0.24 %). That is between two and three orders of magnitude, not four. The conclusion, that pep is unimportant for energy production, is unchanged.</p><p class="source-note-ref">Source: J. N. Bahcall, A. M. Serenelli and S. Basu, Astrophys. J. 621, L85 (2005).</p></div></aside>
+<div class="science-animation" data-ppr>
+  <div class="animation-heading"><strong>Animation: one p + p reaction and where its energy goes</strong><span>SCHEMATIC · STEP BY STEP</span></div>
+  <p>Press <em>Play</em> or step through. Follow the 1.44 MeV: what stays in the star and what escapes.</p>
+  <svg viewBox="0 0 660 260" role="img" aria-label="Two protons fuse to a deuteron, a positron and a neutrino; the positron annihilates with an electron into two gamma rays; the neutrino escapes." class="chart-svg" data-ppr-svg></svg>
+  <div class="animation-controls"><button type="button" data-ppr-play>Play</button><button type="button" data-ppr-prev>◀ Back</button><button type="button" data-ppr-next>Next ▶</button><button type="button" data-ppr-reset>Reset</button></div>
+  <div class="animation-readout" data-ppr-readout></div>
+</div>
+<figure class="lecture-figure"><img src="06-hydrogen-burning.jpg" alt="Lecture slide: hydrogen burning, Q value 26.731 MeV, p plus p by the weak interaction, and the pep reaction" loading="lazy"><figcaption>Hydrogen burning and the p + p reaction. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 22 (printed p. 223).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="07-positron-neutrino-energies.jpg" alt="Lecture slide: density of states for the positron and neutrino from Fermi's golden rule, cross-section of p plus p at 1 MeV" loading="lazy"><figcaption>Energy sharing between positron and neutrino. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 22 (printed p. 225).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> 4p → <sup>4</sup>He releases 26.73 MeV. The first step, p + p → d + e<sup>+</sup> + ν (Q = 1.44 MeV), is a weak-interaction process; 0.42 MeV is shared by e<sup>+</sup> and ν, the neutrino carrying 0.263 MeV on average out of the star. The pep reaction is rare.</div>
+</section>
+
+<!-- ============================================================ 5. RATE AND AGE -->
+<section class="lesson-card topic-panel" data-topic="sunage" hidden>
+<div class="source-tag">LECTURE 22 · THE p + p RATE AND THE AGE OF THE SUN · PRINTED PP. 226–229</div>
+<h2>5. The p + p rate and the age of the Sun</h2>
+<h3>Why p + p cannot be measured</h3>
+<p>Theoretically, the p + p cross-section at a laboratory proton energy of 1 MeV is of the order of 10<sup>−47</sup> cm². With a 1 mA proton beam on a thick hydrogen target (10<sup>23</sup> atoms/cm²) the lecture estimates <strong>one reaction in 10<sup>6</sup> years</strong>, and thousands of events would be needed to measure a cross-section. With present facilities there is no hope of a direct measurement; the rate is calculated from weak-interaction theory.</p>
+<p>p + p is a non-resonant reaction with an extrapolated S(0) of the order of 10<sup>−22</sup> keV b. At T<sub>6</sub> = 15 (the solar interior) this gives ⟨σv⟩<sub>pp</sub> ≈ 10<sup>−43</sup> cm³ s<sup>−1</sup>.</p>
+<h3>How long does a proton survive?</h3>
+<p>With X<sub>H</sub> = X<sub>He</sub> = 0.5 and ρ = 100 g cm<sup>−3</sup>, the mean lifetime of a proton against p + p is τ = 1/(N<sub>H</sub>⟨σv⟩<sub>pp</sub>) ≈ <strong>10<sup>10</sup> years</strong>, comparable to the age of the oldest known stars. This is why stars consume their hydrogen so slowly. The next reactions, p + d → <sup>3</sup>He + γ and <sup>3</sup>He + <sup>3</sup>He → <sup>4</sup>He + 2p, proceed through the electromagnetic and strong interactions and are much faster, so the overall rate of the pp-I chain is governed by p + p.</p>
+<figure class="lecture-figure"><img src="08-pp-rate-and-lifetime.jpg" alt="Lecture slide: S-factor and reaction rate of p plus p at T6 equal 15, mean lifetime of hydrogen of ten billion years" loading="lazy"><figcaption>The p + p rate and the lifetime of hydrogen. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 22 (printed p. 227).</span></figcaption></figure>
+<h3>The age of the Sun</h3>
+<ol class="derivation">
+<li>Each conversion 4p → <sup>4</sup>He emits two neutrinos carrying 2 × 0.263 = 0.526 MeV, so the energy deposited is 26.73 − 0.53 ≈ <strong>26.2 MeV</strong>.</li>
+<li>The Sun's luminosity is L<sub>☉</sub> ≈ 2.4 × 10<sup>39</sup> MeV s<sup>−1</sup>, so the number of conversions is L<sub>☉</sub>/26.2 MeV ≈ 10<sup>38</sup> per second.</li>
+<li>Each uses four protons: about 6 × 10<sup>11</sup> kg (≈ 616 million tonnes) of hydrogen become helium every second.</li>
+<li>With M<sub>☉</sub> = 2 × 10<sup>30</sup> kg, a uniform burning rate gives an upper limit of about 10<sup>11</sup> years.</li>
+<li>Only the interior burns, about 10 % of the hydrogen, so the hydrogen-burning lifetime is about <strong>10<sup>10</sup> years</strong>. The Sun's present age, 4.5 × 10<sup>9</sup> years, makes it a middle-aged star.</li>
+</ol>
+<div class="calc-widget" data-sunage>
+  <div class="animation-heading"><strong>Calculator: the Sun's hydrogen budget</strong><span>N = L/Q<sub>eff</sub> · τ = f M/(4m<sub>p</sub>N)</span></div>
+  <div class="calc-grid">
+    <label><span>Luminosity (10<sup>39</sup> MeV s<sup>−1</sup>)</span> <input type="range" min="0.5" max="10" step="0.1" value="2.4" data-sa-l><output data-sa-l-out></output></label>
+    <label><span>Mass (solar masses)</span> <input type="range" min="0.5" max="3" step="0.05" value="1" data-sa-m><output data-sa-m-out></output></label>
+    <label><span>Fraction of the mass burned</span> <input type="range" min="0.01" max="0.5" step="0.01" value="0.1" data-sa-f><output data-sa-f-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>4p → <sup>4</sup>He per second</span><strong data-sa-n></strong></div><div><span>Hydrogen converted per second</span><strong data-sa-kg></strong></div><div><span>Upper limit (all mass)</span><strong data-sa-up></strong></div><div><span>Hydrogen-burning lifetime</span><strong data-sa-life></strong></div></div>
+  <p class="note">Q<sub>eff</sub> = 26.2 MeV, m<sub>p</sub> = 1.6726 × 10<sup>−27</sup> kg, M<sub>☉</sub> = 2 × 10<sup>30</sup> kg (as in the lecture). Try a star with more mass and a much higher luminosity: massive stars live far shorter lives.</p>
+</div>
+<figure class="lecture-figure"><img src="09-age-of-the-sun.jpg" alt="Lecture slide: calculation of the age of the Sun from its luminosity" loading="lazy"><figcaption>Calculation of the age of the Sun. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 22 (printed p. 228).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Check the numbers: the proton lifetime and the 10<sup>6</sup> years. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> <strong>Proton lifetime.</strong> N<sub>H</sub> = ρX<sub>H</sub>N<sub>A</sub>/M<sub>H</sub> = 100 × 0.5 × 6.022 × 10<sup>23</sup>/1.008 = 3.0 × 10<sup>25</sup> cm<sup>−3</sup>. τ = 1/(3.0 × 10<sup>25</sup> × 10<sup>−43</sup>) = 3.3 × 10<sup>17</sup> s = 1.1 × 10<sup>10</sup> years. (For identical particles each reaction removes two protons, but the factor 2 cancels against the 1/2 in the rate, as in Week 3.)</p>
+  <p><strong>The laboratory estimate.</strong> 1 mA is 6.2 × 10<sup>15</sup> protons per second. If every proton crossed 10<sup>23</sup> atoms/cm² at the full 1 MeV cross-section of 10<sup>−47</sup> cm², the rate would be 6.2 × 10<sup>15</sup> × 10<sup>23</sup> × 10<sup>−47</sup> ≈ 6 × 10<sup>−9</sup> s<sup>−1</sup>, one reaction every 5 years or so. In a thick target, however, the protons slow down as they travel, and the cross-section falls steeply with energy, so the real yield is far smaller still. Either way, collecting thousands of events is out of the question.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> σ<sub>pp</sub> is far too small to measure. At 15 MK ⟨σv⟩<sub>pp</sub> ≈ 10<sup>−43</sup> cm³ s<sup>−1</sup>, giving a proton lifetime of ~10<sup>10</sup> years. With Q<sub>eff</sub> = 26.2 MeV the Sun converts ~6 × 10<sup>11</sup> kg of hydrogen per second and can burn for ~10<sup>10</sup> years.</div>
+</section>
+
+<!-- ============================================================ 6. DEUTERIUM -->
+<section class="lesson-card topic-panel" data-topic="deuterium" hidden>
+<div class="source-tag">LECTURE 23 · DEUTERIUM BURNING · PRINTED PP. 231–236</div>
+<h2>6. Deuterium burning</h2>
+<p>The pp-I chain is p + p → d + e<sup>+</sup> + ν, then p + d → <sup>3</sup>He + γ, then <sup>3</sup>He + <sup>3</sup>He → <sup>4</sup>He + 2p. Deuterium, once made, can in principle be destroyed in several exothermic ways:</p>
+<div class="table-scroll"><table class="data-table"><caption>Reactions that can destroy deuterium (lecture slide)</caption><thead><tr><th scope="col">Reaction</th><th scope="col">Q (MeV)</th></tr></thead><tbody>
+<tr><th scope="row">p + d → <sup>3</sup>He + γ</th><td>5.5</td></tr><tr><th scope="row">d + d → <sup>4</sup>He + γ</th><td>23.8</td></tr><tr><th scope="row">d + d → p + t</th><td>4.03</td></tr><tr><th scope="row">d + d → <sup>3</sup>He + n</th><td>3.27</td></tr><tr><th scope="row"><sup>3</sup>He + d → <sup>4</sup>He + p</th><td>18.35</td></tr><tr><th scope="row"><sup>3</sup>He + d → <sup>5</sup>Li + γ</th><td>16.38</td></tr><tr><th scope="row"><sup>4</sup>He + d → <sup>6</sup>Li + γ</th><td>1.47</td></tr></tbody></table></div>
+<p>Protons are by far the most abundant partners, so <strong>p + d → <sup>3</sup>He + γ</strong> dominates (the γ ray, about 5.5 MeV, is what experiments detect). The abundance of deuterium then follows production minus destruction:</p>
+<div class="equation">dD/dt = r<sub>pp</sub> − r<sub>pd</sub> = (H²/2)⟨σv⟩<sub>pp</sub> − H D ⟨σv⟩<sub>pd</sub></div>
+<p>This system regulates itself: if D is too high, destruction wins; if too low, production wins. It reaches quasi-equilibrium, dD/dt = 0:</p>
+<div class="equation">(D/H)<sub>e</sub> = ⟨σv⟩<sub>pp</sub> / (2⟨σv⟩<sub>pd</sub>)</div>
+<p>p + p is a weak process and p + d an electromagnetic one, so the ratio is tiny: about 10<sup>−18</sup> at T<sub>6</sub> = 5. In the solar interior a deuteron survives only about <strong>1.6 s</strong> against protons, compared with 10<sup>10</sup> years for a proton against p + p. The ratio of these lifetimes reflects the relative strengths of the interactions involved. Destruction by <sup>3</sup>He has a reaction rate per pair 10<sup>7</sup> times larger, but <sup>3</sup>He is so scarce that the deuteron's lifetime against it is about 10<sup>4</sup> s: negligible.</p>
+<p>Observed interstellar D/H is about 10<sup>−5</sup>, far above the stellar equilibrium value. The lecture calls this <span class="src-flag" data-flag-ref="d1">“one of the interesting puzzles in nuclear astrophysics on which work is going on”</span>, pointing to deuterium made before the stars formed.</p>
+<aside class="source-note clarification" id="note-d1"><span class="source-note-badge">6</span><div><strong>Clarification</strong><p>The origin of the observed deuterium is well established: it was made in the first minutes after the Big Bang (Big Bang nucleosynthesis). Stars only destroy deuterium, as this lesson shows. The measured primordial value, D/H ≈ 2.5 × 10<sup>−5</sup>, agrees with the baryon density measured from the cosmic microwave background, and is one of the key tests of Big Bang cosmology. Research continues on the precise value, not on where deuterium comes from.</p><p class="source-note-ref">Source: R. J. Cooke et al., Astrophys. J. 855, 102 (2018); Particle Data Group (2024), Big-Bang nucleosynthesis review.</p></div></aside>
+<figure class="lecture-figure"><img src="11-deuterium-burning.jpg" alt="Lecture slide: reactions destroying deuterium with Q-values, rate equation and equilibrium D over H" loading="lazy"><figcaption>Deuterium burning. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 23 (printed p. 233).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Derive (D/H)<sub>e</sub>. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span></p>
+  <ol class="derivation">
+    <li>Production: two identical protons, so r<sub>pp</sub> = H·H⟨σv⟩<sub>pp</sub>/(1 + δ) = (H²/2)⟨σv⟩<sub>pp</sub>; each reaction makes one deuteron.</li>
+    <li>Destruction: r<sub>pd</sub> = H D ⟨σv⟩<sub>pd</sub>; each reaction removes one deuteron.</li>
+    <li>Equilibrium: (H²/2)⟨σv⟩<sub>pp</sub> = H D ⟨σv⟩<sub>pd</sub> ⇒ D/H = ⟨σv⟩<sub>pp</sub>/(2⟨σv⟩<sub>pd</sub>).</li>
+    <li>In terms of lifetimes against protons, τ<sub>p</sub>(D) = 1/(H⟨σv⟩<sub>pd</sub>) and τ<sub>p</sub>(H) = 1/(H⟨σv⟩<sub>pp</sub>), so D/H = τ<sub>p</sub>(D)/[2τ<sub>p</sub>(H)]. With 1.6 s and about 3 × 10<sup>17</sup> s (10<sup>10</sup> years): D/H ≈ 3 × 10<sup>−18</sup>.</li>
+  </ol>
+</details>
+<div class="recap"><strong>Recap.</strong> Deuterium is destroyed mainly by p + d → <sup>3</sup>He + γ. Its abundance self-regulates to (D/H)<sub>e</sub> = ⟨σv⟩<sub>pp</sub>/2⟨σv⟩<sub>pd</sub> ~ 10<sup>−18</sup>; a deuteron lives ~1.6 s in the Sun. Observed deuterium is primordial.</div>
+</section>
+
+<!-- ============================================================ 7. HELIUM-3 -->
+<section class="lesson-card topic-panel" data-topic="he3" hidden>
+<div class="source-tag">LECTURE 23 · ³He BURNING AND COMPLETION OF THE pp-I CHAIN · PRINTED PP. 236–242</div>
+<h2>7. <sup>3</sup>He burning and the pp-I chain</h2>
+<p><sup>3</sup>He, made by p + d, can be destroyed by d + <sup>3</sup>He (→ <sup>4</sup>He + p, or <sup>5</sup>Li + γ), by <sup>3</sup>He + <sup>3</sup>He (→ <sup>4</sup>He + 2p, Q = 12.86 MeV, or <sup>6</sup>Be + γ), or by <sup>4</sup>He + <sup>3</sup>He → <sup>7</sup>Be + γ. The S(0) values make d + <sup>3</sup>He and <sup>3</sup>He + <sup>3</sup>He the key candidates, but deuterium is destroyed so fast (1.6 s) that its abundance is far below that of <sup>3</sup>He. So <strong><sup>3</sup>He + <sup>3</sup>He → <sup>4</sup>He + 2p</strong> is the main destruction route.</p>
+<p>Why not the far more abundant protons? The reaction <sup>3</sup>He(p,γ)<sup>4</sup>Li has a negative Q-value, given on the slide as <span class="src-flag" data-flag-ref="l1">“−2.5 MeV”</span>, and <sup>4</sup>Li is not particle-stable.</p>
+<aside class="source-note correction" id="note-l1"><span class="source-note-badge">7</span><div><strong>Correction (value)</strong><p>From the atomic mass evaluation, Q = Δ(<sup>1</sup>H) + Δ(<sup>3</sup>He) − Δ(<sup>4</sup>Li) = 7.289 + 14.931 − 25.32 = −3.10 MeV. The conclusion is unchanged: the reaction is endothermic and <sup>4</sup>Li is unbound, so protons cannot complete the chain this way.</p><p class="source-note-ref">Source: AME2020 (M. Wang et al., Chinese Phys. C 45, 030003 (2021)).</p></div></aside>
+<h3>Equilibrium of <sup>3</sup>He</h3>
+<div class="equation">d(<sup>3</sup>He)/dt = H D⟨σv⟩<sub>12</sub> − 2·(<sup>3</sup>He)²⟨σv⟩<sub>33</sub>/2 &nbsp;⇒&nbsp; (using (D/H)<sub>e</sub>) &nbsp; d(<sup>3</sup>He)/dt = H²⟨σv⟩<sub>11</sub>/2 − (<sup>3</sup>He)²⟨σv⟩<sub>33</sub></div>
+<p>The factor 2 in the numerator is because each <sup>3</sup>He + <sup>3</sup>He reaction removes two nuclei; the 2 in the denominator corrects for identical particles. Again the system is self-regulating, and at quasi-equilibrium</p>
+<div class="equation">(<sup>3</sup>He/H)<sub>e</sub> = [ ⟨σv⟩<sub>11</sub> / (2⟨σv⟩<sub>33</sub>) ]<sup>1/2</sup></div>
+<p>With X<sub>H</sub> = X<sub>He</sub> = 0.5 and ρ = 100 g cm<sup>−3</sup>, the lifetime of <sup>3</sup>He against <sup>3</sup>He at solar temperatures is about 10<sup>5</sup> years, much longer than the deuteron's 1.6 s.</p>
+<h3>Energy per p + p reaction</h3>
+<ol class="derivation">
+<li>Three protons → <sup>3</sup>He (p + p, then p + d): Q = 1.44 + 5.49 = 6.936 MeV; minus the 0.263 MeV neutrino: <strong>6.673 MeV</strong> deposited per p + p reaction.</li>
+<li><sup>3</sup>He + <sup>3</sup>He → <sup>4</sup>He + 2p: 12.860 MeV.</li>
+<li>At equilibrium, d(<sup>3</sup>He)/dt = 0 gives 2r<sub>33</sub> = r<sub>11</sub>: one <sup>3</sup>He + <sup>3</sup>He reaction for every two p + p reactions.</li>
+<li>Energy production: ε = 6.673 r<sub>11</sub> + 12.860 r<sub>33</sub> = (6.673 + 6.430) r<sub>11</sub> = <strong>13.103 r<sub>11</sub> MeV cm<sup>−3</sup> s<sup>−1</sup></strong>.</li>
+<li>Check: per <sup>4</sup>He (two p + p reactions), 2 × 13.103 = 26.2 MeV, the effective Q-value.</li>
+</ol>
+<div class="science-animation" data-ppi>
+  <div class="animation-heading"><strong>Animation: building one <sup>4</sup>He nucleus in the pp-I chain</strong><span>SCHEMATIC · NOT TO SCALE IN TIME</span></div>
+  <p>Six protons enter; one <sup>4</sup>He and two protons leave. Step through or press <em>Play</em>, and watch the energy and neutrino bookkeeping.</p>
+  <svg viewBox="0 0 660 300" role="img" aria-label="Protons combine into deuterons, then helium-3 nuclei, which fuse into helium-4 and release two protons." class="chart-svg" data-ppi-svg></svg>
+  <div class="animation-controls"><button type="button" data-ppi-play>Play</button><button type="button" data-ppi-prev>◀ Back</button><button type="button" data-ppi-next>Next ▶</button><button type="button" data-ppi-reset>Reset</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>Protons used</span><strong data-ppi-p></strong></div><div><span>Energy released</span><strong data-ppi-e></strong></div><div><span>Carried off by neutrinos</span><strong data-ppi-nu></strong></div></div>
+  <div class="animation-readout" data-ppi-readout></div>
+</div>
+<figure class="lecture-figure"><img src="12-helium-3-burning.jpg" alt="Lecture slide: helium-3 burning reactions with Q values and why protons cannot complete the chain" loading="lazy"><figcaption><sup>3</sup>He burning and completion of the pp-I chain. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 23 (printed p. 237).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="13-lifetimes-at-equilibrium.jpg" alt="Lecture slide: lifetimes at equilibrium versus stellar temperature for reactions of the pp chains" loading="lazy"><figcaption>Lifetimes at equilibrium versus temperature (X<sub>H</sub> = X<sub>He</sub> = 0.5, ρ = 100 g cm<sup>−3</sup>). <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 23 (printed p. 240); figure from Rolfs and Rodney.</span></figcaption></figure>
+<figure class="lecture-figure"><img src="14-energy-from-pp.jpg" alt="Lecture slide: energy production via the p plus p reaction, 13.103 times r11" loading="lazy"><figcaption>Energy production via the pp-I chain. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 23 (printed p. 241).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> <sup>3</sup>He is destroyed mainly by <sup>3</sup>He + <sup>3</sup>He → <sup>4</sup>He + 2p; protons cannot do it because <sup>4</sup>Li is unbound. At equilibrium (<sup>3</sup>He/H)<sub>e</sub> = [⟨σv⟩<sub>11</sub>/2⟨σv⟩<sub>33</sub>]<sup>1/2</sup>, 2r<sub>33</sub> = r<sub>11</sub>, and the pp-I chain yields ε = 13.103 r<sub>11</sub> MeV cm<sup>−3</sup> s<sup>−1</sup>.</div>
+</section>
+
+<!-- ============================================================ 8. TEMPERATURE -->
+<section class="lesson-card topic-panel" data-topic="tdep" hidden>
+<div class="source-tag">LECTURES 23–24 · TEMPERATURE DEPENDENCE: pp CHAIN VERSUS CNO · PRINTED PP. 230–232, 244–246</div>
+<h2>8. Temperature: pp chain versus CNO cycle</h2>
+<p>The energy production follows the non-resonant rate (Week 4):</p>
+<div class="equation">ε ∝ ⟨σv⟩ ∝ T<sup>−2/3</sup> e<sup>−τ</sup>, &nbsp;&nbsp; τ = 3E<sub>0</sub>/kT = 42.46 (Z<sub>1</sub>²Z<sub>2</sub>²μ/T<sub>6</sub>)<sup>1/3</sup></div>
+<p>For the pp chain the slowest step is p + p (Z<sub>1</sub>Z<sub>2</sub> = 1); for the CNO cycle it is p + <sup>14</sup>N (Z<sub>1</sub>Z<sub>2</sub> = 7). The CNO rate therefore rises far more steeply with temperature. Up to about T<sub>6</sub> ≈ 20 the pp chain dominates; above that the CNO cycle takes over.</p>
+<ul>
+<li>The pp chain is the main energy source of the Sun and of stars with masses up to about one solar mass.</li>
+<li>On the main sequence the central temperature increases with mass. More massive stars therefore burn their fuel faster (through the CNO cycle), produce more energy, and have shorter lives: temperature, mass, fuel consumption rate, energy production and lifetime are all linked (see the H-R diagram and mass–luminosity relation, Week 2).</li>
+</ul>
+<div class="science-animation" data-ppcno>
+  <div class="animation-heading"><strong>Explore: where does the CNO cycle take over?</strong><span>ε ∝ T<sup>−2/3</sup>e<sup>−τ</sup> · LOG SCALE</span></div>
+  <p>The two curves use the Gamow-peak temperature dependence for p + p and for p + <sup>14</sup>N. Their relative height depends on how much carbon, nitrogen and oxygen the star contains: move the slider to change it and watch the crossover temperature move.</p>
+  <div class="lc-key"><span><i class="key-line ni"></i>pp chain</span><span><i class="key-line co"></i>CNO cycle</span></div>
+  <svg viewBox="0 0 660 280" role="img" aria-label="Energy production versus temperature on a logarithmic scale for the pp chain and the CNO cycle; the CNO curve is steeper and crosses the pp curve near 18 million kelvin." class="chart-svg" data-pc-svg></svg>
+  <div class="calc-grid"><label><span>CNO abundance relative to the Sun</span> <input type="range" min="-2" max="1" step="0.01" value="0" data-pc-z><output data-pc-z-out></output></label><label><span>Temperature T<sub>6</sub></span> <input type="range" min="5" max="40" step="0.5" value="15.5" data-pc-t><output data-pc-t-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Crossover temperature</span><strong data-pc-x></strong></div><div><span>ε<sub>CNO</sub>/ε<sub>pp</sub> at T</span><strong data-pc-r></strong></div><div><span>Power-law index ν: pp / CNO</span><strong data-pc-nu></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The exponents are exact Gamow-peak values (τ = 33.8/T<sub>6</sub><sup>1/3</sup> for p + p and 152.3/T<sub>6</sub><sup>1/3</sup> for p + <sup>14</sup>N). The relative normalisation is chosen so that, for solar composition, the curves cross at about 18 MK, as found in detailed calculations (R. Kippenhahn, A. Weigert and A. Weiss, Stellar Structure and Evolution, 2nd ed., 2012); the lecture rounds this to about 20 MK. The CNO energy rate is proportional to the abundance of C, N and O.</p>
+  <p class="note anim-caveat"><strong>Please note:</strong> this graph is a simplified model, not an accurate stellar calculation. It follows only the Gamow-peak temperature dependence of the slowest reaction in each process, at a single temperature, density and composition. In the Sun, for example, the CNO cycle supplies only about 1 % of the energy, less than the curves suggest at 15.7 MK, because most of the Sun's energy comes from cooler parts of the core where the CNO cycle is much weaker. For the full picture, refer to C. Iliadis, <em>Nuclear Physics of Stars</em> (2nd ed., Wiley-VCH, 2015), chapter 5.</p>
+</div>
+<h3>How long does <sup>3</sup>He take to reach equilibrium?</h3>
+<p>Define f as the <sup>3</sup>He abundance at time t relative to its equilibrium value, and t<sub>f</sub> as the time to reach f = 99 %. For X<sub>H</sub> = X<sub>He</sub> = 0.5 and ρ = 100 g cm<sup>−3</sup>, t<sub>f</sub> falls from about 10<sup>25</sup> years at T<sub>6</sub> ≈ 1 to about 10<sup>5</sup> years at T<sub>6</sub> ≈ 30. It can be comparable to the age of the star, so the <sup>3</sup>He abundance (and hence the energy output of the pp chain) depends on the star's age. In the Sun, the lecture notes, only after about 10<sup>6</sup> years is there enough <sup>3</sup>He for <sup>3</sup>He(<sup>3</sup>He,2p)<sup>4</sup>He to operate at its maximum rate.</p>
+<figure class="lecture-figure"><img src="10-temperature-dependence-pp.jpg" alt="Lecture slide: temperature dependence of energy production, pp chain versus CNO cycle" loading="lazy"><figcaption>Temperature dependence: pp chain versus CNO cycle. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 23 (printed p. 231).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="15-helium-3-equilibrium-time.jpg" alt="Lecture slide: time required for helium-3 to reach 99 per cent of its equilibrium abundance versus temperature" loading="lazy"><figcaption>Time for <sup>3</sup>He to reach 99 % of equilibrium. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 24 (printed p. 245); figure from Rolfs and Rodney.</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> ε ∝ T<sup>−2/3</sup>e<sup>−τ</sup>, with τ set by the slowest reaction: p + p for the pp chain, p + <sup>14</sup>N for CNO. The CNO cycle is far more temperature-sensitive and takes over above roughly 18–20 MK, so it powers stars more massive than the Sun.</div>
+</section>
+
+<!-- ============================================================ 9. THREE CHAINS -->
+<section class="lesson-card topic-panel" data-topic="chains" hidden>
+<div class="source-tag">LECTURE 24 · THE pp-I, pp-II AND pp-III CHAINS · PRINTED PP. 246–251</div>
+<h2>9. The three pp chains</h2>
+<p>After p + p → d + e<sup>+</sup> + ν and d + p → <sup>3</sup>He + γ, the chain branches:</p>
+<ul>
+<li><strong>pp-I</strong> (86 % in the Sun): <sup>3</sup>He + <sup>3</sup>He → <sup>4</sup>He + 2p.</li>
+<li>14 %: <sup>3</sup>He + <sup>4</sup>He → <sup>7</sup>Be + γ, which then branches again:
+  <ul>
+  <li><strong>pp-II</strong>: <sup>7</sup>Be + e<sup>−</sup> → <sup>7</sup>Li + ν, then <sup>7</sup>Li + p → <sup>4</sup>He + <sup>4</sup>He.</li>
+  <li><strong>pp-III</strong>: <sup>7</sup>Be + p → <sup>8</sup>B + γ, then <sup>8</sup>B → <sup>8</sup>Be* + e<sup>+</sup> + ν, then <sup>8</sup>Be* → 2α.</li>
+  </ul></li>
+</ul>
+<p>In pp-II and pp-III, <sup>4</sup>He acts as a catalyst. pp-I operates in the cores of first-generation stars and of second-generation stars of low mass (M &lt; M<sub>☉</sub>). The chains differ in how much energy the neutrinos carry away: the effective Q-values are 26.2 MeV for pp-I (2 % lost), 25.66 MeV for pp-II (4 % lost) and, as the transcript reads it, <span class="src-flag" data-flag-ref="c1">“99.17 MeV”</span> for pp-III (28.3 % lost).</p>
+<aside class="source-note correction" id="note-c1"><span class="source-note-badge">8</span><div><strong>Correction</strong><p>The effective Q-value of pp-III is 19.17 MeV, as written on the slide: 26.73 MeV × (1 − 0.283) = 19.17 MeV. No chain can release more than the 26.73 MeV of 4p → <sup>4</sup>He. The large loss is due to the energetic neutrino from <sup>8</sup>B decay.</p><p class="source-note-ref">Source: Lecture 24 slide (printed p. 248); direct calculation.</p></div></aside>
+<div class="science-animation" data-chains>
+  <div class="animation-heading"><strong>Animation: follow a <sup>3</sup>He nucleus through the three chains</strong><span>BRANCHING AS IN THE SUN</span></div>
+  <p>Choose a chain and press <em>Play</em> to light up its path. The readout gives the effective Q-value and the neutrino loss.</p>
+  <div class="calc-presets" role="group" aria-label="Chain"><button type="button" data-ch-chain="I" class="active">pp-I</button><button type="button" data-ch-chain="II">pp-II</button><button type="button" data-ch-chain="III">pp-III</button></div>
+  <svg viewBox="0 0 660 330" role="img" aria-label="Flow diagram of the pp chains: p plus p, then p plus d, then branches to pp-I, pp-II and pp-III with their branching percentages." class="chart-svg" data-ch-svg></svg>
+  <div class="animation-controls"><button type="button" data-ch-play>Play</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>Share of <sup>4</sup>He made (Sun)</span><strong data-ch-share></strong></div><div><span>Effective Q</span><strong data-ch-q></strong></div><div><span>Lost to neutrinos</span><strong data-ch-loss></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The 86 %/14 % split is from the lecture. In the Sun about 0.1 % of <sup>7</sup>Be nuclei capture a proton rather than an electron, so pp-III makes only about 0.02 % of the <sup>4</sup>He; its <sup>8</sup>B neutrinos are nevertheless the ones most easily detected (Week 2). Source: J. N. Bahcall, Neutrino Astrophysics (1989).</p>
+</div>
+<figure class="lecture-figure"><img src="16-pp-i-chain-schematic.jpg" alt="Lecture slide: schematic of protons, deuterons and helium-3 combining into helium-4 in the pp-I chain" loading="lazy"><figcaption>The pp-I chain in a stellar plasma. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 24 (printed p. 246).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="17-pp-chains.jpg" alt="Lecture slide: reactions of the pp chains with branching ratios and effective Q-values" loading="lazy"><figcaption>Reactions of the pp chains. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 24 (printed p. 248).</span></figcaption></figure>
+<h3>Following all the abundances</h3>
+<p>The abundances of H, D, <sup>3</sup>He, <sup>4</sup>He, <sup>7</sup>Be and <sup>7</sup>Li change in time through all three chains. Writing production (+) and destruction (−) terms for each gives a set of coupled equations, for example</p>
+<div class="equation eq-left">dH/dt = −2λ<sub>11</sub>H²/2 − λ<sub>12</sub>HD + 2λ<sub>33</sub>(<sup>3</sup>He)²/2 − λ<sub>17</sub>H(<sup>7</sup>Be) − λ′<sub>17</sub>H(<sup>7</sup>Li)<br>d(<sup>3</sup>He)/dt = λ<sub>12</sub>HD − 2λ<sub>33</sub>(<sup>3</sup>He)²/2 − λ<sub>34</sub>(<sup>3</sup>He)(<sup>4</sup>He)</div>
+<p>Solving them gives the total energy production. The lecture's estimate: the energy released per gram per second in hydrogen burning, ε<sub>tot</sub> ≈ 5.1 × 10<sup>7</sup> MeV g<sup>−1</sup> s<sup>−1</sup>, compared with the Sun's luminosity of 2.4 × 10<sup>39</sup> MeV s<sup>−1</sup>, implies that only about 4.7 × 10<sup>31</sup> g, <strong>about 2.4 % of the Sun's mass</strong>, is taking part in converting hydrogen into helium at any time.</p>
+<figure class="lecture-figure"><img src="19-hydrogen-burned-in-the-sun.jpg" alt="Lecture slide: total energy produced per gram per second and the fraction of the Sun's mass taking part in hydrogen burning" loading="lazy"><figcaption>Only about 2.4 % of the Sun's mass takes part in hydrogen burning. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 24 (printed p. 251).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="18-pp-network-equations.jpg" alt="Lecture slide: coupled differential equations for the abundances in the pp chains" loading="lazy"><figcaption>Abundance equations for the pp chains. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 24 (printed p. 249).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> After <sup>3</sup>He: 86 % pp-I (<sup>3</sup>He + <sup>3</sup>He), 14 % via <sup>7</sup>Be into pp-II (electron capture) or pp-III (proton capture, <sup>8</sup>B). Effective Q: 26.2, 25.66 and 19.17 MeV (2 %, 4 %, 28.3 % lost to neutrinos).</div>
+</section>
+
+<!-- ============================================================ 10. CN CYCLE -->
+<section class="lesson-card topic-panel" data-topic="cn" hidden>
+<div class="source-tag">LECTURE 24 · THE CN CYCLE · PRINTED PP. 252–254</div>
+<h2>10. The CN cycle</h2>
+<p>Most present-day stars are second- or third-generation (Population I) stars, which contain heavier elements made by earlier stars. Among these, the best partners for protons combine a low Coulomb barrier with a high abundance: carbon and nitrogen (lithium, beryllium and boron are too rare). The CN cycle:</p>
+<div class="equation eq-left"><sup>12</sup>C(p,γ)<sup>13</sup>N(β<sup>+</sup>ν)<sup>13</sup>C(p,γ)<sup>14</sup>N(p,γ)<sup>15</sup>O(β<sup>+</sup>ν)<sup>15</sup>N(p,α)<sup>12</sup>C</div>
+<ul>
+<li>Four protons are consumed and one <sup>4</sup>He is produced (Q = 26.73 MeV). The neutrinos carry away relatively little energy, so most of it is retained.</li>
+<li>The cycle begins and ends with <sup>12</sup>C: carbon acts as a <strong>catalyst</strong>, used again and again. The same is true if the cycle starts at <sup>13</sup>C, <sup>14</sup>N or <sup>15</sup>O.</li>
+<li>The rate of energy production is set by the <strong>slowest reaction</strong>, <sup>14</sup>N(p,γ)<sup>15</sup>O: it has the highest Coulomb barrier in the cycle and proceeds through the electromagnetic interaction. <sup>15</sup>N + p has a similar barrier but proceeds through the strong force in the (p,α) channel, so it is faster.</li>
+<li>The CN cycle is not the primary energy source of the Sun, whose core is too cool. It is important for energy production in massive stars and for synthesising the isotopes of carbon and nitrogen.</li>
+</ul>
+<p>Press <em>Play</em> in the animation in the next lesson to follow a catalyst nucleus around this cycle and its relatives.</p>
+<figure class="lecture-figure"><img src="20-cn-cycle.jpg" alt="Lecture slide: the CN cycle, carbon as catalyst, slowest reaction nitrogen-14 plus proton" loading="lazy"><figcaption>The CN cycle. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 24 (printed p. 252).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> The CN cycle converts 4p → <sup>4</sup>He with <sup>12</sup>C as a catalyst. Its slowest step, <sup>14</sup>N(p,γ)<sup>15</sup>O, sets the rate. It powers massive Population I stars and makes the carbon and nitrogen isotopes.</div>
+</section>
+
+<!-- ============================================================ 11. CNO AND MORE -->
+<section class="lesson-card topic-panel" data-topic="cno" hidden>
+<div class="source-tag">LECTURE 25 · THE CNO BI-CYCLE AND ADDITIONAL CYCLES · PRINTED PP. 256–259</div>
+<h2>11. The CNO bi-cycle and further cycles</h2>
+<p><sup>15</sup>N + p has two exit channels:</p>
+<div class="equation"><sup>15</sup>N + p → <sup>12</sup>C + α &nbsp;&nbsp;&nbsp; <sup>15</sup>N + p → <sup>16</sup>O + γ</div>
+<p>The slide gives the Q-value of the first reaction as <span class="src-flag" data-flag-ref="q1">“Q = 12.126 MeV”</span>.</p>
+<aside class="source-note correction" id="note-q1"><span class="source-note-badge">9</span><div><strong>Correction</strong><p>12.13 MeV is the Q-value of the <em>second</em> reaction, <sup>15</sup>N(p,γ)<sup>16</sup>O. For <sup>15</sup>N(p,α)<sup>12</sup>C, Q = Δ(<sup>15</sup>N) + Δ(<sup>1</sup>H) − Δ(<sup>12</sup>C) − Δ(<sup>4</sup>He) = 0.101 + 7.289 − 0 − 2.425 = <strong>4.965 MeV</strong>; for <sup>15</sup>N(p,γ)<sup>16</sup>O, Q = 0.101 + 7.289 − (−4.737) = 12.127 MeV. The branching conclusion is unchanged.</p><p class="source-note-ref">Source: AME2020 mass excesses (M. Wang et al., Chinese Phys. C 45, 030003 (2021)).</p></div></aside>
+<p>Their S(0) values are in the ratio of about 1000 : 1, so the (p,α) branch dominates, but about one reaction in 1000 continues to <sup>16</sup>O, opening a second cycle:</p>
+<div class="equation eq-left"><sup>15</sup>N(p,γ)<sup>16</sup>O(p,γ)<sup>17</sup>F(β<sup>+</sup>ν)<sup>17</sup>O(p,α)<sup>14</sup>N</div>
+<p>The second cycle contributes little energy but makes oxygen isotopes. Further branches follow from <sup>17</sup>O and <sup>18</sup>O: <sup>17</sup>O(p,γ)<sup>18</sup>F(β<sup>+</sup>ν)<sup>18</sup>O(p,α)<sup>15</sup>N, and <sup>18</sup>O(p,γ)<sup>19</sup>F. In the lecture, one more step is described as <span class="src-flag" data-flag-ref="o1">“oxygen 16 can also produce fluorine 19 via (p,α) reaction”</span>.</p>
+<aside class="source-note correction" id="note-o1"><span class="source-note-badge">10</span><div><strong>Correction</strong><p><sup>16</sup>O + p cannot give <sup>19</sup>F: the mass numbers do not balance (16 + 1 ≠ 19 + 4). In the cycle, <sup>16</sup>O captures a proton to give <sup>17</sup>F, <sup>16</sup>O(p,γ)<sup>17</sup>F, as on the slides. <sup>19</sup>F is reached from <sup>18</sup>O, by <sup>18</sup>O(p,γ)<sup>19</sup>F.</p><p class="source-note-ref">Source: Lecture 25 slides (printed pp. 256–257); conservation of nucleon number.</p></div></aside>
+<ul>
+<li><sup>18</sup>O + p: the ratio of the (p,α) and (p,γ) rates depends on temperature; at T<sub>9</sub> &lt; 0.02 and T<sub>9</sub> &gt; 0.7 hydrogen burning of <sup>18</sup>O proceeds entirely through (p,α).</li>
+<li><sup>19</sup>F + p → <sup>16</sup>O + α keeps the catalytic material in the cycle (the fourth branch). <sup>19</sup>F + p → <sup>20</sup>Ne + γ removes it: the CNO cycles end at <sup>20</sup>Ne, which then starts the NeNa cycle (next lesson). More experiments below about 250 keV are needed to pin down this branching.</li>
+<li>Altogether there are four branches, CNO1 to CNO4; each converts four protons into one <sup>4</sup>He. The CNO cycles matter most for the synthesis of isotopes.</li>
+</ul>
+<div class="science-animation" data-cycles>
+  <div class="animation-heading"><strong>Animation: a catalyst nucleus going round the cycle</strong><span>4p → <sup>4</sup>He IN EVERY CYCLE</span></div>
+  <p>Choose a cycle and press <em>Play</em>. Each step is a proton capture (p,γ), a positron decay (β<sup>+</sup>ν), or the (p,α) step that closes the cycle. Count the protons consumed and the α particle released.</p>
+  <div class="calc-presets" role="group" aria-label="Cycle"><button type="button" data-cy-mode="CN" class="active">CN cycle (CNO-I)</button><button type="button" data-cy-mode="CNO2">CNO-II branch</button><button type="button" data-cy-mode="HOT">Hot CNO</button><button type="button" data-cy-mode="NENA">NeNa cycle</button><button type="button" data-cy-mode="MGAL">MgAl cycle</button></div>
+  <svg viewBox="0 0 660 360" role="img" aria-label="Nuclei arranged in a ring, connected by proton captures, positron decays and a closing (p,alpha) step; a marker moves around the ring." class="chart-svg" data-cy-svg></svg>
+  <div class="animation-controls"><button type="button" data-cy-play>Play</button><button type="button" data-cy-next>Next step ▶</button><button type="button" data-cy-reset>Reset</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>Protons consumed</span><strong data-cy-p></strong></div><div><span>Positron decays</span><strong data-cy-b></strong></div><div><span>α particles released</span><strong data-cy-a></strong></div></div>
+  <div class="animation-readout" data-cy-readout></div>
+</div>
+<figure class="lecture-figure"><img src="21-cno-bi-cycle.jpg" alt="Lecture slide: the CNO bi-cycle with the nitrogen-15 branching" loading="lazy"><figcaption>The CNO bi-cycle. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 25 (printed p. 256).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="22-additional-cno-cycles.jpg" alt="Lecture slide: additional CNO cycles through oxygen-17, fluorine-18, oxygen-18, fluorine-19 and neon-20" loading="lazy"><figcaption>Additional cycles, ending at <sup>20</sup>Ne. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 25 (printed p. 257).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> <sup>15</sup>N(p,α) : <sup>15</sup>N(p,γ) ≈ 1000 : 1, so a second cycle through <sup>16</sup>O, <sup>17</sup>F and <sup>17</sup>O operates weakly. Further branches through <sup>18</sup>F, <sup>18</sup>O and <sup>19</sup>F give four CNO cycles; <sup>19</sup>F(p,γ)<sup>20</sup>Ne leaks material out to the NeNa cycle.</div>
+</section>
+
+<!-- ============================================================ 12. HOT CNO, NENA, MGAL -->
+<section class="lesson-card topic-panel" data-topic="hot" hidden>
+<div class="source-tag">LECTURE 25 · HOT CNO, NeNa AND MgAl CYCLES · PRINTED PP. 259–261</div>
+<h2>12. Hot CNO, NeNa and MgAl cycles</h2>
+<h3>The hot CNO cycle</h3>
+<p>In the ordinary cycles, unstable nuclei such as <sup>13</sup>N, <sup>17</sup>F and <sup>18</sup>F have time to undergo positron decay. At very high temperatures and densities they capture a proton <em>before</em> decaying, and the CNO cycle operates much faster. For example <sup>13</sup>N(p,γ)<sup>14</sup>O, followed by <sup>14</sup>O(β<sup>+</sup>ν)<sup>14</sup>N; or <sup>17</sup>F(p,γ)<sup>18</sup>Ne(β<sup>+</sup>ν)<sup>18</sup>F(p,α)<sup>15</sup>O; or <sup>19</sup>Ne(p,γ)<sup>20</sup>Na(β<sup>+</sup>ν)<sup>20</sup>Ne. The rate is then limited by the β<sup>+</sup> decays (lifetimes of seconds to minutes) rather than by proton captures, a “many-cycled monster”. The lecture places this at <span class="src-flag" data-flag-ref="x1">“high temperatures, say 10<sup>9</sup> K or more, and at higher density, like supermassive stars such as nova and supernova”</span>.</p>
+<aside class="source-note clarification" id="note-x1"><span class="source-note-badge">11</span><div><strong>Clarification</strong><p>The slide lists three separate sites: supermassive stars (10<sup>4</sup>–10<sup>8</sup> M<sub>☉</sub>, hypothetical objects), novae and supernovae. Novae are not supermassive stars: they are thermonuclear explosions of hydrogen accreted onto the surface of a white dwarf in a binary system. The hot CNO cycle already takes over at T ≈ 0.1–0.2 GK, typical of nova outbursts (peak temperatures 0.1–0.4 GK), well below 10<sup>9</sup> K.</p><p class="source-note-ref">Source: Lecture 25 slide (printed p. 259); C. Iliadis, Nuclear Physics of Stars (2015), ch. 5; J. José, Stellar Explosions (2016).</p></div></aside>
+<h3>The NeNa and MgAl cycles</h3>
+<p>When <sup>19</sup>F(p,γ)<sup>20</sup>Ne leaks material out of the CNO cycles, and when T exceeds the CNO range in second-generation stars, hydrogen burning continues with heavier catalysts:</p>
+<div class="equation eq-left">NeNa: <sup>20</sup>Ne(p,γ)<sup>21</sup>Na(β<sup>+</sup>ν)<sup>21</sup>Ne(p,γ)<sup>22</sup>Na(β<sup>+</sup>ν)<sup>22</sup>Ne(p,γ)<sup>23</sup>Na(p,α)<sup>20</sup>Ne<br>MgAl: <sup>24</sup>Mg(p,γ)<sup>25</sup>Al(β<sup>+</sup>ν)<sup>25</sup>Mg(p,γ)<sup>26</sup>Al(β<sup>+</sup>ν)<sup>26</sup>Mg(p,γ)<sup>27</sup>Al(p,α)<sup>24</sup>Mg</div>
+<ul>
+<li><sup>23</sup>Na(p,γ)<sup>24</sup>Mg links the two cycles; <sup>27</sup>Al(p,γ)<sup>28</sup>Si (and <sup>26</sup>Al(p,γ)<sup>27</sup>Si) leads out of them to silicon.</li>
+<li>Because of their higher Coulomb barriers, NeNa and MgAl are unimportant for energy production, but they synthesise the nuclei between <sup>20</sup>Ne and <sup>27</sup>Al.</li>
+<li>They produce <sup>22</sup>Ne and the radioactive <sup>26</sup>Al, which is found in meteorites (through its decay product) and seen by its gamma rays in the Galaxy.</li>
+<li>Abundance ratios of any pair of nuclides in a cycle can be found from the ratio of the relevant reaction rates.</li>
+</ul>
+<p>Use the <em>Hot CNO</em>, <em>NeNa cycle</em> and <em>MgAl cycle</em> buttons in the animation of the previous lesson to follow these paths.</p>
+<figure class="lecture-figure"><img src="23-hot-cno-cycle.jpg" alt="Lecture slide: hot CNO cycle at high temperature where unstable nuclei capture protons before decaying" loading="lazy"><figcaption>The hot CNO cycle. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 25 (printed p. 259); figure from Rolfs and Rodney.</span></figcaption></figure>
+<figure class="lecture-figure"><img src="24-nena-and-mgal-cycles.jpg" alt="Lecture slide: the NeNa and MgAl cycles" loading="lazy"><figcaption>The NeNa and MgAl cycles. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 25 (printed p. 260).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> In hot, dense environments unstable nuclei capture protons before decaying (hot CNO), and the cycle is limited by β<sup>+</sup> decays. Leakage to <sup>20</sup>Ne feeds the NeNa and MgAl cycles, which synthesise <sup>20</sup>Ne–<sup>27</sup>Al (including <sup>22</sup>Ne and <sup>26</sup>Al) and exit to <sup>28</sup>Si.</div>
+</section>
+
+<!-- ============================================================ 13. SHELL MODEL AND GAMMA DECAY -->
+<section class="lesson-card topic-panel" data-topic="gamma" hidden>
+<div class="source-tag">LECTURE 25 · SHELL MODEL AND GAMMA DECAY · PRINTED PP. 262–266</div>
+<h2>13. The shell model and gamma decay</h2>
+<p>Hydrogen burning is full of (p,γ) reactions: the compound nucleus is formed in an excited state and de-excites by emitting gamma rays. Stellar models need gamma-ray transition strengths, spectroscopic factors and weak-interaction matrix elements, and the <strong>shell model</strong> provides them.</p>
+<h3>Shell model essentials</h3>
+<ul>
+<li>The liquid-drop model cannot explain the magic numbers or the existence of discrete energy states; the shell model predicts the properties of closed and partially filled shells, including spins and parities.</li>
+<li>Unlike the atom, the nucleus has no precisely known potential, two kinds of particles (protons and neutrons), and no heavy central body.</li>
+<li>Using a harmonic-oscillator or Woods–Saxon potential with strong spin–orbit coupling, single-particle states are labelled by n, l and j (written nl<sub>j</sub>, with l = 0, 1, 2, 3, 4 ↔ s, p, d, f, g). Each level holds up to 2j + 1 protons and 2j + 1 neutrons (Pauli principle).</li>
+<li>Parity π = (−1)<sup>l</sup>: even l gives positive parity; odd l gives negative parity. The lecture adds, after odd parity, <span class="src-flag" data-flag-ref="g1">“i.e., the wave function does not change”</span>.</li>
+</ul>
+<aside class="source-note correction" id="note-g1"><span class="source-note-badge">12</span><div><strong>Correction</strong><p>It is the other way round. Parity describes how the wave function behaves under reflection r → −r. For even l (positive parity) the wave function does not change, ψ(−r) = ψ(r). For odd l (negative parity) it changes sign, ψ(−r) = −ψ(r).</p><p class="source-note-ref">Source: the spherical harmonics satisfy Y<sub>lm</sub>(−r̂) = (−1)<sup>l</sup>Y<sub>lm</sub>(r̂); any quantum mechanics textbook.</p></div></aside>
+<h3>Gamma decay</h3>
+<p>Excited states (populated by capture, decay, Coulomb excitation or scattering) de-excite mostly by gamma emission; internal conversion and internal pair formation (when the energy exceeds 1.02 MeV) are alternatives. A common laboratory example is <sup>137</sup>Cs, which β<sup>−</sup> decays to an excited state of <sup>137</sup>Ba that emits a 662 keV gamma ray; only rarely does it decay directly to the ground state. Gamma rays originate in nuclear transitions, X-rays in atomic ones.</p>
+<div class="equation">E<sub>γ</sub> = E<sub>i</sub> − E<sub>f</sub> − E<sub>recoil</sub> ≈ E<sub>i</sub> − E<sub>f</sub> &nbsp;(the recoil energy is very small, of the order of eV)</div>
+<p>The photon must conserve angular momentum and parity between the two states:</p>
+<ul>
+<li>Its angular momentum l satisfies |I<sub>f</sub> − I<sub>i</sub>| ≤ l ≤ I<sub>f</sub> + I<sub>i</sub>, with l ≥ 1 (a photon cannot carry l = 0). l = 1, 2, 3 give dipole, quadrupole and octupole (2<sup>l</sup>-pole) radiation.</li>
+<li>Electric multipoles El change the parity by (−1)<sup>l</sup>; magnetic multipoles Ml by (−1)<sup>l+1</sup>. So E1 changes parity, M1 does not; E2 does not, M2 does; and so on.</li>
+</ul>
+<p>The lecture's example: a <sup>23</sup>Na transition from 7/2<sup>+</sup> to 3/2<sup>+</sup>. There is no parity change, and 2 ≤ l ≤ 5, so the allowed types are E2, M3, E4 and M5.</p>
+<div class="calc-widget" data-gsel>
+  <div class="animation-heading"><strong>Calculator: allowed gamma multipolarities</strong><span>SELECTION RULES</span></div>
+  <div class="calc-grid">
+    <label><span>Initial spin I<sub>i</sub></span> <select data-gs-ii></select></label>
+    <label><span>Initial parity</span> <select data-gs-pi><option value="1">+</option><option value="-1">−</option></select></label>
+    <label><span>Final spin I<sub>f</sub></span> <select data-gs-if></select></label>
+    <label><span>Final parity</span> <select data-gs-pf><option value="1">+</option><option value="-1">−</option></select></label>
+  </div>
+  <div class="gs-out" aria-live="polite" data-gs-out></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> In practice the lowest allowed multipole usually dominates, with E2 often competing with M1 (Weisskopf estimates). A 0 → 0 transition cannot proceed by a single gamma ray.</p>
+</div>
+<figure class="lecture-figure"><img src="25-shell-model.jpg" alt="Lecture slide: shell model, drawbacks of the liquid drop model, spin orbit coupling, parity" loading="lazy"><figcaption>The shell model. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 25 (printed p. 262).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="26-gamma-multipolarity.jpg" alt="Lecture slide: electric and magnetic multipoles, parity change, and the sodium-23 example" loading="lazy"><figcaption>Multipolarity of gamma transitions. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 25 (printed p. 265).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> The shell model gives spins and parities (π = (−1)<sup>l</sup>). A gamma transition carries |I<sub>f</sub> − I<sub>i</sub>| ≤ l ≤ I<sub>f</sub> + I<sub>i</sub> (l ≥ 1); El changes parity by (−1)<sup>l</sup>, Ml by (−1)<sup>l+1</sup>. Next week: helium burning and the advanced stages.</div>
+</section>
+
+<!-- ============================================================ REFERENCES -->
+<section class="lesson-card topic-panel" data-topic="references" hidden>
+  <div class="source-tag">FURTHER READING · SOURCE NOTES</div>
+  <h2>References and source notes</h2>
+  <h3>Mentioned in the lectures</h3>
+  <ul>
+    <li><strong>★ PROFESSOR RECOMMENDS</strong> · C. E. Rolfs &amp; W. S. Rodney (1988). <em>Cauldrons in the Cosmos: Nuclear Astrophysics.</em> University of Chicago Press. Chapters 4 and 6 (neutron-induced reactions; hydrogen burning, pp chains, CNO, NeNa and MgAl cycles). Several figures in Lectures 23–25 are from this book.</li>
+    <li><strong>★ PROFESSOR RECOMMENDS</strong> · C. Iliadis (2015). <em>Nuclear Physics of Stars</em>, 2nd edition. Wiley-VCH. Chapters 3 and 5; source of the burning-stage figures.</li>
+  </ul>
+  <h3>Additional sources used to check this page</h3>
+  <ul>
+    <li><strong>Particle Data Group (2024)</strong>, Review of Particle Physics: neutron lifetime, proton lifetime limits, Big-Bang nucleosynthesis. <a href="https://pdg.lbl.gov/" target="_blank" rel="noopener noreferrer">pdg.lbl.gov</a></li>
+    <li><strong>M. Wang et al. (2021)</strong>, “The AME 2020 atomic mass evaluation (II)”, Chinese Phys. C 45, 030003: Q-values. <a href="https://doi.org/10.1088/1674-1137/abddaf" target="_blank" rel="noopener noreferrer">DOI: 10.1088/1674-1137/abddaf</a></li>
+    <li><strong>J. N. Bahcall, A. M. Serenelli and S. Basu (2005)</strong>, Astrophys. J. 621, L85: solar central temperature and neutrino fluxes.</li>
+    <li><strong>R. J. Cooke et al. (2018)</strong>, Astrophys. J. 855, 102: primordial deuterium abundance.</li>
+  </ul>
+  <h3>All source notes on this page</h3>
+  <ol class="source-note-index" data-source-note-index></ol>
+  <h3>Original course figures</h3>
+  <ul>
+    <li>Lecture 21 (printed pp. 206, 210, 212, 213): neutron-induced reactions; 1/v law; effective energy window; burning stages.</li>
+    <li>Lecture 22 (printed pp. 221, 223, 225, 227, 228): durations and energy per gram; hydrogen burning; positron and neutrino energies; p + p rate; age of the Sun.</li>
+    <li>Lecture 23 (printed pp. 231, 233, 237, 240, 241): temperature dependence; deuterium and <sup>3</sup>He burning; lifetimes; energy via p + p.</li>
+    <li>Lecture 24 (printed pp. 245, 246, 248, 249, 251, 252): <sup>3</sup>He equilibrium time; pp-I schematic; pp chains; abundance equations; hydrogen burned in the Sun; CN cycle.</li>
+    <li>Lecture 25 (printed pp. 256, 257, 259, 260, 262, 265): CNO bi-cycle; additional cycles; hot CNO; NeNa and MgAl; shell model; gamma multipolarity.</li>
+  </ul>
+</section>
+<p class="note">Course source: Prof. Anil Kumar Gourishetty, <em>Nuclear Astrophysics</em>, NPTEL, Module 05, Lectures 21–25. See the <a href="https://nptel.ac.in/courses/115107130" target="_blank" rel="noopener noreferrer">official NPTEL course page</a>.</p>
+</div>
+</main>
+<footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>WEEK 05 · NEUTRON REACTIONS AND HYDROGEN BURNING</span></footer>
+<script src="week5.js"></script>
+</body>
+</html>
