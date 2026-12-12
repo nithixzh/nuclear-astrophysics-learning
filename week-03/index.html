@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Week 03 | Reaction Rates, Inverse Reactions and Abundance Evolution</title><link rel="stylesheet" href="../styles.css">
+<!-- Site icons and link previews (Task 29) -->
+<meta name="description" content="Week 3 of the NPTEL Nuclear Astrophysics course companion: Reaction rates, inverse reactions and abundance evolution. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta name="theme-color" content="#080d18">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://nithixzh.github.io/nuclear-astrophysics-learning/week-03/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nuclear Astrophysics · NPTEL course companion">
+<meta property="og:title" content="Week 03 | Reaction Rates, Inverse Reactions and Abundance Evolution"><meta property="og:url" content="https://nithixzh.github.io/nuclear-astrophysics-learning/week-03/">
+<meta property="og:description" content="Week 3 of the NPTEL Nuclear Astrophysics course companion: Reaction rates, inverse reactions and abundance evolution. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta property="og:image" content="https://nithixzh.github.io/nuclear-astrophysics-learning/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nuclear Astrophysics: an interactive companion to the NPTEL course, with lessons, assignments, a formula handbook, a glossary and a final assessment.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="week2-page week3-page"><a class="skip-link" href="#topic-content">Skip to the lesson</a>
+<header class="site-header"><a class="brand" href="../"><span class="brand-mark">✦</span> NUCLEAR ASTROPHYSICS</a><span class="header-note">WEEK 03 · NPTEL COURSE COMPANION</span><nav class="site-tools" aria-label="Search and glossary"><a class="st-link st-search" href="../search/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="st-label">Search</span></a><a class="st-link st-glossary" href="../glossary/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="st-label">Glossary</span></a></nav></header>
+
+<main class="lesson-wrap lesson-layout"><h1 class="sr-only">Week 03: Reaction rates, inverse reactions and abundance evolution</h1><nav class="topic-nav" aria-label="Week 3 topics">
+<div class="topic-nav-heading">WEEK 03 CONTENT</div>
+<button class="topic-button active" data-topic-target="overview">Module overview</button>
+<button class="topic-button" data-topic-target="rate-practice">The reaction rate in practice</button>
+<button class="topic-button" data-topic-target="neutron">Neutron-induced reactions</button>
+<button class="topic-button" data-topic-target="photon">Photon-induced reactions</button>
+<button class="topic-button" data-topic-target="mass-fraction">Mass fraction and Maxwell–Boltzmann</button>
+<button class="topic-button" data-topic-target="inverse-xs">Inverse reactions: cross-sections</button>
+<button class="topic-button" data-topic-target="inverse-rate">Inverse reactions: rate ratio</button>
+<button class="topic-button" data-topic-target="photodis">Photodisintegration</button>
+<button class="topic-button" data-topic-target="energy">Energy production in stars</button>
+<button class="topic-button" data-topic-target="lifetime">Mean lifetime of a nucleus</button>
+<button class="topic-button" data-topic-target="abundance">Abundance evolution</button>
+<button class="topic-button" data-topic-target="references">References and source notes</button>
+<p class="topic-nav-hint">Choose a topic. Its lesson opens here.</p>
+</nav><div class="topic-content" id="topic-content">
+
+<!-- ============================================================ OVERVIEW -->
+<section class="outcomes topic-panel" data-topic="overview">
+<div class="eyebrow">WEEK 03 · MODULE 03</div>
+<h2 class="module-title">Reaction rates, inverse reactions and <span>abundance evolution.</span></h2>
+<p>Last week ended with the reaction rate for charged particles. This week extends it to neutrons and gamma rays, shows how the rates of a reaction and its inverse are tied together, and uses rates to find how long a nucleus survives in a star and how its abundance changes with time.</p>
+<p class="source-tag">SOURCE: PROF. ANIL KUMAR GOURISHETTY · NPTEL COURSE · MODULE 03, LECTURES 11–15 · TRANSCRIPT PRINTED PP. 107–143</p>
+<h2>By the end of this module you should be able to</h2>
+<ul>
+<li>Convert a stellar temperature into the thermal energy kT, and explain why the factor E e<sup>−E/kT</sup> in the reaction rate peaks at E = kT.</li>
+<li>Explain why neutron-induced reactions are described by a Maxwellian-averaged cross-section, and calculate the thermal velocity v<sub>T</sub>.</li>
+<li>Write the rate of a photon-induced reaction using Planck's radiation law, and explain why photodisintegration becomes important at high temperature.</li>
+<li>Relate number density to matter density through the mass fraction, and justify the use of the Maxwell–Boltzmann distribution in a stellar plasma.</li>
+<li>Describe the four factors of a reaction cross-section and use time-reversal invariance to relate forward and inverse cross-sections and rates.</li>
+<li>Show that the ratio of inverse to forward rates is controlled by e<sup>−Q/kT</sup>, and write the net reaction rate and the net energy production.</li>
+<li>Calculate the mean lifetime of a nucleus against a reaction and against decay, and decide which destruction process dominates.</li>
+<li>Write the time-dependent abundance equation of a nucleus, including particle-induced reactions, decays and photodisintegration.</li>
+</ul>
+<h2>How to read the source notes on this page</h2>
+<p>As in Week 2, the professor's original wording is <span class="src-flag" data-flag-ref="example">circled like this</span> wherever the transcript or a slide contains an error or needs qualifying, with a numbered source note beside it. Material added to help explanation is labelled <span class="supp-tag">SUPPLEMENTARY</span>. The professor also poses several “think about it” questions; worked answers are hidden behind <em>Show answer</em> buttons so you can try them first.</p>
+<aside class="source-note correction" id="note-example"><span class="source-note-badge">Example</span><div><strong>Correction</strong><p>A note shows what the lecture says, the checked value or formula, and how it was checked. All notes are collected under <em>References and source notes</em>.</p></div></aside>
+</section>
+
+<!-- ============================================================ 1. RATE IN PRACTICE -->
+<section class="lesson-card topic-panel" data-topic="rate-practice" hidden>
+<div class="source-tag">LECTURE 11 · THE REACTION RATE IN PRACTICE · PRINTED PP. 107–110</div>
+<h2>1. The reaction rate in practice</h2>
+<p>The abundance of an element depends on how many reactions produce and destroy it. That number depends on the number densities of the reacting nuclei and on the reaction rate per particle pair. For two non-identical charged nuclei in a stellar plasma, Week 2 derived</p>
+<div class="equation">⟨σv⟩<sub>12</sub> = ( 8 / πm<sub>12</sub> )<sup>1/2</sup> (kT)<sup>−3/2</sup> ∫₀<sup>∞</sup> E σ(E) e<sup>−E/kT</sup> dE</div>
+<p>Researchers use a practical form, with E in MeV, σ in barns, the masses m<sub>1</sub>, m<sub>2</sub> in atomic mass units and the temperature T<sub>9</sub> in units of 10<sup>9</sup> K:</p>
+<div class="equation">N<sub>A</sub>⟨σv⟩<sub>12</sub> = (3.7318 × 10<sup>10</sup> / T<sub>9</sub><sup>3/2</sup>) [ (m<sub>1</sub> + m<sub>2</sub>) / (m<sub>1</sub>m<sub>2</sub>) ]<sup>1/2</sup> ∫₀<sup>∞</sup> E σ(E) e<sup>−11.605E/T<sub>9</sub></sup> dE &nbsp; cm³ mol<sup>−1</sup> s<sup>−1</sup></div>
+<p>The slide rounds the constant to 3.72 × 10<sup>10</sup>. The number 11.605 is simply 1/0.086173: the temperature converted to an energy.</p>
+<h3>kT in different stars</h3>
+<div class="equation">kT = 0.086173 T<sub>9</sub> MeV = 86.173 T<sub>9</sub> keV</div>
+<div class="table-scroll"><table class="data-table">
+<caption>Thermal energy kT in the three environments shown in the lecture</caption>
+<thead><tr><th scope="col">Environment</th><th scope="col">Temperature</th><th scope="col">kT</th></tr></thead>
+<tbody>
+<tr><th scope="row">Solar interior</th><td>15 × 10<sup>6</sup> K (T<sub>9</sub> = 0.015)</td><td>1.3 keV</td></tr>
+<tr><th scope="row">Nova</th><td>0.3 × 10<sup>9</sup> K (T<sub>9</sub> = 0.3)</td><td>26 keV</td></tr>
+<tr><th scope="row">Supernova</th><td>5 × 10<sup>9</sup> K (T<sub>9</sub> = 5)</td><td>0.43 MeV = 430 keV</td></tr>
+</tbody></table></div>
+<p>In its summary, Lecture 11 lists these values as <span class="src-flag" data-flag-ref="k1">“1.3 keV, 40 keV, 140 keV”</span>.</p>
+<aside class="source-note correction" id="note-k1"><span class="source-note-badge">1</span><div><strong>Correction</strong><p>The values worked out earlier in the same lecture, and on its slide, are correct: kT = 0.086173 × 0.015 = 1.29 keV for the solar interior, 0.086173 × 0.3 MeV = 25.9 keV for a nova, and 0.086173 × 5 MeV = 431 keV for a supernova. The summary's 40 keV and 140 keV do not correspond to the temperatures discussed.</p><p class="source-note-ref">Source: direct calculation with k = 8.617 × 10<sup>−5</sup> eV K<sup>−1</sup>; Lecture 11 slide (printed p. 108).</p></div></aside>
+<figure class="lecture-figure"><img src="01-reaction-rate-and-kt.jpg" alt="Lecture slide: the reaction-rate integrand plotted for the Sun, a nova and a supernova, and kT versus temperature" loading="lazy"><figcaption>The factor (kT)<sup>−3/2</sup>E e<sup>−E/kT</sup> for the Sun, a nova and a supernova, and kT = 0.086173 T<sub>9</sub> MeV. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 11 (printed p. 108).</span></figcaption></figure>
+<div class="science-animation" data-kt-widget>
+  <div class="animation-heading"><strong>Explore: where the factor E e<sup>−E/kT</sup> peaks</strong><span>T<sub>9</sub> = T / 10<sup>9</sup> K</span></div>
+  <p>Choose an environment or move the temperature slider. The curve is the factor E e<sup>−E/kT</sup> that multiplies σ(E) in the rate integral, scaled so that its peak is 1. The energy axis rescales with temperature, so watch the numbers on it.</p>
+  <div class="calc-presets" role="group" aria-label="Environments">
+    <button type="button" data-kt-preset="0.015">Sun's interior</button>
+    <button type="button" data-kt-preset="0.3">Nova</button>
+    <button type="button" data-kt-preset="5">Supernova</button>
+  </div>
+  <svg viewBox="0 0 660 300" role="img" aria-labelledby="kt-title" class="chart-svg" data-kt-svg><title id="kt-title">The factor E times e to the minus E over kT, which rises linearly at low energy, peaks at E equal to kT and falls exponentially.</title></svg>
+  <div class="calc-grid"><label><span>log<sub>10</sub> T<sub>9</sub></span> <input type="range" min="-2" max="1" step="0.001" value="-1.824" data-kt-logt><output data-kt-t-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Temperature</span><strong data-kt-tk></strong></div><div><span>kT</span><strong data-kt-kt></strong></div><div><span>Peak of E e<sup>−E/kT</sup></span><strong data-kt-peak></strong></div></div>
+  <details class="physics-note"><summary>Show physics</summary>
+    <p>At low energy, E ≪ kT, the exponential is close to 1 and the factor rises linearly with E. At high energy, E ≫ kT, the exponential wins and the factor falls steeply. Setting d(E e<sup>−E/kT</sup>)/dE = e<sup>−E/kT</sup>(1 − E/kT) = 0 gives the maximum at <strong>E = kT</strong>.</p>
+    <p class="note">This is different from the most probable energy of the Maxwell–Boltzmann distribution itself, kT/2 (Week 2): the rate integral contains one more power of E, because ⟨σv⟩ also weights each pair by its velocity.</p>
+  </details>
+</div>
+<p>The professor leaves an important question open: is E = kT the energy at which <em>most reactions</em> actually take place? The answer needs the energy dependence of σ(E) for charged particles, which is the subject of Week 4 (the Gamow peak). This is why knowing the relevant energy range matters for experiments: measuring at every energy a star offers is neither possible nor useful.</p>
+<div class="recap"><strong>Recap.</strong> kT = 0.086173 T<sub>9</sub> MeV: about 1.3 keV in the Sun, 26 keV in a nova and 0.43 MeV in a supernova. The factor E e<sup>−E/kT</sup> in the rate integral rises linearly, peaks at E = kT and then falls exponentially.</div>
+</section>
+
+<!-- ============================================================ 2. NEUTRONS -->
+<section class="lesson-card topic-panel" data-topic="neutron" hidden>
+<div class="source-tag">LECTURE 11 · NEUTRON-INDUCED REACTIONS · PRINTED PP. 110–111</div>
+<h2>2. Neutron-induced reactions</h2>
+<p>Why single out neutrons? In the elemental abundance curve, most elements beyond iron were made by neutron-induced reactions. The neutrons themselves come from earlier reactions in the star and act as seeds. Neutrons have mass but no charge, so they feel no Coulomb repulsion.</p>
+<p>In a star there is no projectile and target, only two nuclei in a plasma. In the laboratory one is accelerated and the other sits in a target, and the results are converted to the centre-of-mass system.</p>
+<h3>The Maxwellian-averaged cross-section</h3>
+<p>Neutron-induced reactions such as (n,γ), (n,p) and (n,α) mostly occur at low energies, in a narrow range around thermal energies. Their cross-section varies only slowly with velocity, so instead of the rate per pair it is convenient to quote an <strong>average cross-section</strong>: the rate per pair divided by a characteristic thermal velocity v<sub>T</sub>.</p>
+<div class="equation">N<sub>A</sub>⟨σ⟩<sub>T</sub> = N<sub>A</sub>⟨σv⟩ / v<sub>T</sub> = (1/v<sub>T</sub>) N<sub>A</sub> ∫₀<sup>∞</sup> v P(v) σ<sub>n</sub>(v) dv, &nbsp;&nbsp; v<sub>T</sub> = (2kT / m<sub>12</sub>)<sup>1/2</sup></div>
+<p>Inserting the Maxwell–Boltzmann distribution, the lecture writes the result as <span class="src-flag" data-flag-ref="n1">(4N<sub>A</sub> / √π v<sub>T</sub>) ∫₀<sup>∞</sup> v σ<sub>n</sub>(v) (v/v<sub>T</sub>)² e<sup>−(v/v<sub>T</sub>)²</sup> dv</span>.</p>
+<aside class="source-note correction" id="note-n1"><span class="source-note-badge">2</span><div><strong>Correction (missing factor 1/v<sub>T</sub>)</strong><p>With v<sub>T</sub> = (2kT/m<sub>12</sub>)<sup>1/2</sup>, the Maxwell–Boltzmann velocity distribution is P(v) = (4/√π) (v²/v<sub>T</sub>³) e<sup>−(v/v<sub>T</sub>)²</sup>. Substituting:</p><div class="equation">N<sub>A</sub>⟨σ⟩<sub>T</sub> = (4 / √π) (N<sub>A</sub> / v<sub>T</sub><sup>2</sup>) ∫₀<sup>∞</sup> v σ<sub>n</sub>(v) (v/v<sub>T</sub>)² e<sup>−(v/v<sub>T</sub>)²</sup> dv</div><p>The lecture's expression, with only one factor 1/v<sub>T</sub>, equals N<sub>A</sub>⟨σv⟩, not N<sub>A</sub>⟨σ⟩<sub>T</sub>. A units check confirms it: ⟨σ⟩<sub>T</sub> must be an area (cm²), and only the version with v<sub>T</sub><sup>2</sup> gives one.</p><p class="source-note-ref">Source: direct substitution of the Maxwell–Boltzmann distribution (Week 2, Lesson 10) and dimensional analysis.</p></div></aside>
+<div class="worked-example"><h4><span class="supp-tag">SUPPLEMENTARY</span> Why the average is so convenient: the 1/v law</h4>
+<p>For many neutron reactions at low energy the cross-section falls as σ<sub>n</sub>(v) = C/v. Then σv = C is constant, so ⟨σv⟩ = C whatever the velocity distribution, and</p>
+<div class="equation">⟨σ⟩<sub>T</sub> = ⟨σv⟩ / v<sub>T</sub> = C / v<sub>T</sub> = σ<sub>n</sub>(v<sub>T</sub>)</div>
+<p>The averaged cross-section is just the cross-section at the thermal velocity. This is one reason neutron capture rates are usually tabulated as Maxwellian-averaged cross-sections.</p></div>
+<div class="calc-widget" data-vt-widget>
+  <div class="animation-heading"><strong>Calculator: thermal velocity of a neutron–nucleus pair</strong><span>v<sub>T</sub> = (2kT/m<sub>12</sub>)<sup>1/2</sup></span></div>
+  <p>The reduced mass of a neutron (1.0087 u) and a nucleus of mass number A is about m<sub>12</sub> ≈ 1.0087 A/(A + 1.0087) u. Choose a temperature and a target.</p>
+  <div class="calc-grid">
+    <label><span>Temperature T<sub>9</sub></span> <input type="range" min="0.05" max="3" step="0.01" value="0.3" data-vt-t><output data-vt-t-out></output></label>
+    <label><span>Target mass number A</span> <input type="range" min="1" max="240" step="1" value="56" data-vt-a><output data-vt-a-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>kT</span><strong data-vt-kt></strong></div><div><span>Reduced mass m<sub>12</sub></span><strong data-vt-mu></strong></div><div><span>v<sub>T</sub></span><strong data-vt-v></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Constants used: k = 8.617 × 10<sup>−5</sup> eV K<sup>−1</sup>, 1 u = 931.494 MeV/c², c = 2.998 × 10<sup>5</sup> km s<sup>−1</sup>. For heavy targets m<sub>12</sub> approaches the neutron mass, so v<sub>T</sub> is set almost entirely by the neutron.</p>
+</div>
+<div class="recap"><strong>Recap.</strong> Neutrons build most nuclei beyond iron. Because their reactions happen in a narrow thermal range, they are described by the Maxwellian-averaged cross-section ⟨σ⟩<sub>T</sub> = ⟨σv⟩/v<sub>T</sub>, with v<sub>T</sub> = (2kT/m<sub>12</sub>)<sup>1/2</sup>.</div>
+</section>
+
+<!-- ============================================================ 3. PHOTONS -->
+<section class="lesson-card topic-panel" data-topic="photon" hidden>
+<div class="source-tag">LECTURES 11–12 · PHOTON-INDUCED REACTIONS · PRINTED PP. 111–116</div>
+<h2>3. Photon-induced reactions</h2>
+<p>In most reactions in stars, one of the products is a gamma ray. A reaction 1 + 2 → 3 + γ is a <strong>radiative capture</strong> reaction; it can be induced by a proton, a neutron or an alpha particle. Reactions with positive Q-values dominate at low temperatures.</p>
+<div class="equation">Radiative capture: 1 + 2 → 3 + γ &nbsp;&nbsp;&nbsp;&nbsp; Photodisintegration: 3 + γ → 1 + 2</div>
+<p>As the temperature rises, gamma rays from earlier reactions can carry enough energy to break up a nucleus: this is <strong>photodisintegration</strong>, usually a negative-Q reaction. The photon excites nucleus 3 without changing its proton or neutron numbers; the excited nucleus then breaks up, if enough energy is available. A key question follows, answered in Lessons 5–7: are the cross-sections of a reaction and its inverse related?</p>
+<h3>The rate of a photon-induced reaction</h3>
+<p>The general rate is still the product of number densities, the relative velocity and the cross-section. For photons the velocity is c:</p>
+<div class="equation">r<sub>γ3</sub> = N<sub>3</sub> N<sub>γ</sub> c σ(E<sub>γ</sub>)</div>
+<p>Photons in a stellar plasma do not follow the Maxwell–Boltzmann distribution, and their number density depends on both temperature and photon energy, so N<sub>γ</sub> goes inside the integral:</p>
+<div class="equation">r<sub>γ3</sub> = N<sub>3</sub> ∫₀<sup>∞</sup> c N<sub>γ</sub>(E<sub>γ</sub>) σ(E<sub>γ</sub>) dE<sub>γ</sub></div>
+<p>Nucleus 3 is effectively decaying after absorbing a photon, so the natural quantity is a decay constant:</p>
+<div class="equation">λ<sub>γ</sub>(3) = r<sub>γ3</sub> / N<sub>3</sub> = ∫₀<sup>∞</sup> c N<sub>γ</sub>(E<sub>γ</sub>) σ(E<sub>γ</sub>) dE<sub>γ</sub></div>
+<h3>Planck's law gives N<sub>γ</sub>(E<sub>γ</sub>)</h3>
+<ol class="derivation">
+<li>Planck's law, energy density per unit frequency: u(ν)dν = (8πhν³/c³) · 1/(e<sup>hν/kT</sup> − 1) dν.</li>
+<li>Use E = hν, so dν = dE/h: u(E)dE = [8π/(hc)³] · E³/(e<sup>E/kT</sup> − 1) dE.</li>
+<li>Number density = energy density ÷ energy per photon: N<sub>γ</sub>(E)dE = [8π/(hc)³] · E²/(e<sup>E/kT</sup> − 1) dE.</li>
+<li>Substitute into λ<sub>γ</sub>(3): c × 8π/(hc)³ = 8π/(h³c²), giving</li>
+</ol>
+<div class="equation">λ<sub>γ</sub>(3) = [8π / (h³c²)] ∫₀<sup>∞</sup> E<sub>γ</sub>² σ(E<sub>γ</sub>) / (e<sup>E<sub>γ</sub>/kT</sup> − 1) dE<sub>γ</sub></div>
+<p>This is the major difference from charged-particle and neutron reactions: the photon density comes from Planck's radiation law, not from Maxwell–Boltzmann. So there are three cases to be able to write: charged particles (mass and charge), neutrons (mass, no charge) and gamma rays (no mass, no charge).</p>
+<figure class="lecture-figure"><img src="02-gamma-induced-reactions.jpg" alt="Lecture slide: rate of gamma-induced reactions, decay constant and Planck's law converted to photon number density" loading="lazy"><figcaption>Gamma-induced reactions: from Planck's law to λ<sub>γ</sub>(3). <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 12 (printed p. 114).</span></figcaption></figure>
+<div class="science-animation" data-planck-widget>
+  <div class="animation-heading"><strong>Explore: how many photons can break a nucleus?</strong><span>PLANCK SPECTRUM · N<sub>γ</sub>(E) ∝ E²/(e<sup>E/kT</sup> − 1)</span></div>
+  <p>A photon can only disintegrate nucleus 3 if its energy is at least the threshold, |Q|. Move the temperature and the threshold, and watch what fraction of all photons lies above it.</p>
+  <svg viewBox="0 0 660 300" role="img" aria-labelledby="pl-title" class="chart-svg" data-pl-svg><title id="pl-title">Planck photon number spectrum versus photon energy, with a shaded region above the threshold energy.</title></svg>
+  <div class="calc-grid">
+    <label><span>Temperature T<sub>9</sub></span> <input type="range" min="0.1" max="5" step="0.05" value="1" data-pl-t><output data-pl-t-out></output></label>
+    <label><span>Threshold |Q| (MeV)</span> <input type="range" min="0.5" max="10" step="0.05" value="2" data-pl-q><output data-pl-q-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>kT</span><strong data-pl-kt></strong></div><div><span>Peak of N<sub>γ</sub>(E)</span><strong data-pl-peak></strong></div><div><span>Fraction of photons with E ≥ |Q|</span><strong data-pl-frac></strong></div></div>
+  <div class="animation-readout" data-pl-readout></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The fraction is ∫<sub>|Q|/kT</sub><sup>∞</sup> x²/(e<sup>x</sup> − 1) dx ÷ 2ζ(3), evaluated numerically. The photon spectrum peaks at E ≈ 1.59 kT. Even when the fraction is tiny, the enormous total number of photons can make photodisintegration important.</p>
+</div>
+<div class="recap"><strong>Recap.</strong> For photon-induced reactions the velocity is c and the photon density follows Planck's law, giving λ<sub>γ</sub>(3) = [8π/(h³c²)] ∫ E²σ(E)/(e<sup>E/kT</sup> − 1) dE. Photodisintegration (3 + γ → 1 + 2) is the inverse of radiative capture and needs hot environments.</div>
+</section>
+
+<!-- ============================================================ 4. MASS FRACTION + MB -->
+<section class="lesson-card topic-panel" data-topic="mass-fraction" hidden>
+<div class="source-tag">LECTURE 12 · MASS FRACTION AND THE MAXWELL–BOLTZMANN DISTRIBUTION · PRINTED PP. 116–118</div>
+<h2>4. Mass fraction, and why Maxwell–Boltzmann</h2>
+<p>The reaction rate (with the Kronecker symbol for identical particles) is</p>
+<div class="equation">r<sub>12</sub> = N<sub>1</sub>N<sub>2</sub>⟨σv⟩<sub>12</sub> / (1 + δ<sub>12</sub>)</div>
+<p>Experimental and theoretical work aims to supply these rates as input for abundance and energy calculations. Direct measurement at stellar energies is usually impossible, so cross-sections are measured at higher energies and extrapolated down, which introduces uncertainty; how to reduce it is discussed later in the course.</p>
+<h3>Number density, mass fraction and mole fraction</h3>
+<p>In stellar models it is more natural to use the matter density ρ (g cm<sup>−3</sup>) than number densities. They are related through the <strong>mass fraction</strong> X<sub>i</sub>, the fraction of the mass in species i:</p>
+<div class="equation">N<sub>i</sub> = ρ N<sub>A</sub> X<sub>i</sub> / M<sub>i</sub> = ρ N<sub>A</sub> Y<sub>i</sub>, &nbsp;&nbsp; Y<sub>i</sub> = X<sub>i</sub> / M<sub>i</sub> (mole fraction)</div>
+<p>M<sub>i</sub> is the mass in atomic mass units (for example 1.007825 u for hydrogen and 1.008665 u for the neutron). Check the units: g cm<sup>−3</sup> × mol<sup>−1</sup> ÷ (g mol<sup>−1</sup>) = cm<sup>−3</sup>, a number density.</p>
+<div class="calc-widget" data-nx-widget>
+  <div class="animation-heading"><strong>Calculator: number density from matter density</strong><span>N = ρN<sub>A</sub>X/M</span></div>
+  <div class="calc-grid">
+    <label><span>log<sub>10</sub> ρ (g cm<sup>−3</sup>)</span> <input type="range" min="-2" max="8" step="0.1" value="2" data-nx-rho><output data-nx-rho-out></output></label>
+    <label><span>Mass fraction X</span> <input type="range" min="0.01" max="1" step="0.01" value="0.7" data-nx-x><output data-nx-x-out></output></label>
+    <label><span>Species (mass M in u)</span> <select data-nx-m><option value="1.007825" selected>¹H (1.007825)</option><option value="4.002603">⁴He (4.002603)</option><option value="12">¹²C (12.000000)</option><option value="15.994915">¹⁶O (15.994915)</option><option value="55.934936">⁵⁶Fe (55.934936)</option></select></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>Mole fraction Y = X/M</span><strong data-nx-y></strong></div><div><span>Number density N</span><strong data-nx-n></strong></div></div>
+</div>
+<h3>Why Maxwell–Boltzmann?</h3>
+<p>Protons are fermions, so strictly their energies should follow the Fermi–Dirac distribution. Yet the reaction rate uses Maxwell–Boltzmann. The professor's hint: the stellar gas is <strong>non-degenerate</strong> and the nuclei move <strong>non-relativistically</strong>. The density and temperature in a star lead to an equilibrium velocity distribution that is Maxwellian:</p>
+<div class="equation">P(v) = (m/2πkT)<sup>3/2</sup> e<sup>−mv²/2kT</sup> 4πv² ∝ E e<sup>−E/kT</sup></div>
+<p>Written in terms of E = ½mv², P(v) rises linearly with E when E ≪ kT and falls exponentially when E ≫ kT.</p>
+<figure class="lecture-figure"><img src="03-maxwell-boltzmann-stellar-plasma.jpg" alt="Lecture slide: why the Maxwell-Boltzmann distribution is used for ions in a stellar plasma" loading="lazy"><figcaption>Why Maxwell–Boltzmann for ions in a stellar plasma. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 12 (printed p. 117).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Think about it: why not Fermi–Dirac? Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> Quantum statistics matters only when particles are packed so closely that their wave packets overlap: when the number density N is comparable to 1/λ<sub>th</sub>³, where λ<sub>th</sub> = h/(2πmkT)<sup>1/2</sup> is the thermal de Broglie wavelength. Then each quantum state is likely to be occupied and the Pauli principle reshapes the distribution (degeneracy).</p>
+  <ol class="derivation">
+    <li>Solar centre: kT ≈ 1.3 keV, ρ ≈ 150 g cm<sup>−3</sup> and hydrogen mass fraction X<sub>H</sub> ≈ 0.34, so the proton density is N = ρN<sub>A</sub>X<sub>H</sub>/M<sub>H</sub> ≈ 3 × 10<sup>25</sup> cm<sup>−3</sup>.</li>
+    <li>λ<sub>th</sub> = hc / (2πm<sub>p</sub>c²kT)<sup>1/2</sup> = (1.24 × 10<sup>−10</sup> MeV cm) / (2π × 938.3 × 0.0013 MeV²)<sup>1/2</sup> ≈ 4.5 × 10<sup>−11</sup> cm.</li>
+    <li>N λ<sub>th</sub>³ ≈ 3 × 10<sup>25</sup> × 9 × 10<sup>−32</sup> ≈ 3 × 10<sup>−6</sup> ≪ 1.</li>
+  </ol>
+  <p>The occupation of any state is tiny, so Fermi–Dirac reduces to Maxwell–Boltzmann. The nuclei are also non-relativistic, since kT (keV) ≪ m<sub>p</sub>c² (938 MeV). (Electrons, which are about 1,836 times lighter, can become degenerate in very dense stars such as white dwarfs; the nuclei usually do not.)</p>
+</details>
+<details class="physics-note show-answer"><summary>Think about it: both nuclei have Maxwellian velocities, so why only one integral? Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> Strictly, the rate is a double integral over the velocities of both nuclei: ⟨σv⟩ = ∬ P(v<sub>1</sub>) P(v<sub>2</sub>) σ(|v<sub>1</sub> − v<sub>2</sub>|) |v<sub>1</sub> − v<sub>2</sub>| d³v<sub>1</sub> d³v<sub>2</sub>.</p>
+  <ol class="derivation">
+    <li>Change variables to the centre-of-mass velocity V = (m<sub>1</sub>v<sub>1</sub> + m<sub>2</sub>v<sub>2</sub>)/M, with M = m<sub>1</sub> + m<sub>2</sub>, and the relative velocity v = v<sub>1</sub> − v<sub>2</sub>.</li>
+    <li>The kinetic energies separate exactly: ½m<sub>1</sub>v<sub>1</sub>² + ½m<sub>2</sub>v<sub>2</sub>² = ½MV² + ½m<sub>12</sub>v², with m<sub>12</sub> the reduced mass.</li>
+    <li>So the product of the two Maxwellians becomes a Maxwellian in V (mass M) times a Maxwellian in v (mass m<sub>12</sub>).</li>
+    <li>The cross-section depends only on the relative motion, so the integral over V just gives 1 (the distribution is normalised).</li>
+    <li>What remains is a single integral over the relative velocity, with the reduced mass: exactly the expression used in Week 2.</li>
+  </ol>
+</details>
+<div class="recap"><strong>Recap.</strong> N<sub>i</sub> = ρN<sub>A</sub>X<sub>i</sub>/M<sub>i</sub> = ρN<sub>A</sub>Y<sub>i</sub> links number densities to matter density. Ions in a stellar plasma are non-degenerate and non-relativistic, so their velocities are Maxwellian, and the two-body average reduces to one integral over the relative velocity with the reduced mass.</div>
+</section>
+
+<!-- ============================================================ 5. INVERSE: CROSS-SECTIONS -->
+<section class="lesson-card topic-panel" data-topic="inverse-xs" hidden>
+<div class="source-tag">LECTURES 12–13 · INVERSE REACTIONS: CROSS-SECTIONS · PRINTED PP. 118–127</div>
+<h2>5. Inverse reactions: relating the cross-sections</h2>
+<p>If 1 + 2 → 3 + 4 can happen, nothing forbids 3 + 4 → 1 + 2. Whether the inverse reaction matters depends on the Q-value and the temperature: at low temperatures positive-Q reactions dominate, but as a star evolves and heats up, particles gain enough energy for negative-Q reactions, and inverse reactions become progressively significant. There is also a practical reason: when a reaction cannot be measured directly, its inverse sometimes can, and the forward cross-section can then be calculated.</p>
+<div class="equation">Forward: 1 + 2 → 3 + 4 (Q &gt; 0) &nbsp;&nbsp;&nbsp; Inverse: 3 + 4 → 1 + 2 (Q &lt; 0, needs E ≥ |Q|)</div>
+<h3>A reaction through a compound nucleus</h3>
+<div class="cn-diagram-wrap">
+<svg viewBox="0 0 660 260" role="img" aria-labelledby="cn-title" class="chart-svg cn-svg">
+  <title id="cn-title">Entrance channel 1 plus 2 forms a compound nucleus in an excited state of spin J and parity pi, which decays to the exit channel 3 plus 4. Step 1 uses interaction H1, step 2 uses interaction H2.</title>
+  <defs><marker id="cn-arrowhead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#79d9e8"/></marker></defs>
+  <rect x="30" y="150" width="150" height="56" rx="8" class="cn-box"/><text x="105" y="176" text-anchor="middle" class="cn-label">Entrance channel</text><text x="105" y="195" text-anchor="middle" class="cn-sub">1 + 2 (spins j₁, j₂)</text>
+  <line x1="250" y1="70" x2="410" y2="70" class="cn-level"/><text x="330" y="58" text-anchor="middle" class="cn-label">Compound nucleus, excited state</text><text x="330" y="94" text-anchor="middle" class="cn-sub">E<tspan baseline-shift="sub" font-size="9">x</tspan>, J<tspan baseline-shift="super" font-size="9">π</tspan></text>
+  <line x1="250" y1="230" x2="410" y2="230" class="cn-level ground"/><text x="330" y="250" text-anchor="middle" class="cn-sub">ground state</text>
+  <rect x="480" y="150" width="150" height="56" rx="8" class="cn-box"/><text x="555" y="176" text-anchor="middle" class="cn-label">Exit channel</text><text x="555" y="195" text-anchor="middle" class="cn-sub">3 + 4 (spins j₃, j₄)</text>
+  <path d="M180 165 L248 80" class="cn-arrow"/><text x="206" y="116" text-anchor="end" class="cn-step">step 1 · H₁</text>
+  <path d="M412 80 L480 165" class="cn-arrow"/><text x="454" y="116" class="cn-step">step 2 · H₂</text>
+</svg>
+</div>
+<p>Nuclei 1 and 2 (entrance channel) form a compound nucleus in an excited state with angular momentum J and parity π, at excitation energy E<sub>x</sub>. The excited state does not live long: it decays to 3 + 4 (exit channel). The cross-section is a product of four terms:</p>
+<div class="equation">σ<sub>12</sub> = π ƛ<sub>12</sub>² · [ (2J + 1) / ((2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1)) ] · (1 + δ<sub>12</sub>) · |⟨3 + 4|H<sub>2</sub>|C⟩⟨C|H<sub>1</sub>|1 + 2⟩|²</div>
+<ol class="derivation">
+<li><strong>πƛ²</strong>, the quantum-mechanical “area”. Classically the area is π(R<sub>p</sub> + R<sub>t</sub>)², but a nuclear reaction is quantum mechanical, so the radius is replaced by the reduced de Broglie wavelength ƛ = ħ/(2m<sub>12</sub>E)<sup>1/2</sup>. In Lecture 12 the energy here is described as <span class="src-flag" data-flag-ref="c1">“energy of the projectile in the lab”</span>.</li>
+<li><strong>The statistical factor ω = (2J + 1)/[(2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1)].</strong> A state of angular momentum J has 2J + 1 substates, which is why 2J + 1 appears in the numerator. The entrance channel has (2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1) possible substate combinations, and the probability of being in the particular one that couples to the compound state is inversely proportional to this number.</li>
+<li><strong>(1 + δ<sub>12</sub>)</strong>, for identical particles. The cross-section is twice as large for identical particles in the entrance channel, because projectile and target cannot be distinguished. This factor cancels against the 1/(1 + δ<sub>12</sub>) in the reaction rate, which prevents pairs being counted twice.</li>
+<li><strong>The matrix elements.</strong> Each step is a transition caused by an interaction: H<sub>1</sub> takes 1 + 2 to the compound state, and H<sub>2</sub> takes the compound state to 3 + 4. The squared product gives the probability and depends on whether the strong, electromagnetic or weak interaction is involved. H<sub>1</sub> and H<sub>2</sub> need not be the same.</li>
+</ol>
+<aside class="source-note clarification" id="note-c1"><span class="source-note-badge">3</span><div><strong>Clarification</strong><p>When ƛ is written with the reduced mass m<sub>12</sub>, the energy must be the <em>centre-of-mass</em> energy: ƛ<sub>ik</sub>² = ħ²/(2μ<sub>ik</sub>E<sub>ik</sub>), with E<sub>ik</sub> the CM energy (non-relativistic), as Lecture 13's slide states. The laboratory energy can be used instead only together with the projectile mass and the factor (m<sub>p</sub> + m<sub>t</sub>)/m<sub>t</sub>, as in the Week 2 formula. Both forms describe the same quantity.</p><p class="source-note-ref">Source: Lecture 13 slide (printed p. 127); Week 2, Lesson 9.</p></div></aside>
+<figure class="lecture-figure"><img src="04-inverse-reactions-cross-section.jpg" alt="Lecture slide: inverse reactions, compound nucleus, statistical factor and the four-term cross-section" loading="lazy"><figcaption>Inverse reactions and the four-term cross-section. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 12 (printed p. 119).</span></figcaption></figure>
+<h3>Time-reversal invariance</h3>
+<p>For the inverse reaction, the same compound state is involved (the same J), but the entrance channel is now 3 + 4:</p>
+<div class="equation">σ<sub>34</sub> = π ƛ<sub>34</sub>² · [ (2J + 1) / ((2j<sub>3</sub> + 1)(2j<sub>4</sub> + 1)) ] · (1 + δ<sub>34</sub>) · |⟨1 + 2|H<sub>2</sub>|C⟩⟨C|H<sub>1</sub>|3 + 4⟩|²</div>
+<p>The laws governing nuclear reactions do not change if the direction is reversed: this is the <strong>principle of time-reversal invariance</strong>. The matrix elements are therefore the same in both directions, just in reverse order. No violation has been observed, at least for the strong and electromagnetic interactions. So in the ratio of the two cross-sections, the matrix elements cancel.</p>
+<figure class="lecture-figure"><img src="05-inverse-reactions-compound-nucleus.jpg" alt="Lecture slide: forward and inverse cross-sections with matrix elements and the principle of time-reversal invariance" loading="lazy"><figcaption>Forward and inverse cross-sections; the principle of time-reversal invariance. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 13 (printed p. 123).</span></figcaption></figure>
+<h3>The ratio of cross-sections</h3>
+<p>Using ƛ<sub>ik</sub>² = ħ²/(2μ<sub>ik</sub>E<sub>ik</sub>), the slide gives</p>
+<div class="equation"><span class="src-flag" data-flag-ref="c2">σ<sub>34</sub>/σ<sub>12</sub></span> = (m<sub>3</sub>m<sub>4</sub>E<sub>34</sub>) / (m<sub>1</sub>m<sub>2</sub>E<sub>12</sub>) · [(2j<sub>3</sub> + 1)(2j<sub>4</sub> + 1)(1 + δ<sub>12</sub>)] / [(2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1)(1 + δ<sub>34</sub>)]</div>
+<aside class="source-note correction" id="note-c2"><span class="source-note-badge">4</span><div><strong>Correction (ratio inverted)</strong><p>The right-hand side is the ratio σ<sub>12</sub>/σ<sub>34</sub>, not σ<sub>34</sub>/σ<sub>12</sub>. Dividing the two four-term expressions:</p><ol class="derivation"><li>ƛ<sub>12</sub>²/ƛ<sub>34</sub>² = (μ<sub>34</sub>E<sub>34</sub>)/(μ<sub>12</sub>E<sub>12</sub>).</li><li>ω<sub>12</sub>/ω<sub>34</sub> = [(2j<sub>3</sub> + 1)(2j<sub>4</sub> + 1)]/[(2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1)], since the 2J + 1 cancels.</li><li>The matrix elements cancel (time-reversal invariance).</li></ol><div class="equation">σ<sub>12</sub>/σ<sub>34</sub> = (μ<sub>34</sub>E<sub>34</sub>)/(μ<sub>12</sub>E<sub>12</sub>) · [(2j<sub>3</sub> + 1)(2j<sub>4</sub> + 1)(1 + δ<sub>12</sub>)] / [(2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1)(1 + δ<sub>34</sub>)]</div><p>Because m<sub>1</sub> + m<sub>2</sub> ≈ m<sub>3</sub> + m<sub>4</sub>, μ<sub>34</sub>/μ<sub>12</sub> ≈ m<sub>3</sub>m<sub>4</sub>/(m<sub>1</sub>m<sub>2</sub>), which is the slide's mass factor. This orientation is also the one that gives the slide's (correct) rate-ratio formula in Lesson 6.</p><p class="source-note-ref">Source: direct division of the four-term cross-sections; C. E. Rolfs &amp; W. S. Rodney, Cauldrons in the Cosmos (1988), ch. 3.</p></div></aside>
+<p>The ratio contains no property of the compound nucleus: the two-step character has disappeared. So if the cross-section is measured in one direction, the other follows from the masses, energies and spins alone.</p>
+<div class="recap"><strong>Recap.</strong> σ = πƛ² · ω · (1 + δ) · |matrix elements|². Time-reversal invariance makes the matrix elements identical for a reaction and its inverse, so σ<sub>12</sub>/σ<sub>34</sub> depends only on reduced masses, CM energies, spins and identical-particle factors.</div>
+</section>
+
+<!-- ============================================================ 6. INVERSE: RATE RATIO -->
+<section class="lesson-card topic-panel" data-topic="inverse-rate" hidden>
+<div class="source-tag">LECTURES 13–14 · INVERSE REACTIONS: THE RATE RATIO · PRINTED PP. 127–131</div>
+<h2>6. Inverse reactions: the ratio of reaction rates</h2>
+<p>Write the rate per pair for both directions, each with its own reduced mass and CM energy:</p>
+<div class="equation">⟨σv⟩<sub>12</sub> = (8/πμ<sub>12</sub>)<sup>1/2</sup> (kT)<sup>−3/2</sup> ∫ σ<sub>12</sub>E<sub>12</sub>e<sup>−E<sub>12</sub>/kT</sup> dE<sub>12</sub> &nbsp;&nbsp;&nbsp; ⟨σv⟩<sub>34</sub> = (8/πμ<sub>34</sub>)<sup>1/2</sup> (kT)<sup>−3/2</sup> ∫ σ<sub>34</sub>E<sub>34</sub>e<sup>−E<sub>34</sub>/kT</sup> dE<sub>34</sub></div>
+<ol class="derivation">
+<li>Energy conservation links the two CM energies: E<sub>34</sub> = E<sub>12</sub> + Q.</li>
+<li>Use the cross-section ratio to replace σ<sub>34</sub>E<sub>34</sub> by σ<sub>12</sub>E<sub>12</sub> times the mass and spin factors.</li>
+<li>Then e<sup>−E<sub>34</sub>/kT</sup> = e<sup>−E<sub>12</sub>/kT</sup> e<sup>−Q/kT</sup>, so the remaining integral is the forward one, multiplied by e<sup>−Q/kT</sup>.</li>
+</ol>
+<div class="equation">⟨σv⟩<sub>34</sub> / ⟨σv⟩<sub>12</sub> = [(2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1)(1 + δ<sub>34</sub>)] / [(2j<sub>3</sub> + 1)(2j<sub>4</sub> + 1)(1 + δ<sub>12</sub>)] · (μ<sub>12</sub>/μ<sub>34</sub>)<sup>3/2</sup> · e<sup>−Q/kT</sup></div>
+<p>The factors before the exponential are normally of order one. So the ratio is controlled by the exponential, which contains only the Q-value and the temperature. Numerically, with Q<sub>6</sub> in MeV and T<sub>9</sub> in GK:</p>
+<div class="equation">⟨σv⟩<sub>34</sub> / ⟨σv⟩<sub>12</sub> ∝ e<sup>−11.605 Q<sub>6</sub>/T<sub>9</sub></sup></div>
+<p>The ratio is very sensitive to the Q-value, and it becomes significant at high temperature. The lecture's numbers: over <span class="src-flag" data-flag-ref="r1">“0.1 Giga Kelvin to 10 Mega Kelvin”</span>, the ratio ranges from about 10<sup>−50</sup> to 10<sup>−2</sup>.</p>
+<aside class="source-note correction" id="note-r1"><span class="source-note-badge">5</span><div><strong>Correction (temperature range)</strong><p>The range on the slides is 0.2 GK to 10 GK (T<sub>9</sub> = 0.2 → 10), over which the ratio grows from about 10<sup>−51</sup> to 10<sup>−2</sup> (Lecture 13 slide; the Lecture 14 slide rounds the lower end to 10<sup>−50</sup>). “10 Mega Kelvin” is a slip for 10 GK: the inverse rate grows with temperature, so the range must run from low to high T.</p><p class="source-note-ref">Source: Lecture 13 slide (printed p. 127) and Lecture 14 slide (printed p. 130).</p></div></aside>
+<figure class="lecture-figure"><img src="06-cross-section-and-rate-ratios.jpg" alt="Lecture slide: ratio of cross-sections, forward and inverse rates per pair, and the rate ratio with e to the minus Q over kT" loading="lazy"><figcaption>Ratio of cross-sections and of reaction rates. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 13 (printed p. 127).</span></figcaption></figure>
+<div class="science-animation" data-ratio-widget>
+  <div class="animation-heading"><strong>Explore: when do inverse reactions matter?</strong><span>e<sup>−11.605 Q/T<sub>9</sub></sup> · LOG SCALES</span></div>
+  <p>Choose the Q-value of the forward reaction. The curve shows the exponential factor in ⟨σv⟩<sub>34</sub>/⟨σv⟩<sub>12</sub> from 0.1 to 10 GK (the order-one prefactor is set to 1).</p>
+  <svg viewBox="0 0 660 300" role="img" aria-labelledby="rr-title" class="chart-svg" data-rr-svg><title id="rr-title">Ratio of inverse to forward reaction rate versus temperature on logarithmic axes: it rises steeply with temperature.</title></svg>
+  <div class="calc-grid">
+    <label><span>Q (MeV)</span> <input type="range" min="0.5" max="10" step="0.05" value="2" data-rr-q><output data-rr-q-out></output></label>
+    <label><span>T<sub>9</sub></span> <input type="range" min="-1" max="1" step="0.01" value="0" data-rr-logt><output data-rr-t-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>kT</span><strong data-rr-kt></strong></div><div><span>Q / kT</span><strong data-rr-qkt></strong></div><div><span>e<sup>−Q/kT</sup></span><strong data-rr-ratio></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> For Q ≈ 2 MeV the factor rises from about 10<sup>−51</sup> at T<sub>9</sub> = 0.2 to about 10<sup>−1</sup> at T<sub>9</sub> = 10, consistent with the lecture's range once the order-one prefactor is included.</p>
+</div>
+<h3>The net reaction rate</h3>
+<p>When both directions operate, the total (net) rate is the difference:</p>
+<div class="equation">r = r<sub>12</sub> − r<sub>34</sub> = N<sub>1</sub>N<sub>2</sub>⟨σv⟩<sub>12</sub>/(1 + δ<sub>12</sub>) − N<sub>3</sub>N<sub>4</sub>⟨σv⟩<sub>34</sub>/(1 + δ<sub>34</sub>)</div>
+<p>Using the rate ratio, the (1 + δ<sub>34</sub>) factors cancel and</p>
+<div class="equation">r = [⟨σv⟩<sub>12</sub>/(1 + δ<sub>12</sub>)] · { N<sub>1</sub>N<sub>2</sub> − N<sub>3</sub>N<sub>4</sub> · [(2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1)] / [(2j<sub>3</sub> + 1)(2j<sub>4</sub> + 1)] · (μ<sub>12</sub>/μ<sub>34</sub>)<sup>3/2</sup> e<sup>−Q/kT</sup> }</div>
+<figure class="lecture-figure"><img src="07-total-reaction-rate.jpg" alt="Lecture slide: rate ratio proportional to e to the minus 11.6 Q over T9, and the total reaction rate" loading="lazy"><figcaption>Rate ratio in numerical form and the total reaction rate. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 14 (printed p. 130).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> ⟨σv⟩<sub>34</sub>/⟨σv⟩<sub>12</sub> = (spin and identical-particle factors)·(μ<sub>12</sub>/μ<sub>34</sub>)<sup>3/2</sup>·e<sup>−Q/kT</sup> ∝ e<sup>−11.605Q<sub>6</sub>/T<sub>9</sub></sup>. The ratio is extremely sensitive to Q and grows rapidly with temperature. The net rate is r<sub>12</sub> − r<sub>34</sub>.</div>
+</section>
+
+<!-- ============================================================ 7. PHOTODISINTEGRATION -->
+<section class="lesson-card topic-panel" data-topic="photodis" hidden>
+<div class="source-tag">LECTURE 14 · PHOTODISINTEGRATION · PRINTED PP. 131–132</div>
+<h2>7. Photodisintegration: the inverse of radiative capture</h2>
+<p>The lecture's example is proton capture on <sup>12</sup>C and its reverse:</p>
+<div class="equation">p + <sup>12</sup>C → <sup>13</sup>N + γ &nbsp;(Q ≈ +1.94 MeV) &nbsp;&nbsp;&nbsp;&nbsp; γ + <sup>13</sup>N → p + <sup>12</sup>C &nbsp;(Q ≈ −1.94 MeV)</div>
+<p>In the second reaction a heavier nucleus splits into lighter ones because it absorbed a photon: photodisintegration. At high temperatures the photons have energies of the order of MeV and can induce such reactions. The rate is r<sub>γ</sub> = N<sub>3</sub>N<sub>γ</sub>⟨σv⟩<sub>3γ</sub>, and the total photon density from Planck's law is used for N<sub>γ</sub>. The resulting ratio of the photodisintegration rate to the capture rate is</p>
+<div class="equation">⟨σv⟩<sub>3γ</sub> / ⟨σv⟩<sub>12</sub> = (169 / 8π<sup>5</sup>)<sup>1/2</sup> · [(2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1)/(2j<sub>3</sub> + 1)] · (μc²/kT)<sup>3/2</sup> · e<sup>−Q/kT</sup></div>
+<p>Here, unlike the charged-particle case, there is a second large factor besides the exponential: the ratio of rest-mass energy to thermal energy. The slide puts μc² ≥ 1 GeV; more precisely it is of the order of 1 GeV (0.86 GeV for p + <sup>12</sup>C), while kT is at most of the order of an MeV, so (μc²/kT)<sup>3/2</sup> is very large at all temperatures. So once the photons are hot enough for e<sup>−Q/kT</sup> to stop being tiny, photodisintegration plays a very important role.</p>
+<p>The slide gives the total photon density as <span class="src-flag" data-flag-ref="p1">N<sub>γ</sub> = 8π<sup>4</sup>(kT)<sup>3</sup> / (13c<sup>3</sup>h<sup>3</sup>)</span>.</p>
+<aside class="source-note clarification" id="note-p1"><span class="source-note-badge">6</span><div><strong>Clarification (an approximation)</strong><p>Integrating Planck's number spectrum exactly gives N<sub>γ</sub> = [8π/(hc)<sup>3</sup>](kT)<sup>3</sup> ∫₀<sup>∞</sup> x²/(e<sup>x</sup> − 1) dx = 16πζ(3)(kT)<sup>3</sup>/(hc)<sup>3</sup> ≈ 60.42 (kT/hc)<sup>3</sup>. The slide's 8π<sup>4</sup>/13 ≈ 59.94 is a convenient approximation, within 0.8 %. The (169/8π<sup>5</sup>)<sup>1/2</sup> = 13/(8π<sup>5</sup>)<sup>1/2</sup> prefactor in the ratio comes from the same approximation. The slide quotes Q = ±1.95 MeV; the accurate Q-value of <sup>12</sup>C(p,γ)<sup>13</sup>N is 1.943 MeV.</p><p class="source-note-ref">Source: integration of Planck's law (ζ(3) = 1.2021); AME2020 atomic mass evaluation (Wang et al., Chinese Phys. C 45, 030003 (2021)).</p></div></aside>
+<details class="physics-note show-answer"><summary>Derivation: where the ratio comes from. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> For non-identical nuclei 1 and 2:</p>
+  <ol class="derivation">
+    <li>Detailed balance (time-reversal invariance) for capture and photodisintegration gives the decay constant: λ<sub>γ</sub>(3) = [(2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1)/(2j<sub>3</sub> + 1)] (μkT/2πħ²)<sup>3/2</sup> e<sup>−Q/kT</sup> ⟨σv⟩<sub>12</sub>.</li>
+    <li>Rewrite (μkT/2πħ²)<sup>3/2</sup> = (2π)<sup>3/2</sup>(μc²kT)<sup>3/2</sup>/(hc)<sup>3</sup>.</li>
+    <li>The rate per photon is ⟨σv⟩<sub>3γ</sub> = λ<sub>γ</sub>(3)/N<sub>γ</sub>, with N<sub>γ</sub> = (8π<sup>4</sup>/13)(kT)<sup>3</sup>/(hc)<sup>3</sup>.</li>
+    <li>Dividing, the (hc)<sup>3</sup> cancels and (kT)<sup>3/2</sup>/(kT)<sup>3</sup> = (kT)<sup>−3/2</sup>, leaving (μc²/kT)<sup>3/2</sup>. The numbers combine to 13(2π)<sup>3/2</sup>/(8π<sup>4</sup>) = (169/8π<sup>5</sup>)<sup>1/2</sup> ≈ 0.263.</li>
+  </ol>
+</details>
+<figure class="lecture-figure"><img src="08-photodisintegration.jpg" alt="Lecture slide: photodisintegration as the reverse of radiative capture, with the rate ratio including mu c squared over kT" loading="lazy"><figcaption>Photodisintegration as the reverse of radiative capture. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 14 (printed p. 131).</span></figcaption></figure>
+<p>Why does this matter? Most reactions that synthesise new elements in stars are radiative captures; though slow, they are essential. At elevated temperatures their inverses compete, and the balance between the two decides how a star evolves.</p>
+<div class="recap"><strong>Recap.</strong> Photodisintegration is the inverse of radiative capture. Its rate ratio contains e<sup>−Q/kT</sup> and also (μc²/kT)<sup>3/2</sup>, which is very large because μc² (of the order of 1 GeV) ≫ kT. At high temperatures photodisintegration becomes very important.</div>
+</section>
+
+<!-- ============================================================ 8. ENERGY PRODUCTION -->
+<section class="lesson-card topic-panel" data-topic="energy" hidden>
+<div class="source-tag">LECTURE 14 · ENERGY PRODUCTION IN STARS · PRINTED PP. 132–134</div>
+<h2>8. Energy production in stars</h2>
+<p>Each reaction releases its Q-value; the reaction rate counts reactions per unit volume per unit time. So the energy generated per unit volume per unit time is</p>
+<div class="equation">ε<sub>12</sub> = Q r<sub>12</sub> &nbsp;&nbsp; erg s<sup>−1</sup> cm<sup>−3</sup></div>
+<p>It is usually written per unit mass, using the matter density:</p>
+<div class="equation">ε<sub>12</sub> = Q r<sub>12</sub> / ρ &nbsp;&nbsp; erg s<sup>−1</sup> g<sup>−1</sup></div>
+<p>At high temperatures the inverse reaction proceeds too, and it absorbs energy: ε<sub>34</sub> = −Q r<sub>34</sub>/ρ. The net energy production from this pair of reactions is</p>
+<div class="equation">ε<sub>net</sub> = ε<sub>12</sub> + ε<sub>34</sub> = (r<sub>12</sub> − r<sub>34</sub>) Q / ρ</div>
+<figure class="lecture-figure"><img src="09-energy-production-in-stars.jpg" alt="Lecture slide: energy production in stars from Q-value times reaction rate, the inverse reaction, net energy production and neutrinos" loading="lazy"><figcaption>Energy production in stars. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 14 (printed p. 133).</span></figcaption></figure>
+<h3>Why neutrino energy is not counted</h3>
+<p>Almost every product of a nuclear reaction, every nucleus and every photon, is absorbed within the star and heats it. Neutrinos are the exception. They are emitted in β⁺ and β⁻ decays, interact only weakly, and escape the star as if nothing were there. That is exactly why they can be detected on Earth (Week 2). Their energy is therefore not deposited in the star and must not be counted in its energy production:</p>
+<div class="equation">energy produced by the star = total energy released − energy carried away by neutrinos</div>
+<p>The positron from β⁺ decay is different: it quickly meets an electron and annihilates into two 511 keV gamma rays, which are absorbed in the star like any other gamma rays. So the annihilation energy <em>is</em> counted. This rule will be applied carefully when the burning processes are discussed later in the course.</p>
+<div class="recap"><strong>Recap.</strong> ε = Q r/ρ (erg s<sup>−1</sup> g<sup>−1</sup>). With an inverse reaction, ε<sub>net</sub> = (r<sub>12</sub> − r<sub>34</sub>)Q/ρ. Neutrino energy escapes and is excluded; positron annihilation energy stays in the star and is included.</div>
+</section>
+
+<!-- ============================================================ 9. MEAN LIFETIME -->
+<section class="lesson-card topic-panel" data-topic="lifetime" hidden>
+<div class="source-tag">LECTURES 14–15 · MEAN LIFETIME OF A NUCLEUS · PRINTED PP. 134–142</div>
+<h2>9. Mean lifetime of a nucleus</h2>
+<p>A nucleus produced in a star does not last forever: it may react with other nuclei, or decay. The time it survives is a key quantity in stellar evolution.</p>
+<h3>Lifetime against destruction by another nucleus</h3>
+<ol class="derivation">
+<li>The destruction of nuclei of type 1 by reactions with type 2 behaves like a decay: (dN<sub>1</sub>/dt)<sub>2</sub> = −λ<sub>2</sub>(1)N<sub>1</sub> = −N<sub>1</sub>/τ<sub>2</sub>(1), where τ<sub>2</sub>(1) = 1/λ<sub>2</sub>(1) is the mean lifetime of 1 against destruction by 2.</li>
+<li>In terms of the reaction rate: (dN<sub>1</sub>/dt)<sub>2</sub> = −(1 + δ<sub>12</sub>) r<sub>12</sub>. The factor (1 + δ<sub>12</sub>) appears because, for identical nuclei, each reaction destroys two of them.</li>
+<li>Substitute r<sub>12</sub> = N<sub>1</sub>N<sub>2</sub>⟨σv⟩<sub>12</sub>/(1 + δ<sub>12</sub>): the identical-particle factors cancel, and (dN<sub>1</sub>/dt)<sub>2</sub> = −N<sub>1</sub>N<sub>2</sub>⟨σv⟩<sub>12</sub>.</li>
+<li>Comparing with step 1:</li>
+</ol>
+<div class="equation">τ<sub>2</sub>(1) = 1 / (N<sub>2</sub>⟨σv⟩<sub>12</sub>) = [ ρ (X<sub>2</sub>/M<sub>2</sub>) N<sub>A</sub>⟨σv⟩<sub>12</sub> ]<sup>−1</sup></div>
+<p>The lifetime depends on the number density of the <em>destroying</em> nuclei, N<sub>2</sub>, and on the rate per pair. It is short when N<sub>2</sub> and ⟨σv⟩ are large. The second form, using the mass fraction (Lesson 4), shows the dependence on the stellar density, and on the temperature through ⟨σv⟩. Similarly, τ<sub>1</sub>(2) = 1/(N<sub>1</sub>⟨σv⟩<sub>12</sub>).</p>
+<p>If nucleus 1 can be destroyed in several ways (by protons, by α particles, by decay, …), the rates add:</p>
+<div class="equation">1/τ(1) = Σ<sub>i</sub> 1/τ<sub>i</sub>(1)</div>
+<figure class="lecture-figure"><img src="10-mean-lifetime.jpg" alt="Lecture slide: mean lifetime of nucleus 1 against destruction by nucleus 2" loading="lazy"><figcaption>Mean lifetime of a nucleus. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 14 (printed p. 134).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="11-mean-lifetime-and-mass-fraction.jpg" alt="Lecture slide: mean lifetime expressed with matter density, mass fraction and N_A sigma v" loading="lazy"><figcaption>The lifetime in terms of density and mass fraction. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 15 (printed p. 139).</span></figcaption></figure>
+<h3>Worked example: which process destroys <sup>25</sup>Al?</h3>
+<p>In a stellar plasma, <sup>25</sup>Al (13 protons, 12 neutrons) can be destroyed by proton capture, <sup>25</sup>Al(p,γ)<sup>26</sup>Si, or by β⁺ decay to <sup>25</sup>Mg with half-life 7.2 s. Data: T = 0.3 GK, N<sub>A</sub>⟨σv⟩ = 1.8 × 10<sup>−3</sup> cm³ mol<sup>−1</sup> s<sup>−1</sup>, ρ = 10<sup>4</sup> g cm<sup>−3</sup>, hydrogen mass fraction X<sub>H</sub> = 0.7.</p>
+<div class="worked-example">
+<ol class="derivation">
+<li>Proton capture: τ<sub>p</sub>(<sup>25</sup>Al) = [ρ (X<sub>H</sub>/M<sub>H</sub>) N<sub>A</sub>⟨σv⟩]<sup>−1</sup>.</li>
+<li>Substitute: ρ X<sub>H</sub>/M<sub>H</sub> = 10<sup>4</sup> × 0.7 / 1.0078 = 6946 mol cm<sup>−3</sup>; times N<sub>A</sub>⟨σv⟩ = 6946 × 1.8 × 10<sup>−3</sup> = 12.5 s<sup>−1</sup>.</li>
+<li>τ<sub>p</sub> = 1/12.5 s<sup>−1</sup> = <strong>0.080 s</strong>.</li>
+<li>β⁺ decay: τ<sub>β</sub> = T<sub>½</sub>/ln 2 = 7.2 s / 0.693 = <strong>10.4 s</strong>.</li>
+<li>Conclusion: 0.08 s ≪ 10.4 s, so proton capture is the dominant way <sup>25</sup>Al is destroyed under these conditions, even though <sup>25</sup>Al is radioactive.</li>
+</ol>
+<p class="note">While substituting, the transcript reads the data as <span class="src-flag" data-flag-ref="a1">“mass fraction is 0.4 … 1.078 amu”</span>.</p>
+<aside class="source-note correction" id="note-a1"><span class="source-note-badge">7</span><div><strong>Correction (slips in the substitution)</strong><p>The given mass fraction is X<sub>H</sub> = 0.7 (as stated in the problem and on the slide), and the mass of hydrogen is 1.0078 u, not 1.078 u. The stated answer, 0.08 s, follows only from these values: with X = 0.4 the lifetime would be 0.14 s.</p><p class="source-note-ref">Source: Lecture 15 slide (printed p. 140); direct calculation.</p></div></aside>
+</div>
+<figure class="lecture-figure"><img src="12-aluminium-25-lifetimes.jpg" alt="Lecture slide: aluminium-25 lifetime against proton capture versus beta-plus decay" loading="lazy"><figcaption>The <sup>25</sup>Al example. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 15 (printed p. 140).</span></figcaption></figure>
+<div class="calc-widget" data-life-widget>
+  <div class="animation-heading"><strong>Calculator: reaction versus decay</strong><span>τ = [ρ(X/M)N<sub>A</sub>⟨σv⟩]<sup>−1</sup> · τ<sub>β</sub> = T<sub>½</sub>/ln 2</span></div>
+  <p>The sliders start at the lecture's <sup>25</sup>Al values. Change the density or the rate and see which process wins.</p>
+  <div class="calc-grid">
+    <label><span>log<sub>10</sub> ρ (g cm<sup>−3</sup>)</span> <input type="range" min="0" max="8" step="0.1" value="4" data-life-rho><output data-life-rho-out></output></label>
+    <label><span>Mass fraction X of the destroying nuclei</span> <input type="range" min="0.01" max="1" step="0.01" value="0.7" data-life-x><output data-life-x-out></output></label>
+    <label><span>log<sub>10</sub> N<sub>A</sub>⟨σv⟩ (cm³ mol<sup>−1</sup> s<sup>−1</sup>)</span> <input type="range" min="-8" max="2" step="0.005" value="-2.745" data-life-sv><output data-life-sv-out></output></label>
+    <label><span>Decay half-life T<sub>½</sub> (s)</span> <input type="range" min="0.1" max="100" step="0.1" value="7.2" data-life-half><output data-life-half-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>τ (reaction)</span><strong data-life-tr></strong></div><div><span>τ (decay)</span><strong data-life-td></strong></div><div><span>Total τ, 1/τ = Σ 1/τ<sub>i</sub></span><strong data-life-tt></strong></div></div>
+  <div class="animation-readout" data-life-readout></div>
+  <p class="note">The destroying nuclei are taken to be protons (M = 1.0078 u). Total lifetime: 1/τ = 1/τ<sub>reaction</sub> + 1/τ<sub>decay</sub>.</p>
+</div>
+<div class="recap"><strong>Recap.</strong> τ<sub>2</sub>(1) = 1/(N<sub>2</sub>⟨σv⟩) = [ρ(X<sub>2</sub>/M<sub>2</sub>)N<sub>A</sub>⟨σv⟩]<sup>−1</sup>, and 1/τ = Σ1/τ<sub>i</sub>. For <sup>25</sup>Al at 0.3 GK and 10<sup>4</sup> g cm<sup>−3</sup>, proton capture (0.08 s) beats β⁺ decay (10.4 s).</div>
+</section>
+
+<!-- ============================================================ 10. ABUNDANCE EVOLUTION -->
+<section class="lesson-card topic-panel" data-topic="abundance" hidden>
+<div class="source-tag">LECTURE 15 · TIME-DEPENDENT ABUNDANCE EVOLUTION · PRINTED PP. 142–143</div>
+<h2>10. Abundance evolution and reaction networks</h2>
+<p>To follow the abundance of one nucleus in time, list every way it is produced and every way it is destroyed. The lecture builds the equation for <sup>25</sup>Al.</p>
+<div class="network-wrap">
+<svg viewBox="0 0 660 340" role="img" aria-labelledby="net-title" class="chart-svg net-svg">
+  <title id="net-title">Aluminium-25 at the centre. Produced by magnesium-24 proton capture, magnesium-22 alpha-proton reaction, silicon-25 beta-plus decay and silicon-26 photodisintegration. Destroyed by proton capture to silicon-26, alpha-proton reaction to silicon-28, beta-plus decay to magnesium-25 and photodisintegration to magnesium-24.</title>
+  <defs>
+    <marker id="net-in" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8de2c0"/></marker>
+    <marker id="net-out" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e58a78"/></marker>
+  </defs>
+  <text x="140" y="24" text-anchor="middle" class="net-head in">PRODUCED BY</text><text x="520" y="24" text-anchor="middle" class="net-head out">DESTROYED BY</text>
+  <circle cx="330" cy="180" r="46" class="net-core"/><text x="330" y="186" text-anchor="middle" class="net-core-label"><tspan baseline-shift="super" font-size="11">25</tspan>Al</text>
+  <g class="net-in-g">
+    <text x="20" y="74" class="net-label"><tspan baseline-shift="super" font-size="9">24</tspan>Mg(p,γ)<tspan baseline-shift="super" font-size="9">25</tspan>Al</text><path d="M178 70 L290 150" class="net-arrow in"/>
+    <text x="20" y="144" class="net-label"><tspan baseline-shift="super" font-size="9">22</tspan>Mg(α,p)<tspan baseline-shift="super" font-size="9">25</tspan>Al</text><path d="M178 140 L282 170" class="net-arrow in"/>
+    <text x="20" y="214" class="net-label"><tspan baseline-shift="super" font-size="9">25</tspan>Si(β⁺ν)<tspan baseline-shift="super" font-size="9">25</tspan>Al</text><path d="M178 210 L282 192" class="net-arrow in"/>
+    <text x="20" y="284" class="net-label"><tspan baseline-shift="super" font-size="9">26</tspan>Si(γ,p)<tspan baseline-shift="super" font-size="9">25</tspan>Al</text><path d="M178 280 L292 212" class="net-arrow in"/>
+  </g>
+  <g class="net-out-g">
+    <path d="M370 150 L475 70" class="net-arrow out"/><text x="480" y="74" class="net-label"><tspan baseline-shift="super" font-size="9">25</tspan>Al(p,γ)<tspan baseline-shift="super" font-size="9">26</tspan>Si</text>
+    <path d="M378 170 L475 140" class="net-arrow out"/><text x="480" y="144" class="net-label"><tspan baseline-shift="super" font-size="9">25</tspan>Al(α,p)<tspan baseline-shift="super" font-size="9">28</tspan>Si</text>
+    <path d="M378 192 L475 210" class="net-arrow out"/><text x="480" y="214" class="net-label"><tspan baseline-shift="super" font-size="9">25</tspan>Al(β⁺ν)<tspan baseline-shift="super" font-size="9">25</tspan>Mg</text>
+    <path d="M368 212 L475 280" class="net-arrow out"/><text x="480" y="284" class="net-label"><tspan baseline-shift="super" font-size="9">25</tspan>Al(γ,p)<tspan baseline-shift="super" font-size="9">24</tspan>Mg</text>
+  </g>
+</svg>
+</div>
+<p>Each production process has its mirror image among the destruction processes: forward and inverse reactions again. Putting them together:</p>
+<div class="equation eq-left">dN(<sup>25</sup>Al)/dt = N<sub>p</sub>N(<sup>24</sup>Mg)⟨σv⟩<sub><sup>24</sup>Mg(p,γ)</sub> + N<sub>α</sub>N(<sup>22</sup>Mg)⟨σv⟩<sub><sup>22</sup>Mg(α,p)</sub> + N(<sup>25</sup>Si)λ<sub><sup>25</sup>Si(β⁺ν)</sub> + N(<sup>26</sup>Si)λ<sub><sup>26</sup>Si(γ,p)</sub> + …<br>&nbsp;&nbsp;&nbsp;&nbsp;− N<sub>p</sub>N(<sup>25</sup>Al)⟨σv⟩<sub><sup>25</sup>Al(p,γ)</sub> − N<sub>α</sub>N(<sup>25</sup>Al)⟨σv⟩<sub><sup>25</sup>Al(α,p)</sub> − N(<sup>25</sup>Al)λ<sub><sup>25</sup>Al(β⁺ν)</sub> − N(<sup>25</sup>Al)λ<sub><sup>25</sup>Al(γ,p)</sub> − …</div>
+<p>Production terms are positive, destruction terms negative. Two-body reactions contribute N·N·⟨σv⟩; decays and photodisintegrations contribute N·λ. Writing such an equation for every nucleus with available data gives a <strong>reaction network</strong>, which is solved analytically or, more usually, numerically.</p>
+<figure class="lecture-figure"><img src="13-aluminium-25-abundance-evolution.jpg" alt="Lecture slide: production and destruction processes of aluminium-25 and the time evolution equation of its abundance" loading="lazy"><figcaption>Time evolution of the <sup>25</sup>Al abundance. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 15 (printed p. 142).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Homework: write the general abundance equation for any nucleus i. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> Sum over the three kinds of process the lecture names (particle-induced reactions, decays and photodisintegration), with production terms positive and destruction terms negative:</p>
+  <div class="equation eq-left">dN<sub>i</sub>/dt = Σ<sub>j,k</sub> N<sub>j</sub>N<sub>k</sub>⟨σv⟩<sub>jk→i</sub> / (1 + δ<sub>jk</sub>) + Σ<sub>l</sub> λ<sub>l→i</sub> N<sub>l</sub> + Σ<sub>m</sub> λ<sub>γ</sub>(m→i) N<sub>m</sub><br>&nbsp;&nbsp;&nbsp;&nbsp;− N<sub>i</sub> Σ<sub>j</sub> N<sub>j</sub>⟨σv⟩<sub>ij</sub> − N<sub>i</sub> λ<sub>i</sub> − N<sub>i</sub> λ<sub>γ</sub>(i)</div>
+  <ol class="derivation">
+    <li>First sum: two-body reactions j + k that produce i (the 1/(1 + δ<sub>jk</sub>) avoids double-counting identical pairs).</li>
+    <li>Second sum: decays of nuclei l into i (β⁺, β⁻, electron capture, α decay…), each with its decay constant.</li>
+    <li>Third sum: photodisintegrations of nuclei m that produce i.</li>
+    <li>Destruction: by every reaction partner j (each term N<sub>i</sub>N<sub>j</sub>⟨σv⟩<sub>ij</sub>; for j = i the factor 2 for two destroyed nuclei and the 1/2 for pairs cancel, exactly as in Lesson 9), by its own decay, and by photodisintegration.</li>
+    <li>Each destruction term is N<sub>i</sub>/τ for the corresponding process, so the sum of destruction terms is N<sub>i</sub>/τ(i) with 1/τ(i) = Σ 1/τ<sub>k</sub>(i).</li>
+  </ol>
+  <p>If one reaction produces two nuclei of type i, its production term is multiplied by 2: for example <sup>7</sup>Li(p,α)<sup>4</sup>He makes two α particles in each reaction.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> dN/dt = (all production terms) − (all destruction terms), with N·N·⟨σv⟩ for reactions and N·λ for decays and photodisintegrations. One such equation per nucleus forms a reaction network. Next week: charged-particle reactions in detail.</div>
+</section>
+
+<!-- ============================================================ REFERENCES -->
+<section class="lesson-card topic-panel" data-topic="references" hidden>
+  <div class="source-tag">FURTHER READING · SOURCE NOTES</div>
+  <h2>References and source notes</h2>
+  <h3>Mentioned in the lectures</h3>
+  <ul>
+    <li><strong>★ PROFESSOR RECOMMENDS</strong> · C. E. Rolfs &amp; W. S. Rodney (1988). <em>Cauldrons in the Cosmos: Nuclear Astrophysics.</em> University of Chicago Press. Chapter 3 (thermonuclear reactions, reaction rates, inverse reactions, lifetimes). Lecture 12: “reading text books like Rolfs Rodney and Iliadis”.</li>
+    <li><strong>★ PROFESSOR RECOMMENDS</strong> · C. Iliadis (2015). <em>Nuclear Physics of Stars</em>, 2nd edition. Wiley-VCH. Chapter 3 (thermonuclear reactions).</li>
+  </ul>
+  <h3>Additional sources used to check this page</h3>
+  <ul>
+    <li><strong>M. Wang et al. (2021)</strong>, “The AME 2020 atomic mass evaluation (II)”, Chinese Phys. C 45, 030003: Q-value of <sup>12</sup>C(p,γ)<sup>13</sup>N = 1.943 MeV. <a href="https://doi.org/10.1088/1674-1137/abddaf" target="_blank" rel="noopener noreferrer">DOI: 10.1088/1674-1137/abddaf</a></li>
+    <li><strong>Physical constants</strong>: k = 8.617333 × 10<sup>−5</sup> eV K<sup>−1</sup>, hc = 1.23984 × 10<sup>−10</sup> MeV cm, 1 u = 931.494 MeV/c², ζ(3) = 1.20206. <a href="https://physics.nist.gov/cuu/Constants/" target="_blank" rel="noopener noreferrer">NIST CODATA values</a></li>
+    <li>Checks of the cross-section ratio, the Maxwellian-averaged cross-section and the photodisintegration ratio were done by direct derivation, as shown in source notes 2, 4 and 6.</li>
+  </ul>
+  <h3>All source notes on this page</h3>
+  <ol class="source-note-index" data-source-note-index></ol>
+  <h3>Original course figures</h3>
+  <ul>
+    <li>Lecture 11 (printed p. 108): the reaction-rate integrand at different temperatures; kT versus T<sub>9</sub>.</li>
+    <li>Lecture 12 (printed pp. 114, 117, 119): gamma-induced reactions; the Maxwell–Boltzmann distribution; inverse reactions and the cross-section.</li>
+    <li>Lecture 13 (printed pp. 123, 127): time-reversal invariance; ratios of cross-sections and reaction rates.</li>
+    <li>Lecture 14 (printed pp. 130, 131, 133, 134): total reaction rate; photodisintegration; energy production; mean lifetime.</li>
+    <li>Lecture 15 (printed pp. 139, 140, 142): lifetime and mass fraction; the <sup>25</sup>Al example; abundance evolution.</li>
+  </ul>
+</section>
+<p class="note">Course source: Prof. Anil Kumar Gourishetty, <em>Nuclear Astrophysics</em>, NPTEL, Module 03, Lectures 11–15. See the <a href="https://nptel.ac.in/courses/115107130" target="_blank" rel="noopener noreferrer">official NPTEL course page</a>.</p>
+</div>
+</main>
+<footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>WEEK 03 · REACTION RATES, INVERSE REACTIONS AND ABUNDANCE EVOLUTION</span></footer>
+<script src="week3.js"></script>
+</body>
+</html>

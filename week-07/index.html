@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Week 07 | Experimental Nuclear Astrophysics: Beams, Targets, Sources and Detectors</title><link rel="stylesheet" href="../styles.css">
+<!-- Site icons and link previews (Task 29) -->
+<meta name="description" content="Week 7 of the NPTEL Nuclear Astrophysics course companion: Experimental nuclear astrophysics: beams, targets, sources and detectors. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta name="theme-color" content="#080d18">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://nithixzh.github.io/nuclear-astrophysics-learning/week-07/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nuclear Astrophysics · NPTEL course companion">
+<meta property="og:title" content="Week 07 | Experimental Nuclear Astrophysics: Beams, Targets, Sources and Detectors"><meta property="og:url" content="https://nithixzh.github.io/nuclear-astrophysics-learning/week-07/">
+<meta property="og:description" content="Week 7 of the NPTEL Nuclear Astrophysics course companion: Experimental nuclear astrophysics: beams, targets, sources and detectors. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta property="og:image" content="https://nithixzh.github.io/nuclear-astrophysics-learning/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nuclear Astrophysics: an interactive companion to the NPTEL course, with lessons, assignments, a formula handbook, a glossary and a final assessment.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="week2-page week4-page week5-page week6-page week7-page"><a class="skip-link" href="#topic-content">Skip to the lesson</a>
+<header class="site-header"><a class="brand" href="../"><span class="brand-mark">✦</span> NUCLEAR ASTROPHYSICS</a><span class="header-note">WEEK 07 · NPTEL COURSE COMPANION</span><nav class="site-tools" aria-label="Search and glossary"><a class="st-link st-search" href="../search/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="st-label">Search</span></a><a class="st-link st-glossary" href="../glossary/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="st-label">Glossary</span></a></nav></header>
+
+<main class="lesson-wrap lesson-layout"><h1 class="sr-only">Week 07: Experimental nuclear astrophysics: beams, targets, sources and detectors</h1><nav class="topic-nav" aria-label="Week 7 topics">
+<div class="topic-nav-heading">WEEK 07 CONTENT</div>
+<button class="topic-button active" data-topic-target="overview">Module overview</button>
+<button class="topic-button" data-topic-target="experiments">Direct and indirect measurements</button>
+<button class="topic-button" data-topic-target="beams">Charged-particle beams and energy calibration</button>
+<button class="topic-button" data-topic-target="accelerators">Accelerators</button>
+<button class="topic-button" data-topic-target="neutrons">Neutron beams</button>
+<button class="topic-button" data-topic-target="accuracy">How accurate must the beam energy be?</button>
+<button class="topic-button" data-topic-target="targets">Targets and backing materials</button>
+<button class="topic-button" data-topic-target="yield">Counting γ rays: the thin-target yield</button>
+<button class="topic-button" data-topic-target="contaminants">Target preparation and contaminants</button>
+<button class="topic-button" data-topic-target="sources">Radioactive sources for testing detectors</button>
+<button class="topic-button" data-topic-target="matter">Charged particles in matter</button>
+<button class="topic-button" data-topic-target="gasdet">Radiation detectors and gas-filled counters</button>
+<button class="topic-button" data-topic-target="efficiency">Detection efficiency and solid angle</button>
+<button class="topic-button" data-topic-target="ionchamber">Ionization chambers</button>
+<button class="topic-button" data-topic-target="scintillators">Scintillation detectors</button>
+<button class="topic-button" data-topic-target="references">References and source notes</button>
+<p class="topic-nav-hint">Choose a topic. Its lesson opens here.</p>
+</nav><div class="topic-content" id="topic-content">
+
+<!-- ============================================================ OVERVIEW -->
+<section class="outcomes topic-panel" data-topic="overview">
+<div class="eyebrow">WEEK 07 · MODULE 07</div>
+<h2 class="module-title">Experimental nuclear astrophysics: <span>beams, targets, sources and detectors.</span></h2>
+<p>The abundance curve is the fingerprint of the nuclear reactions in stars, but reading it quantitatively needs measured cross-sections. This module turns from the physics of stellar burning to the laboratory: the beams of charged particles and neutrons, the accelerators that produce them, the targets and backings they strike, the contaminants that spoil measurements, the radioactive sources used to test detectors, and the first families of radiation detectors: gas-filled counters, ionization chambers and scintillators.</p>
+<p class="source-tag">SOURCE: PROF. ANIL KUMAR GOURISHETTY · NPTEL COURSE · MODULE 07, LECTURES 31–35 · TRANSCRIPT PRINTED PP. 312–355</p>
+<h2>By the end of this module you should be able to</h2>
+<ul>
+<li>Distinguish direct from indirect measurements and explain the two main obstacles to direct measurements: tiny cross-sections and unstable nuclei.</li>
+<li>List the requirements on a charged-particle beam (collimation, spot size, current, energy steps, energy spread, absolute calibration) and explain how narrow resonances calibrate the beam energy.</li>
+<li>Name the main accelerators and say which suit direct and which suit indirect measurements.</li>
+<li>Describe how neutron beams are made with an electron linac and with a Van de Graaff accelerator, and how time of flight separates neutron energies.</li>
+<li>Calculate how much a few-keV error in the beam or resonance energy changes a resonant reaction rate and a non-resonant cross-section.</li>
+<li>Choose between transmission and beam-stop targets, state the requirements on backings, and calculate the number of γ rays from a thin-target yield.</li>
+<li>Explain how target stoichiometry and contaminants affect measurements, and how a backing-only run removes contaminant contributions.</li>
+<li>Read the decay schemes of <sup>137</sup>Cs, <sup>60</sup>Co, <sup>22</sup>Na, <sup>252</sup>Cf and <sup>241</sup>Am and use them to test and calibrate detectors.</li>
+<li>Describe the operating regions of gas-filled detectors, calculate the solid angle and detection efficiency, explain pulse formation in an ionization chamber, and estimate the statistical energy resolution of a scintillator.</li>
+</ul>
+<h2>How to use this page</h2>
+<p>As before, the professor's original wording is <span class="src-flag" data-flag-ref="example">circled like this</span> wherever the transcript or a slide needs correcting or qualifying, with a numbered source note beside it. Material added to help explanation is labelled <span class="supp-tag">SUPPLEMENTARY</span>. Worked answers to the professor's questions are behind <em>Show answer</em> buttons. Most lessons have an animation, an interactive graph or a calculator.</p>
+<aside class="source-note correction" id="note-example"><span class="source-note-badge">Example</span><div><strong>Correction</strong><p>A note shows what the lecture says, the checked value or formula, and how it was checked. All notes are collected under <em>References and source notes</em>.</p></div></aside>
+</section>
+
+<!-- ============================================================ 1. DIRECT AND INDIRECT -->
+<section class="lesson-card topic-panel" data-topic="experiments" hidden>
+<div class="source-tag">LECTURE 31 · GENERAL EXPERIMENTAL ASPECTS · PRINTED PP. 312–315</div>
+<h2>1. Direct and indirect measurements</h2>
+<p>The chemical elements and the energy of the stars come from nuclear reactions, and the abundance curve is their most important fingerprint. A qualitative story is not enough: to explain the abundances quantitatively, the cross-sections of the reactions must be <strong>measured</strong>. For the s- and r-processes, for example, the neutron-capture cross-sections are found by detecting the γ rays of the (n,γ) reactions.</p>
+<h3>Two kinds of measurement</h3>
+<ul>
+<li><strong>Direct measurement</strong>: the reaction is carried out as it happens in the star, with the same particles at the relevant (Gamow-peak) energies.</li>
+<li><strong>Indirect measurement</strong>: the information is obtained from a different reaction, for example charge exchange, particle transfer or scattering, as with <sup>12</sup>C(p,p′) for the Hoyle state in Week 6.</li>
+</ul>
+<p>Direct measurements face two main obstacles:</p>
+<ol>
+<li><strong>Extremely small cross-sections.</strong> At stellar energies the cross-sections are tiny, so the measurements have large uncertainties; usually one measures at higher energies and extrapolates down, and the extrapolation adds uncertainty.</li>
+<li><strong>Unstable nuclei.</strong> Many stellar reactions involve unstable nuclides, of which no target can be made.</li>
+</ol>
+<p>Photodisintegration reactions would need intense γ-ray sources, which are rarely available on Earth, so they too are often studied indirectly.</p>
+<h3>The components of an experiment</h3>
+<ul>
+<li>An <strong>accelerator</strong> that produces a beam of charged particles (and, indirectly, neutrons).</li>
+<li>A <strong>target</strong> that stays stable throughout the irradiation, with a well-determined thickness.</li>
+<li><strong>Detectors</strong> of high efficiency and good energy resolution: the products are mostly γ rays, often with closely spaced energies.</li>
+<li><strong>Pulse processing</strong>, analogue or digital, to record and analyse the spectra.</li>
+<li><strong>Shielding</strong> around the set-up, to protect people and to keep unwanted radiation out of the data.</li>
+</ul>
+<h3>What is measured</h3>
+<p>The fundamental quantity is the reaction cross-section. In addition: excitation energies of the compound nucleus, resonances, spins and parities of the levels, whether more than one γ ray or particle is emitted, <strong>angular correlations</strong> between emitted particles, lifetimes of levels and branching ratios.</p>
+<p>Angular correlations need several detectors at once. The two γ rays emitted in cascade by <sup>60</sup>Co show a weak correlation in angle. The two 511 keV photons from the annihilation of the positrons emitted by <sup>22</sup>Na go out back to back, so a pair of detectors counts the most coincidences when they are 180° apart.</p>
+<figure class="lecture-figure"><img src="01-experimental-aspects.jpg" alt="Lecture slide listing general experimental aspects: direct and indirect measurements, gamma rays and light particles, accelerators, targets, detectors, pulse processing, shielding, and the quantities measured" loading="lazy"><figcaption>General experimental aspects. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 31 (printed p. 313).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Cross-sections must be measured. Direct measurements are hindered by tiny cross-sections (forcing extrapolation) and by unstable nuclei; indirect methods (transfer, charge exchange, scattering) fill the gaps. An experiment needs an accelerator, a stable target of known thickness, efficient high-resolution detectors, pulse processing and shielding.</div>
+</section>
+
+<!-- ============================================================ 2. BEAMS -->
+<section class="lesson-card topic-panel" data-topic="beams" hidden>
+<div class="source-tag">LECTURE 31 · CHARGED-PARTICLE BEAMS · PRINTED PP. 315–318</div>
+<h2>2. Charged-particle beams and energy calibration</h2>
+<p>The general requirements on a beam of charged particles are:</p>
+<div class="table-scroll"><table class="data-table"><caption>Requirements on a charged-particle beam</caption><thead><tr><th scope="col">Requirement</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><th scope="row">Collimation</th><td>A beam that strays onto the material around the target produces unwanted radiation. Slits and magnetic elements keep it on the target.</td></tr>
+<tr><th scope="row">Spot size</th><td>The beam spot must be smaller than the front face of the target (beam optics).</td></tr>
+<tr><th scope="row">High beam current</th><td>The cross-sections are tiny; with few incident particles, few products are detected and the statistical uncertainty is large.</td></tr>
+<tr><th scope="row">Small energy steps</th><td>To resolve closely spaced resonances, the beam energy is changed in small steps, typically about 100 eV.</td></tr>
+<tr><th scope="row">Small energy spread</th><td>Of the order of electron-volts. A large spread smears the measured cross-section over a range of energies.</td></tr>
+<tr><th scope="row">Clean target</th><td>Free of contaminants (lesson 8).</td></tr>
+<tr><th scope="row">Absolute energy calibration</th><td>The cross-section depends steeply on energy (lesson 5), so the beam energy must be known absolutely.</td></tr>
+</tbody></table></div>
+<h3>Calibrating the beam energy with narrow resonances</h3>
+<p>A narrow resonance of a well-studied reaction occurs at a precisely known laboratory energy. Scanning the beam energy across it and locating the rise of the yield calibrates the accelerator. <sup>27</sup>Al(p,γ)<sup>28</sup>Si is widely used because aluminium is easy to obtain and the reaction has several narrow resonances, so one target calibrates several energies.</p>
+<div class="table-scroll"><table class="data-table"><caption>Narrow resonances used for ion-beam calibration (laboratory energies; lecture slide)</caption><thead><tr><th scope="col">Reaction</th><th scope="col">E<sub>lab</sub> (keV)</th><th scope="col">Γ (eV)</th></tr></thead><tbody>
+<tr><th scope="row"><sup>18</sup>O(p,α)<sup>15</sup>N</th><td>150.82</td><td>130</td></tr>
+<tr><th scope="row"><sup>19</sup>F(p,αγ)<sup>16</sup>O</th><td>223.99; 483.91</td><td>985; 903</td></tr>
+<tr><th scope="row"><sup>23</sup>Na(p,γ)<sup>24</sup>Mg</th><td>308.75</td><td>&lt; 36</td></tr>
+<tr><th scope="row"><sup>24</sup>Mg(p,γ)<sup>25</sup>Al</th><td>222.89</td><td>&lt; 32</td></tr>
+<tr><th scope="row"><sup>26</sup>Mg(p,γ)<sup>27</sup>Al</th><td>292.06</td><td>&lt; 37</td></tr>
+<tr><th scope="row"><sup>27</sup>Al(p,γ)<sup>28</sup>Si</th><td>222.82; 293.08; 326.97; 405.44; 991.756; 1316.87</td><td>&lt; 34; 59; &lt; 38; &lt; 42; 70; 35</td></tr>
+</tbody></table></div>
+<figure class="lecture-figure"><img src="02-calibration-resonances.jpg" alt="Lecture slide: table of laboratory energies and widths of narrow resonances commonly used for ion beam calibrations" loading="lazy"><figcaption>Narrow resonances for beam-energy calibration. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 31 (printed p. 318).</span></figcaption></figure>
+<p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Why the widths matter: a resonance only a few tens of eV wide is much narrower than any practical beam spread, so the position of its yield step is set by the beam energy alone. Measuring where the step appears on the accelerator's energy scale gives the calibration directly.</p>
+<div class="recap"><strong>Recap.</strong> A good beam is well collimated, has a spot smaller than the target, a high current, small energy steps (~100 eV) and a spread of a few eV, and an absolute energy scale calibrated on narrow resonances such as those of <sup>27</sup>Al(p,γ)<sup>28</sup>Si.</div>
+</section>
+
+<!-- ============================================================ 3. ACCELERATORS -->
+<section class="lesson-card topic-panel" data-topic="accelerators" hidden>
+<div class="source-tag">LECTURE 31 · ACCELERATORS · PRINTED PP. 317–318</div>
+<h2>3. Accelerators</h2>
+<p>The lecture lists the Van de Graaff accelerator, the Cockcroft–Walton accelerator, the Dynamitron, the tandem accelerator, the cyclotron, the synchrotron and the linear accelerator (linac), and recommends a textbook for their working principles. It describes the Cockcroft–Walton machine as <span class="src-flag" data-flag-ref="a1">“the initial version of the linear accelerator”</span>.</p>
+<aside class="source-note clarification" id="note-a1"><span class="source-note-badge">1</span><div><strong>Clarification</strong><p>The Cockcroft–Walton accelerator (1932) is an electrostatic (DC) machine: a voltage-multiplier circuit of capacitors and rectifiers produces a steady high voltage, and the ions gain energy qV in one pass down an accelerating tube. Its path is straight, but it is not a “linear accelerator” in the usual sense of a linac, which accelerates particles in many steps with radio-frequency fields (Ising 1924, Widerøe 1928). Van de Graaff, Cockcroft–Walton, Dynamitron and tandem accelerators are all electrostatic machines.</p><p class="source-note-ref">Source: E. Wilson, An Introduction to Particle Accelerators, Oxford University Press (2001), ch. 1; K. S. Krane, Introductory Nuclear Physics, Wiley (1988), ch. 15.</p></div></aside>
+<div class="table-scroll"><table class="data-table"><caption>Accelerating principles</caption><thead><tr><th scope="col">Machine</th><th scope="col">How it accelerates</th></tr></thead><tbody>
+<tr><th scope="row">Van de Graaff, Cockcroft–Walton, Dynamitron</th><td>A steady (electrostatic) high voltage; one pass through the potential difference. Low energies, very stable beams: well suited to direct measurements.</td></tr>
+<tr><th scope="row">Tandem</th><td>Electrostatic, used twice: negative ions are accelerated to a positive terminal, stripped of electrons, and accelerated again.</td></tr>
+<tr><th scope="row">Linac</th><td>Radio-frequency fields in a straight line of accelerating sections, in many steps; high energies.</td></tr>
+<tr><th scope="row">Cyclotron</th><td>A constant magnetic field bends the particles into a spiral; an alternating electric field across the gap accelerates them twice per turn. Compact.</td></tr>
+<tr><th scope="row">Synchrotron</th><td>A ring of magnets whose field rises with time, so the particles keep the same orbit as their energy increases.</td></tr>
+</tbody></table></div>
+<p>For the cyclotron the lecture says the magnetic field makes <span class="src-flag" data-flag-ref="a2">“the electrons”</span> follow the spiral path.</p>
+<aside class="source-note correction" id="note-a2"><span class="source-note-badge">2</span><div><strong>Correction</strong><p>A cyclotron accelerates ions (protons, deuterons, α particles, heavier ions), not electrons. It relies on the revolution frequency f = qB/(2πm) being independent of energy, which holds only while the particle is non-relativistic. An electron becomes relativistic already at a few hundred keV, its frequency falls out of step with the accelerating voltage, and a classical cyclotron cannot accelerate it. Electrons are accelerated in linacs, betatrons, microtrons and synchrotrons.</p><p class="source-note-ref">Source: E. Wilson, An Introduction to Particle Accelerators, Oxford University Press (2001), ch. 1–2; K. S. Krane, Introductory Nuclear Physics, Wiley (1988), ch. 15.</p></div></aside>
+<div class="science-animation" data-cyc>
+  <div class="animation-heading"><strong>Animation: how a cyclotron accelerates an ion</strong><span>SUPPLEMENTARY · NON-RELATIVISTIC · TIME NOT TO SCALE</span></div>
+  <p>Press Play. The ion circles inside the two hollow “dees”; each time it crosses the gap it gains energy qV and its next half-circle is larger. Notice that every half-turn takes the same time, whatever the energy.</p>
+  <div class="calc-presets" role="group" aria-label="Ion"><button type="button" data-cyc-ion="p" class="active">Proton</button><button type="button" data-cyc-ion="a">α particle</button></div>
+  <svg viewBox="0 0 660 330" role="img" aria-label="Top view of a cyclotron: two D-shaped electrodes with a gap, and an ion spiralling outward from the centre until it is extracted at the edge." class="chart-svg" data-cyc-svg></svg>
+  <div class="calc-grid">
+    <label><span>Magnetic field B (T)</span> <input type="range" min="0.5" max="2" step="0.05" value="1.5" data-cyc-b><output data-cyc-b-out></output></label>
+    <label><span>Gap voltage V (kV)</span> <input type="range" min="20" max="200" step="5" value="100" data-cyc-v><output data-cyc-v-out></output></label>
+  </div>
+  <div class="animation-controls"><button type="button" data-cyc-play>Play</button><button type="button" data-cyc-reset>Reset</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>Revolution frequency f = qB/2πm</span><strong data-cyc-f></strong></div><div><span>Kinetic energy now</span><strong data-cyc-e></strong></div><div><span>Orbit radius now</span><strong data-cyc-r></strong></div><div><span>Turns so far / to extraction</span><strong data-cyc-n></strong></div></div>
+  <div class="animation-readout" data-cyc-readout></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> r = mv/(qB), so the time for half a turn, πm/(qB), does not depend on the speed: a fixed-frequency voltage stays in step. The extraction radius is taken as R = 0.5 m, so the final energy is E<sub>max</sub> = (qBR)<sup>2</sup>/(2m): about 27 MeV for protons at 1.5 T. The number of turns, E<sub>max</sub>/(2qV), is often in the hundreds; the drawing shows at most 40 half-turns so that the spiral stays visible, while the readout gives the real numbers.</p>
+</div>
+<h3>Which accelerator for which measurement?</h3>
+<p>Stellar reactions happen at low energies (tens to hundreds of keV). A linac produces particles of high energy, far above those in stars, so it is not suited to direct measurements; it is preferred for <strong>indirect</strong> measurements. In India, TIFR (Mumbai) operates a linac (a superconducting booster after its Pelletron).</p>
+<details class="physics-note show-answer"><summary>Where is a linac important: in direct or in indirect measurements? Show answer</summary>
+  <p>In indirect measurements. Direct measurements need beams at the low energies of the Gamow peak, which electrostatic machines provide with very stable, well-defined energies. A linac gives much higher energies, which are useful for transfer, charge-exchange or breakup reactions that probe the same nuclear states indirectly (and, with electrons, for producing neutrons, lesson 4).</p>
+</details>
+<div class="recap"><strong>Recap.</strong> Electrostatic machines (Van de Graaff, Cockcroft–Walton, Dynamitron, tandem) give stable low-energy beams for direct measurements; linacs and cyclotrons give higher energies, useful for indirect measurements. A cyclotron accelerates ions in a spiral at a fixed frequency qB/(2πm).</div>
+</section>
+
+<!-- ============================================================ 4. NEUTRON BEAMS -->
+<section class="lesson-card topic-panel" data-topic="neutrons" hidden>
+<div class="source-tag">LECTURE 31 · NEUTRON BEAMS · PRINTED PP. 318–321</div>
+<h2>4. Neutron beams</h2>
+<p>Neutrons carry no charge, so they cannot be accelerated. They are produced in nuclear reactions induced by an accelerated beam, and then slowed down (moderated) and collimated. For s-process studies the neutron energies of interest run from a fraction of a keV to several hundred keV.</p>
+<h3>Electron linac and time of flight</h3>
+<p>A pulsed, high-power electron beam of about 50 MeV from a linac strikes a heavy-metal target. The lecture says the neutrons are produced by <span class="src-flag" data-flag-ref="b1">“a spallation reaction”</span>; the slide itself writes “E<sub>n</sub> = sub-thermal to 50 MeV via (γ,n)”.</p>
+<aside class="source-note correction" id="note-b1"><span class="source-note-badge">3</span><div><strong>Correction</strong><p>At an electron linac the neutrons are <em>photoneutrons</em>. The electrons are stopped in the heavy-metal target and radiate bremsstrahlung photons; the photons then knock neutrons out of the nuclei in (γ,n) reactions (and (γ,2n), (γ,f)). This is how facilities such as GELINA (Geel, uranium target) and ORELA work. Spallation is a different process, in which protons of hundreds of MeV to GeV energy break up heavy nuclei and boil off many neutrons each (for example n_TOF at CERN). The neutrons from <sup>7</sup>Li(p,n)<sup>7</sup>Be at a Van de Graaff, which the lecture also calls spallation-like, come from an ordinary two-body (p,n) reaction.</p><p class="source-note-ref">Source: European Commission JRC, “The JRC Neutron Time-of-Flight Facility (GELINA)”; Lecture 31 slide (printed p. 318).</p></div></aside>
+<ul>
+<li>The neutrons are moderated and collimated and travel down a long flight path (about <strong>50 m</strong>) to the sample.</li>
+<li>Their energy is found by <strong>time of flight</strong>: the electron pulse also produces a flash of γ rays, which travels at the speed of light; a neutron of energy E arrives later, at t = L/v with v = (2E/m<sub>n</sub>)<sup>1/2</sup>. The longer the flight path, the better the energies are separated.</li>
+<li>The γ rays from (n,γ) in the sample are detected with HPGe, LaBr<sub>3</sub> or NaI detectors; a neutron monitor measures the flux.</li>
+<li>The bremsstrahlung background is very intense, so heavy shielding (usually concrete) is needed.</li>
+</ul>
+<p>Bremsstrahlung (“braking radiation”) is emitted whenever a fast electron is deflected in the electric field of a nucleus. It also occurs in nature: cosmic rays lose part of their energy this way in the atmosphere, solar X-rays are attributed to fast electrons in the chromosphere, and β decay is accompanied by weak <em>internal</em> bremsstrahlung from the emitted electron in the field of its own nucleus.</p>
+<div class="science-animation" data-tof>
+  <div class="animation-heading"><strong>Animation: separating neutron energies by time of flight</strong><span>SUPPLEMENTARY · NON-RELATIVISTIC · t = L/v</span></div>
+  <p>Press Play to send one pulse. The γ flash arrives almost at once; neutrons of different energies arrive later and later. Change the flight path and compare the arrival times.</p>
+  <svg viewBox="0 0 660 300" role="img" aria-label="A pulse leaves the target on the left; a gamma flash and neutrons of 1 MeV, 100 keV, 30 keV, 10 keV and 1 keV travel along the flight path to a detector on the right, arriving in order of decreasing energy; a timeline below marks the arrival times." class="chart-svg" data-tof-svg></svg>
+  <div class="calc-grid"><label><span>Flight path L (m)</span> <input type="range" min="0.5" max="60" step="0.5" value="50" data-tof-l><output data-tof-l-out></output></label></div>
+  <div class="animation-controls"><button type="button" data-tof-play>Play</button><button type="button" data-tof-reset>Reset</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>γ flash arrives</span><strong data-tof-g></strong></div><div><span>30 keV neutron arrives</span><strong data-tof-30></strong></div><div><span>1 keV neutron arrives</span><strong data-tof-1></strong></div><div><span>Time gap between 33 keV and 30 keV neutrons</span><strong data-tof-gap></strong></div></div>
+  <div class="animation-readout" data-tof-readout></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> v = (2E/m<sub>n</sub>)<sup>1/2</sup>, m<sub>n</sub>c<sup>2</sup> = 939.6 MeV; non-relativistic, which is accurate to better than 0.1 % below 1 MeV. The animation time is stretched so that the slowest neutron (1 keV) takes eight seconds; the readout gives the real times. The last row shows why a long flight path improves the energy resolution: two neutrons 3 keV apart arrive further apart in time.</p>
+</div>
+<figure class="lecture-figure"><img src="03-neutron-beams-linac.jpg" alt="Lecture slide: neutron beams from a linac; pulsed electron beam of about 50 MeV on heavy metal targets, moderation and collimation, time-of-flight technique over a 50 m flight path, intense bremsstrahlung background and heavy shielding" loading="lazy"><figcaption>Neutron beams from an electron linac. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 31 (printed p. 318).</span></figcaption></figure>
+<h3>Van de Graaff and <sup>7</sup>Li(p,n)<sup>7</sup>Be</h3>
+<p>A Van de Graaff accelerator produces neutrons with a proton beam on a lithium target, <sup>7</sup>Li(p,n)<sup>7</sup>Be. The lecture adds that a proton beam on <span class="src-flag" data-flag-ref="b2">“beryllium-8”</span> gives boron-9 and a neutron.</p>
+<aside class="source-note correction" id="note-b2"><span class="source-note-badge">4</span><div><strong>Correction</strong><p>The reaction is <sup>9</sup>Be(p,n)<sup>9</sup>B. <sup>8</sup>Be cannot be a target: it breaks up into two α particles in about 10<sup>−16</sup> s (Week 6). Mass number is conserved: 9 + 1 = 9 + 1.</p><p class="source-note-ref">Source: Lecture 26 (printed p. 270) for the lifetime of <sup>8</sup>Be; ENSDF for <sup>9</sup>B.</p></div></aside>
+<ul>
+<li>The neutron flux is 3–4 orders of magnitude smaller than at a linac, but there is <strong>no bremsstrahlung</strong>, so much less shielding is needed, and the flight path is short.</li>
+<li>Near the reaction threshold the neutrons are emitted in a forward cone, and their energy spectrum resembles a <strong>Maxwell–Boltzmann distribution with kT ≈ 25 keV</strong>. A sample placed in the cone is therefore irradiated with a quasi-stellar spectrum, and the Maxwellian-averaged cross-section is measured directly by <strong>activation</strong> (later lectures).</li>
+<li>A neutron flux monitor (a lithium-glass detector) counts the neutrons emitted.</li>
+</ul>
+<figure class="lecture-figure"><img src="04-neutron-beams-van-de-graaff.jpg" alt="Lecture slide: Van de Graaff neutron source with a lithium target, activation sample sandwiched by two gold foils in the kinematically collimated neutron cone, and the measured neutron spectrum compared with a Maxwell-Boltzmann distribution for kT = 25 keV" loading="lazy"><figcaption>Quasi-stellar neutrons from <sup>7</sup>Li(p,n)<sup>7</sup>Be. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 31 (printed p. 320).</span></figcaption></figure>
+<p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The kT = 25 keV quasi-Maxwellian spectrum is obtained with protons of 1912 keV, just above the 1881 keV threshold of <sup>7</sup>Li(p,n)<sup>7</sup>Be. It was introduced by W. Ratynski and F. Käppeler, Phys. Rev. C 37, 595 (1988), who used it to measure the stellar capture cross-section of gold.</p>
+<details class="physics-note show-answer"><summary>What is the difference between spallation and fission? Show answer</summary>
+  <p>Both break a heavy nucleus apart and release neutrons. In <strong>fission</strong> (spontaneous or induced, for example by a thermal neutron on <sup>235</sup>U) the nucleus splits into two fragments and emits 2–3 neutrons, which can induce further fissions: a chain reaction, the principle of a nuclear reactor. In <strong>spallation</strong> a very energetic projectile (typically a proton of hundreds of MeV or more) knocks out and evaporates many nucleons; the neutrons it produces are not energetic enough to cause further spallation, so there is no chain reaction.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> Neutrons are made in reactions: at an electron linac, bremsstrahlung photons release photoneutrons by (γ,n), and their energies are measured by time of flight over ~50 m behind heavy shielding; at a Van de Graaff, <sup>7</sup>Li(p,n)<sup>7</sup>Be gives a lower flux but no bremsstrahlung and a quasi-Maxwellian spectrum at kT ≈ 25 keV, ideal for activation measurements.</div>
+</section>
+
+<!-- ============================================================ 5. ENERGY ACCURACY -->
+<section class="lesson-card topic-panel" data-topic="accuracy" hidden>
+<div class="source-tag">LECTURE 32 · ACCELERATORS AND TARGETS · PRINTED PP. 322–326</div>
+<h2>5. How accurate must the beam energy be?</h2>
+<p>Every experiment in nuclear astrophysics centres on a cross-section: its product with the velocity, averaged over the Maxwell–Boltzmann distribution, gives the reaction rate, from which follow the abundance evolution, the energy production and the stellar lifetime. Does a small error in the beam energy matter? Two examples from the lecture answer this.</p>
+<h3>Monitoring a target: the LUNA Ta<sub>2</sub>O<sub>5</sub> targets</h3>
+<p>At LUNA (the Laboratory for Underground Nuclear Astrophysics, in the Gran Sasso laboratory in Italy), oxygen targets for proton-capture studies were made by <strong>anodizing tantalum backings</strong> in water enriched up to 66 % in <sup>17</sup>O and up to 96 % in <sup>18</sup>O. Under heavy proton bombardment, the target thickness was monitored by measuring the thick-target yield of the well-known <sup>18</sup>O(p,γ)<sup>19</sup>F resonance at E<sub>lab</sub> = 151 keV. The yield plateau shrank linearly with the accumulated charge: the target slowly lost thickness. The lesson: a target must withstand high currents for long times, and its thickness must be checked during the experiment.</p>
+<figure class="lecture-figure"><img src="05-luna-target-thickness.jpg" alt="Lecture slide: first page of the LUNA paper on isotopically enriched tantalum oxide targets, with a plot of the thick-target yield of the 151 keV resonance versus proton energy for accumulated charges of 0.4 C and 17.4 C" loading="lazy"><figcaption>Thick-target yield curves of the 151 keV resonance before and after 17.4 C of beam. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 32 (printed p. 323); figure from A. Caciolli et al., Eur. Phys. J. A 48, 144 (2012).</span></figcaption></figure>
+<h3>Example 1: a narrow resonance, <sup>18</sup>O(p,γ)<sup>19</sup>F</h3>
+<p>The resonance lies at E<sub>R</sub> = 151 keV in the laboratory, 143 keV in the centre-of-mass system (151 × 18/19). Take T<sub>9</sub> = 0.06 (always quote the temperature with a rate). If the resonance energy were reported 3 keV too low, the calculated rate would change by the factor</p>
+<div class="equation">N<sub>A</sub>⟨σv⟩<sub>E<sub>R</sub>−ΔE</sub> / N<sub>A</sub>⟨σv⟩<sub>E<sub>R</sub></sub> = e<sup>−11.605(0.143−0.003)/0.06</sup> / e<sup>−11.605 × 0.143/0.06</sup> = e<sup>11.605 × 0.003/0.06</sup> ≈ 1.79</div>
+<p>(11.605 = 1/k in GK MeV<sup>−1</sup>, energies in MeV.) The lecture describes this as an <span class="src-flag" data-flag-ref="c1">“about 80%”</span> change “in the cross section”.</p>
+<aside class="source-note clarification" id="note-c1"><span class="source-note-badge">5</span><div><strong>Clarification</strong><p>The 80 % is the change of the <em>reaction rate</em> N<sub>A</sub>⟨σv⟩, as the slide writes it, not of a cross-section. For a narrow resonance the rate is ∝ ωγ exp(−E<sub>R</sub>/kT): an error δ in E<sub>R</sub> multiplies the rate by exp(δ/kT). With kT = 5.17 keV at T<sub>9</sub> = 0.06 and δ = 3 keV, this is e<sup>0.580</sup> = 1.79.</p><p class="source-note-ref">Source: Lecture 32 slide (printed p. 325); C. Iliadis, Nuclear Physics of Stars, 2nd ed., Wiley-VCH (2015), §3.2.</p></div></aside>
+<h3>Example 2: a non-resonant reaction, <sup>16</sup>O(p,γ)<sup>17</sup>F</h3>
+<p>For a non-resonant reaction it is enough to give the projectile energy. Assume a constant S-factor. Then</p>
+<div class="equation">σ(E) = (1/E) e<sup>−2πη</sup> S(E), &nbsp;&nbsp; 2πη = 0.989534 Z<sub>0</sub>Z<sub>1</sub> (μ/E)<sup>1/2</sup></div>
+<p>with E in MeV and μ = M<sub>0</sub>M<sub>1</sub>/(M<sub>0</sub> + M<sub>1</sub>) in u. For p + <sup>16</sup>O, Z<sub>0</sub>Z<sub>1</sub> = 8 and μ = 16/17. At E = 100 keV, 2πη = 24.29; at 103 keV, 23.93. So</p>
+<div class="equation">σ(103 keV) / σ(100 keV) = (0.100/0.103) × e<sup>24.29 − 23.93</sup> ≈ 1.39</div>
+<p>A 3 keV shift changes the cross-section by about 40 %. The key assumption is the energy dependence of S(E) (here constant).</p>
+<figure class="lecture-figure"><img src="06-beam-energy-accuracy.jpg" alt="Lecture slide with handwritten worked examples: resonant reaction oxygen-18 plus proton at 151 keV lab, 143 keV centre of mass, temperature 0.06 GK, a 3 keV error changes the rate by about 80 percent; non-resonant oxygen-16 plus proton at 100 keV, a 3 keV change gives a ratio of 1.40" loading="lazy"><figcaption>The two worked examples. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 32 (printed p. 325).</span></figcaption></figure>
+<div class="science-animation" data-acc>
+  <div class="animation-heading"><strong>Explore: how a few keV change the rate and the cross-section</strong><span>RESONANT: e<sup>ΔE/kT</sup> · NON-RESONANT: (E/E′) e<sup>2πη(E)−2πη(E′)</sup></span></div>
+  <p>Move the energy shift ΔE and the temperature. The pink curve is the change of the resonant rate of <sup>18</sup>O(p,γ)<sup>19</sup>F when E<sub>R</sub> = 143 keV is replaced by E<sub>R</sub> − ΔE; the gold curve is σ(100 keV + ΔE)/σ(100 keV) for <sup>16</sup>O(p,γ)<sup>17</sup>F. The ratio axis is logarithmic.</p>
+  <svg viewBox="0 0 660 280" role="img" aria-label="Ratio of reaction rate or cross-section after an energy shift, plotted against the shift from minus 5 to plus 5 keV on a logarithmic scale; the resonant curve is steeper than the non-resonant one, especially at low temperature." class="chart-svg" data-acc-svg></svg>
+  <div class="calc-grid">
+    <label><span>Energy shift ΔE (keV)</span> <input type="range" min="-5" max="5" step="0.1" value="3" data-acc-de><output data-acc-de-out></output></label>
+    <label><span>Temperature T<sub>9</sub> (resonant case)</span> <input type="range" min="0.03" max="0.3" step="0.005" value="0.06" data-acc-t><output data-acc-t-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>kT</span><strong data-acc-kt></strong></div><div><span>Resonant rate ratio</span><strong data-acc-res></strong></div><div><span>Non-resonant σ ratio</span><strong data-acc-non></strong></div></div>
+  <p class="note">The resonant change depends only on ΔE/kT, so it is largest at the lowest temperatures, exactly where stellar rates are needed. The non-resonant change does not depend on T: it comes from the steep Gamow factor at 100 keV.</p>
+</div>
+<details class="physics-note show-answer"><summary>Will a slight change in the beam energy change the measured cross-section? Show answer</summary>
+  <p>Yes, strongly. At stellar energies both the Gamow factor and the Boltzmann factor are steep exponentials. In the examples above a 3 keV error, only 2 % of the energy, changes a resonant rate by about 80 % and a non-resonant cross-section by about 40 %. This is why the absolute energy calibration (lesson 2) and a small energy spread matter so much for charged-particle reactions.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> At low energies a few keV matter: a 3 keV error in E<sub>R</sub> at T<sub>9</sub> = 0.06 changes the <sup>18</sup>O(p,γ) resonant rate by e<sup>ΔE/kT</sup> ≈ 1.8; a 3 keV shift at 100 keV changes the <sup>16</sup>O(p,γ) cross-section by ≈ 1.4 (constant S assumed). Targets must survive long, intense bombardment, and their thickness must be monitored, for example with a resonance yield curve.</div>
+</section>
+
+<!-- ============================================================ 6. TARGETS AND BACKINGS -->
+<section class="lesson-card topic-panel" data-topic="targets" hidden>
+<div class="source-tag">LECTURES 32–33 · TARGETS AND ASSOCIATED EQUIPMENT · PRINTED PP. 326–329, 332–335</div>
+<h2>6. Targets and backing materials</h2>
+<p>In a star there is no “projectile” and no “target”: both nuclei move. In the laboratory one nucleus is accelerated and the other sits in a target, with its associated equipment: the <strong>target chamber</strong>, the <strong>target holder</strong> and the <strong>backing</strong> that supports the target material.</p>
+<h3>Transmission or beam-stop?</h3>
+<ul>
+<li><strong>Transmission (thin) target</strong>: thin enough that the beam passes through.</li>
+<li><strong>Beam-stop (thick) target</strong>: thick enough that the beam stops inside it.</li>
+</ul>
+<p>“Thin” and “thick” are relative. The choice depends on the reaction and on the <strong>observable</strong>: for the triple-alpha process, the target must let the three α particles escape with little energy loss; for a γ-ray measurement the target and backing must hardly absorb the γ rays; for a scattering measurement, the scattered projectiles must escape.</p>
+<h3>Backings for capture reactions</h3>
+<p>Most stellar reactions are capture reactions, (p,γ), (α,γ) or (n,γ), in which the ejectile is a γ ray. The backing must then attenuate the γ rays as little as possible, so that detectors can be placed anywhere around the target. The lecture gives backings <strong>0.5–2 mm</strong> thick and says the thickness is chosen for <span class="src-flag" data-flag-ref="d1">“above 95% transmission”</span> (in Lecture 33: about 90 % for low-energy and 95 % for high-energy γ rays at 0.5 mm).</p>
+<aside class="source-note clarification" id="note-d1"><span class="source-note-badge">6</span><div><strong>Clarification</strong><p>Transmission depends strongly on the backing material and its thickness. With the NIST attenuation coefficients, 0.5 mm of tantalum transmits 89 % of 0.5 MeV and 95–97 % of 1–10 MeV γ rays, in line with Lecture 33. But 2 mm of tantalum transmits only 64 % at 0.5 MeV and 80–87 % at 1–10 MeV; 2 mm of copper or nickel transmits 86–95 %. A transmission above 95 % therefore holds for thin backings (about 0.5 mm), not across the whole 0.5–2 mm range. (Narrow-beam transmission of unscattered γ rays, e<sup>−μx</sup>.)</p><p class="source-note-ref">Source: J. H. Hubbell and S. M. Seltzer, NIST Standard Reference Database 126, X-ray mass attenuation coefficients, Z = 28, 29, 73; densities 8.90, 8.96 and 16.65 g cm<sup>−3</sup>.</p></div></aside>
+<div class="calc-widget" data-bk>
+  <div class="animation-heading"><strong>Calculator: how many γ rays get through the backing?</strong><span>T = e<sup>−(μ/ρ)ρx</sup> · NIST COEFFICIENTS</span></div>
+  <p>Choose a backing material and its thickness. The curve shows the fraction of γ rays that cross the backing without interacting, from 0.3 to 10 MeV; the marker follows the chosen γ-ray energy.</p>
+  <div class="calc-presets" role="group" aria-label="Backing material"><button type="button" data-bk-mat="Ta" class="active">Tantalum</button><button type="button" data-bk-mat="Cu">Copper</button><button type="button" data-bk-mat="Ni">Nickel</button></div>
+  <svg viewBox="0 0 660 260" role="img" aria-label="Transmission of gamma rays through the backing versus gamma-ray energy on a logarithmic axis, rising from low energy and flattening above about 2 MeV." class="chart-svg" data-bk-svg></svg>
+  <div class="calc-grid">
+    <label><span>Thickness x (mm)</span> <input type="range" min="0.1" max="3" step="0.05" value="0.5" data-bk-x><output data-bk-x-out></output></label>
+    <label><span>γ-ray energy (MeV)</span> <input type="range" min="-0.52" max="1" step="0.01" value="0" data-bk-e><output data-bk-e-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>μ/ρ at this energy</span><strong data-bk-mu></strong></div><div><span>Linear coefficient μ</span><strong data-bk-lin></strong></div><div><span>Transmitted</span><strong data-bk-t></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> μ/ρ is interpolated log–log between the tabulated NIST energies (0.3–10 MeV). This is narrow-beam transmission; in a real geometry some scattered photons still reach the detector with reduced energy.</p>
+</div>
+<h3>Further requirements on backings</h3>
+<ul>
+<li><strong>Uniform adherence</strong>: where the target material sticks poorly, it degrades under the beam.</li>
+<li><strong>No background</strong>: the backing must not react with the beam, or its products would overlap with those of the target reaction.</li>
+<li><strong>Cooling</strong> for beam-stop targets: the beam deposits all its power in the target, which can degrade or burn. The backing is cooled (for example with water or liquid nitrogen), and the heat load must be modelled.</li>
+</ul>
+<p>For beam-stop targets the usual backings are <strong>nickel, tantalum and copper</strong>: they have high atomic numbers (the Coulomb barrier makes reactions of low-energy projectiles with them negligible) and high melting points.</p>
+<figure class="lecture-figure"><img src="09-backing-considerations.jpg" alt="Lecture slide: requirements on backings: uniform adherence, no unwanted background radiation, cooling for beam-stop targets; backings of nickel, tantalum and copper; transmission targets on carbon foils for elastic scattering; gas and self-supporting targets; neutron-induced reactions" loading="lazy"><figcaption>Backings, transmission targets and gas targets. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 33 (printed p. 333).</span></figcaption></figure>
+<h3>Scattering experiments, gas targets and neutron-induced reactions</h3>
+<ul>
+<li>To study nuclear structure, elastic scattering such as <sup>12</sup>C(p,p)<sup>12</sup>C and inelastic scattering <sup>12</sup>C(p,p′γ)<sup>12</sup>C are also measured. For elastic scattering, <strong>transmission targets</strong> are preferred, on thin <strong>carbon-foil backings of about 5–40 μg cm<sup>−2</sup></strong>. (Thickness can be given as mass per area, as a length, or as the energy lost by the beam.)</li>
+<li><strong>Gas targets</strong> need no backing; the gas pressure and its humidity must be controlled so that the reaction products still reach the detectors.</li>
+<li><strong>Self-supporting targets</strong> also need no backing, but are hard to cool and can degrade or evaporate under an intense beam.</li>
+<li>For <strong>neutron-induced reactions</strong> the requirements are less stringent, because neutrons are uncharged and penetrating. The target and backing should still minimise neutron attenuation and scattering, and must not absorb the reaction products.</li>
+</ul>
+<figure class="lecture-figure"><img src="07-targets-and-backings.jpg" alt="Lecture slide: targets and associated equipment; thin transmission or thick beam-stop targets; selection depends on the reaction and the observables; capture reactions need little gamma attenuation and backings 0.5 to 2 mm thick" loading="lazy"><figcaption>Transmission and beam-stop targets. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 32 (printed p. 326).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Transmission targets let the beam through; beam-stop targets stop it and need cooling. Backings for capture reactions must hardly absorb γ rays (about 0.5 mm of a metal transmits ~90–97 %), adhere uniformly, produce no background, and have high Z and melting points (Ni, Ta, Cu). Scattering uses carbon foils of 5–40 μg cm<sup>−2</sup>; gas and self-supporting targets need no backing.</div>
+</section>
+
+<!-- ============================================================ 7. YIELD -->
+<section class="lesson-card topic-panel" data-topic="yield" hidden>
+<div class="source-tag">LECTURE 33 · NUMBER OF γ RAYS IN A PROTON-INDUCED REACTION · PRINTED PP. 329–332</div>
+<h2>7. Counting γ rays: the thin-target yield</h2>
+<p>How many γ rays does a capture reaction actually produce? The lecture works through an example.</p>
+<h3>The data</h3>
+<ul>
+<li>A beam of singly charged protons, E<sub>lab</sub> = 200 keV (always state whether energies are in the laboratory or centre-of-mass frame), current I = 1 μA, for t = 1 hour.</li>
+<li>A natural carbon transmission target whose thickness is given as an <strong>energy loss</strong>: Δ = 5 keV. The protons lose 5 keV crossing it, so all reactions happen between 200 and 195 keV.</li>
+<li>Reaction: <sup>13</sup>C(p,γ)<sup>14</sup>N, with σ = 10<sup>−7</sup> b (100 nb) at this energy. The <sup>12</sup>C in the target is assumed inactive.</li>
+<li>Natural carbon is 98.9 % <sup>12</sup>C and 1.1 % <sup>13</sup>C. The stopping power of protons is ε = 11.8 × 10<sup>−15</sup> eV cm<sup>2</sup> per atom, taken the same for both isotopes.</li>
+<li>Assumption: σ and the stopping power are constant across the target thickness.</li>
+</ul>
+<h3>Step by step</h3>
+<ol class="derivation">
+<li><strong>Effective stopping power.</strong> Every <sup>13</sup>C atom comes with 98.9/1.1 atoms of <sup>12</sup>C that also slow the beam down. Per active <sup>13</sup>C atom:
+<div class="equation">ε<sub>eff</sub> = ε<sub><sup>13</sup>C</sub> + (98.9/1.1) ε<sub><sup>12</sup>C</sub> = 11.8 × 10<sup>−15</sup> × (1 + 98.9/1.1) = 1.07 × 10<sup>−12</sup> eV cm<sup>2</sup> atom<sup>−1</sup></div></li>
+<li><strong>Yield</strong> (γ rays per incident proton) for a thin target, with σ and ε<sub>eff</sub> constant over the energy loss Δ:
+<div class="equation">Y = σΔ/ε<sub>eff</sub> = (10<sup>−31</sup> cm<sup>2</sup> × 5 × 10<sup>3</sup> eV) / (1.07 × 10<sup>−12</sup> eV cm<sup>2</sup>) = 4.7 × 10<sup>−16</sup></div>
+Here Δ/ε<sub>eff</sub> is the number of <sup>13</sup>C atoms per cm<sup>2</sup> seen by the beam (4.7 × 10<sup>15</sup> cm<sup>−2</sup>).</li>
+<li><strong>Number of protons</strong>: N<sub>p</sub> = It/e = (10<sup>−6</sup> A × 3600 s)/(1.602 × 10<sup>−19</sup> C) = 2.25 × 10<sup>16</sup>.</li>
+<li><strong>Number of γ rays emitted</strong>: N<sub>γ</sub> = Y N<sub>p</sub> = 4.7 × 10<sup>−16</sup> × 2.25 × 10<sup>16</sup> ≈ 10.5, which the lecture rounds to about 11.</li>
+</ol>
+<p>Eleven γ rays in a whole hour, emitted in all directions, and only a fraction reach the detector. This is why high beam currents, long runs, efficient detectors, enriched targets and low-attenuation backings matter. The yield (products per incident particle) is the observable from which the cross-section is extracted; the calculation also runs backwards, for example to find the current needed for a given number of γ rays.</p>
+<figure class="lecture-figure"><img src="08-gamma-yield-example.jpg" alt="Lecture slide with the handwritten calculation of the number of gamma rays from carbon-13 proton capture in a natural carbon target: effective stopping power, yield 5 times 10 to the minus 16, number of protons 2.25 times 10 to the 16, about 11 gamma rays" loading="lazy"><figcaption>The worked example. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 33 (printed p. 330).</span></figcaption></figure>
+<div class="calc-widget" data-yl>
+  <div class="animation-heading"><strong>Calculator: thin-target yield and counting statistics</strong><span>Y = σΔ/ε<sub>eff</sub> · N<sub>p</sub> = It/e · N<sub>γ</sub> = YN<sub>p</sub></span></div>
+  <p>Start from the lecture's example, then change the current, the running time, the enrichment or the cross-section and watch the counts and their statistical uncertainty.</p>
+  <div class="calc-presets" role="group" aria-label="Preset"><button type="button" data-yl-preset="lecture" class="active">Lecture example (natural carbon)</button><button type="button" data-yl-preset="enriched">Enriched <sup>13</sup>C (99 %)</button><button type="button" data-yl-preset="long">100 μA for 1 day</button></div>
+  <div class="calc-grid">
+    <label><span>Beam current I (μA)</span> <input type="range" min="-2" max="2.5" step="0.05" value="0" data-yl-i><output data-yl-i-out></output></label>
+    <label><span>Running time t (hours)</span> <input type="range" min="-1" max="2.5" step="0.05" value="0" data-yl-t><output data-yl-t-out></output></label>
+    <label><span>Target thickness Δ (keV)</span> <input type="range" min="0.5" max="20" step="0.5" value="5" data-yl-d><output data-yl-d-out></output></label>
+    <label><span>Cross-section σ (b)</span> <input type="range" min="-12" max="-3" step="0.1" value="-7" data-yl-s><output data-yl-s-out></output></label>
+    <label><span>Active-isotope fraction (%)</span> <input type="range" min="0.1" max="100" step="0.1" value="1.1" data-yl-f><output data-yl-f-out></output></label>
+    <label><span>Detection efficiency (%)</span> <input type="range" min="0.1" max="100" step="0.1" value="100" data-yl-e><output data-yl-e-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>Effective stopping power ε<sub>eff</sub></span><strong data-yl-eps></strong></div><div><span>Yield Y (per proton)</span><strong data-yl-y></strong></div><div><span>Protons N<sub>p</sub></span><strong data-yl-np></strong></div><div><span>γ rays emitted N<sub>γ</sub></span><strong data-yl-ng></strong></div><div><span>γ rays detected</span><strong data-yl-nd></strong></div><div><span>Statistical uncertainty 1/√N</span><strong data-yl-u></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The stopping power per atom is fixed at the lecture's 11.8 × 10<sup>−15</sup> eV cm<sup>2</sup> for both isotopes; ε<sub>eff</sub> = ε/f, where f is the fraction of active atoms. The detection efficiency and the counting uncertainty 1/√N (Poisson statistics) are added for illustration; the lecture's example counts emitted γ rays (efficiency 100 %).</p>
+</div>
+<div class="recap"><strong>Recap.</strong> For a thin target, Y = σΔ/ε<sub>eff</sub> with ε<sub>eff</sub> including the inactive atoms; N<sub>p</sub> = It/e; N<sub>γ</sub> = YN<sub>p</sub>. A 1 μA, 1 h run on natural carbon with σ = 100 nb gives only about 10 γ rays.</div>
+</section>
+
+<!-- ============================================================ 8. PREPARATION AND CONTAMINANTS -->
+<section class="lesson-card topic-panel" data-topic="contaminants" hidden>
+<div class="source-tag">LECTURES 33–34 · TARGET PREPARATION AND CONTAMINANTS · PRINTED PP. 335–339</div>
+<h2>8. Target preparation and contaminants</h2>
+<h3>Preparing targets</h3>
+<ul>
+<li><strong>Cleaning the backing</strong>: before the target material is deposited, the backing is cleaned with acids and then by resistive heating above about 1200 °C to remove surface contamination.</li>
+<li><strong>Kinds of target</strong>: solid, implanted and gas targets. Solid targets are mostly made by <strong>physical evaporation</strong> or <strong>sputtering</strong>.</li>
+<li><strong>Single element or compound</strong>: aluminium is easy (evaporate an <sup>27</sup>Al foil onto a backing). Sodium must be used as a compound, and evaporating compounds is difficult.</li>
+<li><strong>Several isotopes</strong>: natural magnesium contains <sup>24</sup>Mg, <sup>25</sup>Mg and <sup>26</sup>Mg, and the beam reacts with all of them. The solution is an <strong>isotopically enriched</strong> target, at a cost.</li>
+</ul>
+<h3>Stoichiometry and uncertainties</h3>
+<p>What is measured is the yield, from which the cross-section (and, for a resonance, the resonance strength) is derived. Different groups measuring the same reaction often report cross-sections differing by factors of 2 to 4. The main reason is the <strong>stoichiometry</strong> of the target, the exact ratio of the elements in a compound target, which is often incompletely known; uncertainties of 15–20 % are common.</p>
+<h3>Thickness and stability</h3>
+<ul>
+<li>The thickness depends on whether the reaction is resonant or non-resonant, on the spacing of the resonances and on the beam resolution. The slide gives, for resonances, 5–20 keV below 1 MeV and 1–5 keV for 1–2 MeV.</li>
+<li>The target must be stable under the beam. With α beams, implanted helium causes <strong>blistering</strong> and lattice defects.</li>
+</ul>
+<figure class="lecture-figure"><img src="10-target-preparation.jpg" alt="Lecture slide: target preparation: solid, implanted and gas targets; sputtering; single and multiple isotopes; enriched targets for Al, Na, Mg; yield measurements; uncertainties; target stoichiometry; thickness and stability; blistering with alpha beams" loading="lazy"><figcaption>Target preparation. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 33 (printed p. 335).</span></figcaption></figure>
+<h3>Contaminants</h3>
+<p>Contaminants in the target or the backing are present only in small amounts, but their cross-sections with the beam can be large, so their γ rays, α particles or neutrons add to the data. Common ones, from the lecture's table:</p>
+<div class="table-scroll"><table class="data-table"><caption>Common contaminants and their γ rays (lecture slide)</caption><thead><tr><th scope="col">Contaminant</th><th scope="col">Reaction</th><th scope="col">E<sub>γ</sub> (keV)</th></tr></thead><tbody>
+<tr><th scope="row"><sup>19</sup>F</th><td><sup>19</sup>F(p,αγ)<sup>16</sup>O</td><td>6130</td></tr>
+<tr><th scope="row"><sup>11</sup>B</th><td><sup>11</sup>B(p,γ)<sup>12</sup>C; <sup>11</sup>B(p,α)2α</td><td>4439</td></tr>
+<tr><th scope="row"><sup>15</sup>N</th><td><sup>15</sup>N(p,αγ)<sup>12</sup>C</td><td>4439</td></tr>
+<tr><th scope="row"><sup>12</sup>C, <sup>13</sup>C</th><td><sup>12</sup>C(p,γ)<sup>13</sup>N; <sup>13</sup>C(p,γ)<sup>14</sup>N; <sup>13</sup>C(α,n)<sup>16</sup>O</td><td>2313</td></tr>
+<tr><th scope="row"><sup>16</sup>O</th><td><sup>16</sup>O(p,γ)<sup>17</sup>F</td><td>495</td></tr>
+<tr><th scope="row"><sup>23</sup>Na</th><td><sup>23</sup>Na(p,γ)<sup>24</sup>Mg; <sup>23</sup>Na(p,αγ)<sup>20</sup>Ne</td><td>1369; 1634</td></tr>
+<tr><th scope="row"><sup>27</sup>Al</th><td><sup>27</sup>Al(p,γ)<sup>28</sup>Si</td><td>1779</td></tr>
+</tbody></table></div>
+<ul>
+<li>The 6.13 MeV γ ray of <sup>19</sup>F overlaps with any reaction of interest that emits γ rays near 6–6.5 MeV.</li>
+<li><sup>13</sup>C is especially harmful with α beams: <sup>13</sup>C(α,n)<sup>16</sup>O emits neutrons, which raise the detector background directly and also produce γ rays by inelastic scattering on, or capture in, the surrounding materials.</li>
+<li><strong>Oxidation</strong> of metal samples (a problem particularly in neutron-induced reactions) and the <strong>hygroscopic</strong> nature of some materials (absorbing moisture from the air) change the target composition.</li>
+<li>Contaminants can be reduced by heating the system in a suitable environment, and carbon build-up on the target can be reduced with a liquid-nitrogen-cooled tube in front of it (a cold trap).</li>
+</ul>
+<h3>Removing the contaminant contribution</h3>
+<p>Measure first with the target on its backing, then with the backing alone, for the same accumulated beam charge, and subtract. The difference removes the contribution of contaminants in the backing.</p>
+<div class="science-animation" data-ct>
+  <div class="animation-heading"><strong>Explore: subtracting a backing-only run</strong><span>SCHEMATIC SPECTRUM · SAME BEAM CHARGE FOR BOTH RUNS</span></div>
+  <p>The reaction of interest emits a γ ray near 6.25 MeV; a fluorine contaminant in the backing gives its 6.13 MeV line right beside it. Switch between the two runs and their difference, and change the amount of fluorine.</p>
+  <div class="calc-presets" role="group" aria-label="Spectrum"><button type="button" data-ct-view="both" class="active">Target + backing</button><button type="button" data-ct-view="back">Backing only</button><button type="button" data-ct-view="diff">Difference</button></div>
+  <svg viewBox="0 0 660 260" role="img" aria-label="Gamma-ray spectrum between 5.6 and 6.8 MeV showing a background, a contaminant line at 6.13 MeV and the line of interest at 6.25 MeV; the difference spectrum shows only the line of interest." class="chart-svg" data-ct-svg></svg>
+  <div class="calc-grid"><label><span>Fluorine contamination (relative)</span> <input type="range" min="0" max="3" step="0.1" value="1" data-ct-f><output data-ct-f-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Counts in the window 6.15–6.35 MeV</span><strong data-ct-win></strong></div><div><span>True counts of the line of interest</span><strong data-ct-true></strong></div><div><span>Net after subtraction (± 1σ)</span><strong data-ct-net></strong></div></div>
+  <div class="animation-readout" data-ct-readout></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Schematic: Gaussian lines on an exponential background, with Poisson-distributed counts and a detector resolution of 60 keV (FWHM) at 6 MeV. Subtraction removes the contaminant on average, but its counts still add statistical noise: the uncertainty of the net counts grows with the contamination.</p>
+</div>
+<figure class="lecture-figure"><img src="11-contaminants.jpg" alt="Lecture slide: contaminants in target or backing, large cross-sections, subtraction of a backing-only run, oxidation; table of contaminants with their reactions and gamma-ray energies" loading="lazy"><figcaption>Contaminants. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 34 (printed p. 338).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Targets are made by evaporation or sputtering on cleaned backings; enriched isotopes avoid unwanted reactions; incompletely known stoichiometry is a major source of uncertainty (factors 2–4 between groups). Contaminants such as <sup>19</sup>F, <sup>11</sup>B, <sup>15</sup>N and <sup>13</sup>C have large cross-sections; a backing-only run, subtracted, removes their contribution from the backing.</div>
+</section>
+
+<!-- ============================================================ 9. SOURCES -->
+<section class="lesson-card topic-panel" data-topic="sources" hidden>
+<div class="source-tag">LECTURE 34 · RADIOACTIVE SOURCES · PRINTED PP. 339–343</div>
+<h2>9. Radioactive sources for testing detectors</h2>
+<p>Before a detector goes into the beam hall, it is tested and calibrated in the laboratory with radioactive sources. (Charged-particle detectors are later placed inside the target chamber, close to the target, in a vacuum of about 10<sup>−6</sup> torr or better, so that the particles lose little energy on the way: for example to detect the three α particles from the Hoyle state.)</p>
+<h3>γ-ray sources</h3>
+<ul>
+<li><strong><sup>137</sup>Cs</strong> (J<sup>π</sup> = 7/2<sup>+</sup>), the most widely used, nearly mono-energetic source. It β<sup>−</sup> decays to <sup>137</sup>Ba (Z = 56); the lecture gives a half-life of <span class="src-flag" data-flag-ref="e1">“30.17 years”</span>.
+<aside class="source-note correction" id="note-e1"><span class="source-note-badge">7</span><div><strong>Correction (value)</strong><p>The evaluated half-life of <sup>137</sup>Cs is 30.08 ± 0.09 years (ENSDF; the DDEP evaluation gives 30.05 ± 0.08 years). The value 30.17 years is an older one that is still quoted in some tables.</p><p class="source-note-ref">Source: E. Browne and J. K. Tuli, Nuclear Data Sheets 108, 2173 (2007) (ENSDF); DDEP evaluation of <sup>137</sup>Cs (LNHB/BIPM).</p></div></aside>
+About 94.6 % of the decays go to the 661.7 keV excited state of <sup>137</sup>Ba (β end-point energy 0.512 MeV) and 5.4 % go directly to the ground state (end-point 1.174 MeV). The β spectrum is continuous, up to the end-point energy. Of the decays to the excited state, about 90 % emit a 662 keV γ ray and the rest proceed by internal conversion: 0.90 × 94.6 % ≈ 85.1 %. So 100 decays give about 85 γ rays of 662 keV, emitted in all directions from a point source.</li>
+<li><strong><sup>60</sup>Co</strong>, a double γ emitter, half-life 5.27 years: almost every decay emits two γ rays in cascade, 1.173 and 1.332 MeV, so it is used to test energy resolution. The lecture says 99.88 % of decays reach <span class="src-flag" data-flag-ref="e2">“the second excited state”</span> of <sup>60</sup>Ni.
+<aside class="source-note clarification" id="note-e2"><span class="source-note-badge">8</span><div><strong>Clarification</strong><p>The 99.88 % β<sup>−</sup> branch feeds the 2505.7 keV level of <sup>60</sup>Ni (J<sup>π</sup> = 4<sup>+</sup>), which decays by the 1173.2 keV γ ray to the 1332.5 keV level (2<sup>+</sup>), which decays by the 1332.5 keV γ ray to the ground state. In the simplified two-level scheme on the slide this is the “second” level, but in the full level scheme of <sup>60</sup>Ni it is the fourth excited state (levels at 1332.5, 2158.6, 2284.9 and 2505.7 keV). The remaining 0.12 % feeds the 1332.5 keV level directly.</p><p class="source-note-ref">Source: ENSDF, <sup>60</sup>Co β<sup>−</sup> decay (5.2712 y) and <sup>60</sup>Ni adopted levels (NNDC, Brookhaven National Laboratory).</p></div></aside></li>
+<li><strong><sup>22</sup>Na</strong> (half-life 2.6 years) decays by positron emission (about 90 %) and electron capture (about 10 %) to the 1.275 MeV state of <sup>22</sup>Ne, which emits a 1.275 MeV γ ray. Each positron annihilates with an electron into two 511 keV photons.</li>
+</ul>
+<details class="physics-note show-answer"><summary>How can you tell whether a radioactive source decays by β<sup>+</sup> or by β<sup>−</sup>? Show answer</summary>
+  <p>Look for the 511 keV line in its γ-ray spectrum. A positron emitter always gives annihilation radiation at 511 keV (two photons per positron, back to back); a β<sup>−</sup> emitter does not. <sup>22</sup>Na shows a strong 511 keV peak beside its 1275 keV line; <sup>137</sup>Cs and <sup>60</sup>Co show none.</p>
+</details>
+<div class="science-animation" data-dk>
+  <div class="animation-heading"><strong>Animation: decay schemes, one decay at a time</strong><span>RANDOM DECAYS · BRANCHING FROM ENSDF</span></div>
+  <p>Choose a source and press Play. Each decay follows one branch of the decay scheme, chosen at random with the real probabilities; the counters show how many γ rays of each energy come out per 100 decays.</p>
+  <div class="calc-presets" role="group" aria-label="Source"><button type="button" data-dk-src="cs" class="active"><sup>137</sup>Cs</button><button type="button" data-dk-src="co"><sup>60</sup>Co</button><button type="button" data-dk-src="na"><sup>22</sup>Na</button></div>
+  <svg viewBox="0 0 660 300" role="img" aria-label="Decay scheme of the chosen source with the parent level at the top, beta transitions to levels of the daughter, and gamma transitions; the branch taken by each decay lights up in turn." class="chart-svg" data-dk-svg></svg>
+  <div class="animation-controls"><button type="button" data-dk-play>Play</button><button type="button" data-dk-many>Add 1000 decays</button><button type="button" data-dk-reset>Reset</button></div>
+  <div class="calc-results" aria-live="polite" data-dk-results></div>
+  <div class="animation-readout" data-dk-readout></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Branching ratios: <sup>137</sup>Cs: 94.6 % to 661.7 keV (85.1 γ per 100 decays, the rest internal conversion), 5.4 % to the ground state. <sup>60</sup>Co: 99.88 % to 2505.7 keV (γ 1173.2 then 1332.5 keV), 0.12 % to 1332.5 keV. <sup>22</sup>Na: 99.94 % to 1274.5 keV, of which 90.3 % by β<sup>+</sup> and 9.6 % by electron capture; 0.06 % β<sup>+</sup> to the ground state. ENSDF evaluations.</p>
+</div>
+<h3>Neutron and α sources</h3>
+<ul>
+<li><strong><sup>252</sup>Cf</strong>: 97 % α decay, 3 % <strong>spontaneous fission</strong>, which emits fission fragments, γ rays and neutrons of a continuous range of energies. The lecture puts the neutron energies at <span class="src-flag" data-flag-ref="e3">“around 1 MeV to 15 MeV”</span>.
+<aside class="source-note clarification" id="note-e3"><span class="source-note-badge">9</span><div><strong>Clarification</strong><p>The <sup>252</sup>Cf fission-neutron spectrum is continuous and close to a Maxwellian with temperature parameter 1.42 MeV: its mean energy is 2.13 MeV and its most probable energy about 0.7 MeV, so a large share of the neutrons lies <em>below</em> 1 MeV. The tail extends beyond 10 MeV with rapidly falling intensity. On average 3.76 neutrons are emitted per fission.</p><p class="source-note-ref">Source: W. Mannhart, “Status of the Cf-252 fission neutron spectrum evaluation”, IAEA-TECDOC-410 (1987) and ASTM STP 1001 (1989); NNDC evaluated data.</p></div></aside></li>
+<li><strong><sup>241</sup>Am</strong>: α particles of 5.486 and 5.443 MeV (α sources typically emit 5–7 MeV). It also emits a <strong>59.5 keV γ ray</strong>, a convenient low-energy line (γ rays below 100 keV are not common). The α particles are stopped by a few centimetres of air, so with a gap in air only the γ ray reaches the detector.</li>
+<li><strong>Am–Be</strong>: α particles from <sup>241</sup>Am react with <sup>9</sup>Be: <sup>9</sup>Be(α,n)<sup>12</sup>C, emitting neutrons and a 4.44 MeV γ ray from the first excited state of <sup>12</sup>C, a convenient high-energy calibration line.</li>
+</ul>
+<h3>Energy calibration</h3>
+<p>The γ lines of <sup>137</sup>Cs (662 keV) and <sup>60</sup>Co (1173, 1332 keV) appear at certain channel numbers in the electronics. Plotting energy against channel gives, in general, a straight line: this is the energy calibration, and it also tests the linearity of the detector. For γ rays of 10–20 MeV from nuclear reactions, the calibration is extended with reactions. The lecture adds that above 1.33 MeV one has to go to Am–Be (4.4 MeV) because <span class="src-flag" data-flag-ref="e4">“in between these two numbers it is difficult to get the radioactive sources”</span>.</p>
+<aside class="source-note clarification" id="note-e4"><span class="source-note-badge">10</span><div><strong>Clarification</strong><p>Several common calibration sources cover the range between 1.33 and 4.4 MeV: <sup>228</sup>Th (its daughter <sup>208</sup>Tl emits 2614.5 keV), <sup>56</sup>Co (lines from 847 keV up to 3451 keV), <sup>24</sup>Na (1368.6 and 2754.0 keV) and <sup>152</sup>Eu (up to 1408 keV). They are standard for calibrating HPGe detectors.</p><p class="source-note-ref">Source: ENSDF decay data (NNDC); IAEA, Update of X-ray and Gamma-ray Decay Data Standards for Detector Calibration, STI/PUB/1287 (2007).</p></div></aside>
+<figure class="lecture-figure"><img src="12-radioactive-sources.jpg" alt="Lecture slide with decay schemes of caesium-137, cobalt-60, sodium-22, californium-252 and americium-241, with handwritten notes" loading="lazy"><figcaption>Decay schemes of the common laboratory sources. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 34 (printed p. 341).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> <sup>137</sup>Cs gives 85 γ rays of 662 keV per 100 decays; <sup>60</sup>Co gives two cascade γ rays (1173, 1332 keV) per decay; <sup>22</sup>Na gives 1275 keV and 511 keV annihilation photons (the 511 keV line identifies a β<sup>+</sup> emitter); <sup>252</sup>Cf is a fission neutron source; <sup>241</sup>Am gives α particles and a 59.5 keV γ ray; Am–Be gives neutrons and 4.44 MeV γ rays. Energy against channel gives the calibration line.</div>
+</section>
+
+<!-- ============================================================ 10. CHARGED PARTICLES IN MATTER -->
+<section class="lesson-card topic-panel" data-topic="matter" hidden>
+<div class="source-tag">LECTURE 34 · INTERACTION OF CHARGED PARTICLES WITH MATTER · PRINTED PP. 343–344</div>
+<h2>10. Charged particles in matter</h2>
+<p>To choose detector materials and the distance between target and detector, one must know how radiation interacts with matter. Neutrons (mass, no charge) interact by scattering and absorption; γ rays (no mass, no charge) by the photoelectric effect, Compton scattering and pair production; charged particles (electrons, protons, α particles, heavy ions) by Coulomb interactions with the atomic electrons, which ionize and excite the atoms all along the track.</p>
+<h3>Stopping power</h3>
+<p>The linear stopping power, or specific energy loss, is S = −dE/dx. The Bethe formula gives it for a particle of charge ze and velocity v in a material with N atoms per unit volume of atomic number Z:</p>
+<div class="equation">−dE/dx = (4πe<sup>4</sup>z<sup>2</sup>/m<sub>0</sub>v<sup>2</sup>) N B, &nbsp;&nbsp; B = Z [ ln(2m<sub>0</sub>v<sup>2</sup>/I) − ln(1 − v<sup>2</sup>/c<sup>2</sup>) − v<sup>2</sup>/c<sup>2</sup> ]</div>
+<ul>
+<li>m<sub>0</sub> is the electron rest mass, I the mean excitation (ionization) energy of the material's atoms (Gaussian units; in SI, e<sup>2</sup> → e<sup>2</sup>/4πε<sub>0</sub>).</li>
+<li>−dE/dx ∝ z<sup>2</sup>/v<sup>2</sup> at non-relativistic speeds: an α particle (z = 2) loses energy much faster than a proton of the same velocity, and every particle loses energy faster as it slows down.</li>
+<li>−dE/dx ∝ NZ, the electron density of the material.</li>
+</ul>
+<p>Plotting −dE/dx along the path gives the <strong>Bragg curve</strong>: the energy loss rises towards the end of the track, peaks, and drops to zero as the particle stops. For a parallel beam the peak is broader, because of <strong>range straggling</strong>, the statistical spread of the ranges. Stopping powers and ranges are tabulated, and are computed with codes such as <strong>SRIM</strong> (Stopping and Range of Ions in Matter).</p>
+<figure class="lecture-figure"><img src="13-stopping-power.jpg" alt="Lecture slide: linear stopping power and the Bethe formula; specific energy loss in air versus particle energy for alpha particles, protons and electrons; Bragg curve for a single particle and for a parallel beam; specific energy loss of helium ions in different materials" loading="lazy"><figcaption>Stopping power and the Bragg curve. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 34 (printed p. 344).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Charged particles lose energy continuously by Coulomb interactions; −dE/dx ∝ z<sup>2</sup>NZ/v<sup>2</sup> (Bethe), so energy loss rises as the particle slows, giving the Bragg peak near the end of the track. SRIM tabulates stopping powers and ranges.</div>
+</section>
+
+<!-- ============================================================ 11. DETECTORS AND GAS COUNTERS -->
+<section class="lesson-card topic-panel" data-topic="gasdet" hidden>
+<div class="source-tag">LECTURE 35 · NUCLEAR RADIATION DETECTORS · PRINTED PP. 345–348</div>
+<h2>11. Radiation detectors and gas-filled counters</h2>
+<p>A cross-section comes from a yield, and a yield can be measured only with a detector: neutron detectors if the yield is measured through neutrons, γ-ray detectors if through γ rays. A detector should tell <strong>where</strong> the interaction happened (sometimes), <strong>how many</strong> particles were emitted and <strong>what energy</strong> they had.</p>
+<h3>Modes of operation</h3>
+<ul>
+<li><strong>Current mode</strong>: measures the average rate of particle flux, for example with an ionization chamber or a GM tube.</li>
+<li><strong>Pulse mode</strong>: records individual particles or photons when the count rate is not too high; needed to measure energies. This is the usual mode in nuclear physics.</li>
+<li>Mean-square-voltage mode exists but is not used here.</li>
+</ul>
+<h3>Types of detector by detection medium</h3>
+<ul>
+<li><strong>Gas-filled</strong> detectors.</li>
+<li><strong>Solid-state (semiconductor)</strong> detectors.</li>
+<li><strong>Organic scintillators</strong> (liquid or plastic).</li>
+<li><strong>Inorganic scintillators</strong> (solid, but listed separately from semiconductors). Scintillators emit visible light, so they work with a <strong>photosensor</strong>: a photomultiplier tube, a silicon photomultiplier, an avalanche photodiode or a photodiode. They are mainly used for γ rays and also for neutrons.</li>
+</ul>
+<figure class="lecture-figure"><img src="14-detector-types.jpg" alt="Lecture slide: types of radiation detectors by physical composition: gas-filled, solid-state semiconductor, organic scintillators liquid and plastic, inorganic scintillators; scintillators operate with a photo-sensor" loading="lazy"><figcaption>Types of radiation detector. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 346).</span></figcaption></figure>
+<h3>The regions of a gas-filled detector</h3>
+<p>Radiation ionizes and excites the gas. The applied voltage creates an electric field in which the electrons and positive ions drift to the electrodes. How much charge is collected depends on the voltage:</p>
+<ol>
+<li><strong>Recombination region</strong>: the field is too weak; many ion pairs recombine before they are collected. Recombination decreases as the voltage rises.</li>
+<li><strong>Ionization region</strong>: all the primary ion pairs are collected and the charge stays constant with voltage: the <strong>ionization chamber</strong>.</li>
+<li><strong>Proportional region</strong>: the electrons gain enough energy to ionize further (gas multiplication); the collected charge grows with voltage but stays proportional to the original ionization: the <strong>proportional counter</strong>.</li>
+<li><strong>Limited proportionality</strong>: the proportionality is gradually lost.</li>
+<li><strong>Geiger–Müller region</strong>: an avalanche spreads through the whole counter; every pulse has the same size, whatever the energy deposited.</li>
+<li>Beyond it, continuous discharge.</li>
+</ol>
+<div class="science-animation" data-gas>
+  <div class="animation-heading"><strong>Explore: the operating regions of a gas-filled detector</strong><span>SCHEMATIC · LOG SCALE · NOT TO SCALE</span></div>
+  <p>Move the voltage. The curves show the charge collected for a heavily ionizing α particle and a lightly ionizing β particle; the readout names the region and what a detector there can do.</p>
+  <svg viewBox="0 0 660 280" role="img" aria-label="Collected charge on a logarithmic scale against applied voltage for alpha and beta particles, through the recombination, ionization, proportional, limited proportional, Geiger-Mueller and discharge regions." class="chart-svg" data-gas-svg></svg>
+  <div class="calc-grid"><label><span>Applied voltage (arbitrary units)</span> <input type="range" min="1" max="100" step="0.5" value="25" data-gas-v><output data-gas-v-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Region</span><strong data-gas-region></strong></div><div><span>Charge ratio α/β</span><strong data-gas-ratio></strong></div><div><span>Detector</span><strong data-gas-det></strong></div></div>
+  <div class="animation-readout" data-gas-readout></div>
+</div>
+<figure class="lecture-figure"><img src="15-gas-detector-regions.jpg" alt="Lecture slide: charge collected on a log scale versus applied voltage for alpha, beta and gamma radiation, with the recombination, ionization, proportional, limited proportional and Geiger-Mueller regions and continuous discharge; basic scheme of a gas-filled detector" loading="lazy"><figcaption>Regions of operation of gas-filled detectors. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 347).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Pulse mode measures individual particles and their energies. Detectors are gas-filled, semiconductor, or organic and inorganic scintillators (read by photosensors). A gas counter passes through recombination, ionization (ionization chamber), proportional (proportional counter), limited proportional and Geiger–Müller regions as the voltage rises.</div>
+</section>
+
+<!-- ============================================================ 12. EFFICIENCY -->
+<section class="lesson-card topic-panel" data-topic="efficiency" hidden>
+<div class="source-tag">LECTURE 35 · DETECTION EFFICIENCY · PRINTED PP. 348–349</div>
+<h2>12. Detection efficiency and solid angle</h2>
+<p>A point source emits γ rays equally in all directions. If S is the number emitted per unit time (the γ emission rate, from the activity and the decay scheme) and N the number counted per unit time in the full-energy peak, then</p>
+<div class="equation">S = N · 4π / (ε<sub>ip</sub> Ω)</div>
+<ul>
+<li>ε<sub>ip</sub> is the <strong>intrinsic peak efficiency</strong>: the number of events in the peak divided by the number of γ rays striking the detector.</li>
+<li>Ω is the <strong>solid angle</strong> the detector subtends at the source, so Ω/4π is the fraction of emitted γ rays heading for the detector:</li>
+</ul>
+<div class="equation">Ω = ∫<sub>A</sub> (cos α / r<sup>2</sup>) dA</div>
+<p>where α is the angle between the normal to the area element dA and the line to the source. For a point source on the axis of a right circular cylinder (front face of radius a, distance d):</p>
+<div class="equation">Ω = 2π [ 1 − d/(d<sup>2</sup> + a<sup>2</sup>)<sup>1/2</sup> ], &nbsp;&nbsp; for d ≫ a: Ω ≈ A/d<sup>2</sup> = πa<sup>2</sup>/d<sup>2</sup></div>
+<p>Knowing ε<sub>ip</sub> and Ω, a measured count rate gives the source strength S; or, with a calibrated source, a measured N gives the efficiency.</p>
+<div class="calc-widget" data-sa>
+  <div class="animation-heading"><strong>Calculator: solid angle and source strength</strong><span>Ω = 2π[1 − d/√(d² + a²)] · S = 4πN/(ε<sub>ip</sub>Ω)</span></div>
+  <p>Move the detector closer or make it bigger, and compare the exact solid angle with the far-field approximation πa²/d². Then enter a count rate and an efficiency to find the emission rate S.</p>
+  <svg viewBox="0 0 660 200" role="img" aria-label="Side view of a point source and a cylindrical detector, with the cone of directions that reach the detector face." class="chart-svg" data-sa-svg></svg>
+  <div class="calc-grid">
+    <label><span>Source–detector distance d (cm)</span> <input type="range" min="0.5" max="50" step="0.5" value="10" data-sa-d><output data-sa-d-out></output></label>
+    <label><span>Detector radius a (cm)</span> <input type="range" min="0.5" max="10" step="0.01" value="3.81" data-sa-a><output data-sa-a-out></output></label>
+    <label><span>Peak count rate N (s<sup>−1</sup>)</span> <input type="range" min="0" max="4" step="0.05" value="2" data-sa-n><output data-sa-n-out></output></label>
+    <label><span>Intrinsic peak efficiency ε<sub>ip</sub> (%)</span> <input type="range" min="1" max="100" step="1" value="30" data-sa-e><output data-sa-e-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>Ω exact</span><strong data-sa-om></strong></div><div><span>πa²/d² approximation</span><strong data-sa-ap></strong></div><div><span>Error of the approximation</span><strong data-sa-err></strong></div><div><span>Fraction Ω/4π</span><strong data-sa-fr></strong></div><div><span>Emission rate S</span><strong data-sa-s></strong></div></div>
+  <p class="note">The default radius, 3.81 cm, is a common “3 inch” detector. The approximation overestimates Ω; it is good to 1 % only when d is more than about 7 times a.</p>
+</div>
+<figure class="lecture-figure"><img src="16-detection-efficiency.jpg" alt="Lecture slide: detection efficiency, S equals N times 4 pi over intrinsic peak efficiency times solid angle; solid angle integral; exact solid angle of a right circular cylinder and the approximation for d much larger than a" loading="lazy"><figcaption>Detection efficiency and solid angle. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 348).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> S = 4πN/(ε<sub>ip</sub>Ω). For a disc of radius a at distance d on axis, Ω = 2π[1 − d/√(d² + a²)], which tends to πa²/d² for d ≫ a.</div>
+</section>
+
+<!-- ============================================================ 13. IONIZATION CHAMBERS -->
+<section class="lesson-card topic-panel" data-topic="ionchamber" hidden>
+<div class="source-tag">LECTURE 35 · IONIZATION CHAMBERS · PRINTED PP. 349–352</div>
+<h2>13. Ionization chambers</h2>
+<h3>What happens to the charges in the gas</h3>
+<ul>
+<li><strong>Charge transfer</strong>: a positive ion can take an electron from a neutral molecule.</li>
+<li><strong>Electron attachment</strong>: a free electron can attach to a neutral molecule, forming a slow negative ion.</li>
+<li><strong>Recombination</strong>: an electron and a positive ion (or a negative and a positive ion) recombine into neutrals.</li>
+<li><strong>Diffusion</strong>: the charges spread out by random thermal motion.</li>
+</ul>
+<h3>Choosing the gas and the field</h3>
+<p>The electron drift velocity depends on the reduced field E/p (field divided by gas pressure): v = μE/p, with μ the mobility. If a small change in the field changes the drift velocity strongly, the collection time and therefore the pulse height change, and the energy measurement suffers. The operating point is therefore chosen where the drift velocity is almost constant. A common gas is <strong>P10</strong>, 90 % argon and 10 % methane, whose drift velocity has a broad plateau.</p>
+<p>The mean energy needed to create one ion pair is the <strong>W-value</strong>. In gases it is 26–43 eV per ion pair for α particles (first ionization potentials are 12.5–24.5 eV; the rest goes into excitation). The smaller W, the more charge carriers per MeV deposited, and the better the statistics: this is why semiconductor detectors (about 3 eV per electron–hole pair) are preferred to ionization chambers for the energies of charged particles. Segmented ionization chambers are used in modern nuclear-astrophysics experiments.</p>
+<figure class="lecture-figure"><img src="17-ionization-chambers.jpg" alt="Lecture slide: processes in an ionization chamber: charge transfer, electron attachment, recombination and diffusion; drift velocity versus reduced field for methane and argon with 10 percent methane; table of W-values of different gases" loading="lazy"><figcaption>Processes in the gas, drift velocity and W-values. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 349).</span></figcaption></figure>
+<h3>Pulse formation in a parallel-plate chamber</h3>
+<p>n<sub>0</sub> ion pairs are created between two plates a distance d apart. As the electrons drift to the anode and the positive ions to the cathode, a voltage develops across the load resistor:</p>
+<div class="equation">V<sub>R</sub>(t) = (n<sub>0</sub>e / dC) (v<sup>+</sup> + v<sup>−</sup>) t</div>
+<p>with C the capacitance (including stray capacitance) and v<sup>+</sup>, v<sup>−</sup> the drift velocities. The lecture says the positive ions, being heavier, <span class="src-flag" data-flag-ref="f1">“will take less time to reach the electrode”</span>, and then that the electrons arrive first.</p>
+<aside class="source-note correction" id="note-f1"><span class="source-note-badge">11</span><div><strong>Correction</strong><p>The positive ions take much <em>longer</em>: their drift velocity is about 1000 times smaller than that of the electrons, so their collection time t<sup>+</sup> is about 1000 times longer than the electrons' t<sup>−</sup> (typically milliseconds against microseconds). The ions are also far more than 1000 times heavier: an Ar<sup>+</sup> ion has about 73 000 times the electron mass. This is why chambers are often operated in electron-sensitive mode, as the lecture goes on to say.</p><p class="source-note-ref">Source: G. F. Knoll, Radiation Detection and Measurement, 4th ed., Wiley (2010), ch. 5.</p></div></aside>
+<ul>
+<li>In <strong>electron-sensitive mode</strong>, the time constant τ = RC of the circuit is chosen between the two collection times, t<sup>−</sup> &lt; τ ≪ t<sup>+</sup>: the fast electron signal is recorded and the slow ion signal is ignored, which allows higher count rates.</li>
+<li>The drawback: the electron signal is proportional to the distance the electrons drift, so the <strong>pulse height depends on where the ionization happened</strong>. Two particles of the same energy can give different pulses.</li>
+<li>The cure is the <strong>gridded (Frisch-grid) chamber</strong>: a grid between the plates confines the ionization to the region between cathode and grid. While the electrons drift towards the grid, no signal appears at the anode; the pulse develops only as they cross the grid–anode gap (distance d, time d/v<sup>−</sup>), so its height no longer depends on the position of the ionization.</li>
+</ul>
+<div class="science-animation" data-ic>
+  <div class="animation-heading"><strong>Animation: electron-sensitive pulses with and without a grid</strong><span>SCHEMATIC · IONS DRAWN ONLY 10× SLOWER THAN ELECTRONS</span></div>
+  <p>Choose where the track ionizes the gas and press Play. Electrons (blue) drift up to the anode, positive ions (pink) slowly down to the cathode; the graph shows the voltage on the anode with the electron-sensitive time constant.</p>
+  <div class="calc-presets" role="group" aria-label="Chamber"><button type="button" data-ic-mode="plain" class="active">Parallel plate</button><button type="button" data-ic-mode="grid">With Frisch grid</button></div>
+  <svg viewBox="0 0 660 300" role="img" aria-label="Left: a chamber with the cathode at the bottom and the anode at the top; electrons drift up and ions drift down from the ionization track. Right: the anode pulse versus time; its height depends on the track position without a grid but not with a grid." class="chart-svg" data-ic-svg></svg>
+  <div class="calc-grid"><label><span>Height of the track above the cathode (fraction of the drift region)</span> <input type="range" min="0.05" max="0.95" step="0.01" value="0.3" data-ic-x><output data-ic-x-out></output></label></div>
+  <div class="animation-controls"><button type="button" data-ic-play>Play</button><button type="button" data-ic-reset>Reset</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>Electron-sensitive pulse height</span><strong data-ic-h></strong></div><div><span>Same particle, track at the other height</span><strong data-ic-h2></strong></div></div>
+  <div class="animation-readout" data-ic-readout></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Pulse heights are given as fractions of n<sub>0</sub>e/C, the full signal of all the charge. Without a grid, the electron-sensitive pulse is n<sub>0</sub>e x<sup>−</sup>/(dC), where x<sup>−</sup> is the electron drift distance to the anode. With a Frisch grid (assumed perfectly shielding), the anode sees only the drift from grid to anode, so every track below the grid gives the full n<sub>0</sub>e/C.</p>
+</div>
+<figure class="lecture-figure"><img src="18-ionization-chamber-pulse.jpg" alt="Lecture slide: parallel plate ionization chamber with electrons and ions drifting, load resistor and capacitor; voltage across the load resistor versus time for long and short time constants; formula for V_R" loading="lazy"><figcaption>Pulse formation in a parallel-plate chamber. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 350).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="19-gridded-ionization-chamber.jpg" alt="Lecture slide: gridded ionization chamber with cathode, grid and anode, and the voltage pulse which develops only while electrons drift between grid and anode" loading="lazy"><figcaption>The gridded ionization chamber. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 351).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> V<sub>R</sub> = (n<sub>0</sub>e/dC)(v<sup>+</sup> + v<sup>−</sup>)t. Electrons drift about 1000 times faster than ions; with t<sup>−</sup> &lt; RC ≪ t<sup>+</sup> the chamber is electron-sensitive, but the pulse height then depends on the interaction position, which a Frisch grid removes. P10 gas is chosen for its flat drift-velocity plateau; W ≈ 26–43 eV per ion pair.</div>
+</section>
+
+<!-- ============================================================ 14. SCINTILLATORS -->
+<section class="lesson-card topic-panel" data-topic="scintillators" hidden>
+<div class="source-tag">LECTURE 35 · SCINTILLATION DETECTORS · PRINTED PP. 352–355</div>
+<h2>14. Scintillation detectors</h2>
+<p>The story begins with the <strong>spinthariscope</strong> (1903–1904): a radium source, a zinc sulphide screen and a magnifying lens in a tube about 5 cm high, through which the flashes (scintillations) of single α particles were counted by eye. Since then inorganic scintillators have come a long way: ZnS and CaWO<sub>4</sub> (1903–1920); NaI(Tl), CsI(Tl), CdWO<sub>4</sub>, BaF<sub>2</sub>, BGO (1940–1970); PbWO<sub>4</sub>, Lu<sub>2</sub>SiO<sub>5</sub>, LuPO<sub>4</sub>:Ce, YAP (1980–2000); and LaCl<sub>3</sub>:Ce, LaBr<sub>3</sub>:Ce, CeBr<sub>3</sub>, SrI<sub>2</sub>:Eu and garnets since 2000. Of the roughly 10 million compounds in the American Chemical Society registry, about one million are inorganic, of which perhaps 50 000 scintillate. How many make good detectors is the real question.</p>
+<figure class="lecture-figure"><img src="20-spinthariscope.jpg" alt="Lecture slide: artist's view of a spinthariscope from 1904 with a radium source, zinc sulphide screen and magnifying lens, and an advertisement for radium and radioactive substances from a book printed in 1904" loading="lazy"><figcaption>The spinthariscope. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 352).</span></figcaption></figure>
+<h3>What makes a good scintillator</h3>
+<p>Energy resolution; a short decay time (for fast timing); transparency to its own light; the ability to discriminate between kinds of radiation; linearity (light output proportional to energy); radiation hardness; high detection efficiency (total and full-energy); homogeneity of the response over a large volume; ease of growing large crystals; temperature stability; low internal radioactivity; mechanical strength; being non-hygroscopic (or else sealed in an aluminium can); and cost.</p>
+<figure class="lecture-figure"><img src="21-inorganic-scintillators.jpg" alt="Lecture slide: 110 years of inorganic scintillators from zinc sulphide to garnet-based materials, the American Chemical Society registry numbers, and a checklist of the desired properties of a scintillator" loading="lazy"><figcaption>The development of inorganic scintillators and the properties sought. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 353).</span></figcaption></figure>
+<h3>Energy resolution: following the light</h3>
+<p>The lecture's example, NaI(Tl) and a 662 keV γ ray:</p>
+<ol class="derivation">
+<li>About 40 photons per keV: about 25 000 scintillation photons.</li>
+<li>60 % light collection: about 15 000 photons reach the photocathode.</li>
+<li>20 % quantum efficiency: about 3000 photoelectrons.</li>
+<li>Photomultiplier gain 10<sup>6</sup>: about 3 × 10<sup>9</sup> electrons at the anode.</li>
+<li>The statistical fluctuation of the 3000 photoelectrons sets the resolution: ΔE/E = ΔN/N = √N/N = 1/√N = 1/√3000 = 1.8 % (rms), and the full width at half maximum is 2.35 × 1.8 % = <strong>4.3 % FWHM</strong>.</li>
+</ol>
+<div class="calc-widget" data-sc>
+  <div class="animation-heading"><strong>Calculator: the statistical limit of energy resolution</strong><span>FWHM = 2.35/√N<sub>pe</sub></span></div>
+  <p>Follow the light from the γ ray to the photoelectrons. The weakest link, the number of photoelectrons, sets the best possible resolution.</p>
+  <div class="calc-presets" role="group" aria-label="Scintillator"><button type="button" data-sc-mat="nai" class="active">NaI(Tl)</button><button type="button" data-sc-mat="csi">CsI(Tl)</button><button type="button" data-sc-mat="labr">LaBr<sub>3</sub>:Ce</button><button type="button" data-sc-mat="bgo">BGO</button></div>
+  <svg viewBox="0 0 660 200" role="img" aria-label="Bars on a logarithmic scale showing the number of scintillation photons, photons at the photocathode and photoelectrons for the chosen gamma-ray energy." class="chart-svg" data-sc-svg></svg>
+  <div class="calc-grid">
+    <label><span>γ-ray energy (keV)</span> <input type="range" min="50" max="3000" step="1" value="662" data-sc-e><output data-sc-e-out></output></label>
+    <label><span>Light yield (photons per keV)</span> <input type="range" min="2" max="80" step="1" value="40" data-sc-y><output data-sc-y-out></output></label>
+    <label><span>Light collection (%)</span> <input type="range" min="10" max="100" step="1" value="60" data-sc-c><output data-sc-c-out></output></label>
+    <label><span>Photocathode quantum efficiency (%)</span> <input type="range" min="5" max="40" step="1" value="20" data-sc-q><output data-sc-q-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>Photoelectrons N<sub>pe</sub></span><strong data-sc-n></strong></div><div><span>ΔE/E (rms)</span><strong data-sc-rms></strong></div><div><span>FWHM</span><strong data-sc-fwhm></strong></div><div><span>FWHM in keV</span><strong data-sc-kev></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Typical light yields: NaI(Tl) about 38, CsI(Tl) about 54, LaBr<sub>3</sub>:Ce about 63 and BGO about 8 photons per keV (manufacturers' data); the presets keep the lecture's 60 % collection and 20 % quantum efficiency. This counts photoelectron statistics only. Measured resolutions are larger: NaI(Tl) gives about 6–7 % FWHM at 662 keV because of the non-proportional light yield and other effects, LaBr<sub>3</sub>:Ce about 3 %.</p>
+</div>
+<figure class="lecture-figure"><img src="22-energy-resolution.jpg" alt="Lecture slide: energy resolution example for NaI(Tl): 662 keV gamma ray, 25,000 scintillation photons, 15,000 photons at the photocathode, 3000 photoelectrons, gain 10 to the 6, resolution 1.8 percent rms and 4.3 percent FWHM" loading="lazy"><figcaption>The energy-resolution example. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 353).</span></figcaption></figure>
+<h3>The ideal scintillator, and the trade-offs</h3>
+<ul>
+<li>It converts the deposited energy into detectable light with high efficiency, and linearly over a wide range of energies.</li>
+<li>It is transparent to its own light, can be grown in large volumes, has a short decay time, a refractive index close to that of glass (for good optical coupling to the photosensor), maximum prompt fluorescence and minimum delayed fluorescence and phosphorescence.</li>
+<li>No material has all these properties. <strong>Inorganic</strong> scintillators have the best light output and linearity but are slow; their high Z and density give high γ-ray detection efficiency, so they are preferred for <strong>γ-ray spectroscopy</strong> (along with semiconductor detectors). <strong>Organic</strong> scintillators, rich in hydrogen and carbon, are preferred for <strong>β particles and fast neutrons</strong>: neutrons transfer energy efficiently in collisions with protons.</li>
+</ul>
+<figure class="lecture-figure"><img src="23-ideal-scintillator.jpg" alt="Lecture slide: properties of an ideal scintillator and the trade-offs between inorganic and organic scintillators" loading="lazy"><figcaption>Properties of an ideal scintillator. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 354).</span></figcaption></figure>
+<h3>How an organic scintillator works</h3>
+<p>The light comes from transitions in the energy-level structure of a <strong>single molecule</strong> (the π-electron structure), so it is seen whatever the physical state: crystal, liquid or plastic. After excitation, the molecules quickly relax to the lowest vibrational level of the first excited singlet state, S<sub>10</sub>, and the prompt fluorescence is the decay from S<sub>10</sub> to the vibrational levels of the ground state, I = I<sub>0</sub> e<sup>−t/τ</sup>. Some molecules cross over to the triplet state T<sub>1</sub>, which decays slowly (phosphorescence); others are thermally excited back from T<sub>1</sub> to S<sub>1</sub> and decay later (delayed fluorescence). Processes that remove excitation without light are called quenching.</p>
+<p>Because the emission ends on excited vibrational levels of the ground state, the emitted light has less energy than the absorbed light: the emission spectrum is shifted to longer wavelengths (the <strong>Stokes shift</strong>), and the scintillator is largely transparent to its own light.</p>
+<figure class="lecture-figure"><img src="24-organic-scintillators.jpg" alt="Lecture slide: energy levels of an organic molecule with pi-electron structure, singlet and triplet states, fluorescence, phosphorescence and delayed fluorescence, quenching, and the exponential light pulse" loading="lazy"><figcaption>Energy levels of an organic scintillator molecule. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 355).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="25-stokes-shift.jpg" alt="Lecture slide: absorption and emission spectra of an organic scintillator versus wavelength, separated by the Stokes shift" loading="lazy"><figcaption>The Stokes shift. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 35 (printed p. 355).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> A scintillator turns deposited energy into light; the number of photoelectrons N sets the statistical resolution, FWHM = 2.35/√N (4.3 % for the lecture's NaI(Tl) example at 662 keV). Inorganic scintillators (high Z, density, light output) suit γ rays; organic ones (H and C, fast) suit β particles and fast neutrons. Organic light comes from singlet–singlet transitions of single molecules, with a Stokes shift between absorption and emission.</div>
+</section>
+
+<!-- ============================================================ REFERENCES -->
+<section class="lesson-card topic-panel" data-topic="references" hidden>
+  <div class="source-tag">FURTHER READING · SOURCE NOTES</div>
+  <h2>References and source notes</h2>
+  <h3>Mentioned in the lectures</h3>
+  <ul>
+    <li>C. E. Rolfs &amp; W. S. Rodney (1988). <em>Cauldrons in the Cosmos: Nuclear Astrophysics.</em> University of Chicago Press. Recommended in Lecture 32 for the experimental aspects.</li>
+    <li>C. Iliadis (2015). <em>Nuclear Physics of Stars</em>, 2nd edition. Wiley-VCH. Recommended in Lecture 32.</li>
+    <li>A. Caciolli et al. (LUNA Collaboration) (2012). “Preparation and characterisation of isotopically enriched Ta<sub>2</sub>O<sub>5</sub> targets for nuclear astrophysics studies.” <em>Eur. Phys. J. A</em> 48, 144. <a href="https://doi.org/10.1140/epja/i2012-12144-0" target="_blank" rel="noopener noreferrer">DOI: 10.1140/epja/i2012-12144-0</a></li>
+    <li>SRIM, The Stopping and Range of Ions in Matter (J. F. Ziegler). <a href="http://www.srim.org/" target="_blank" rel="noopener noreferrer">srim.org</a></li>
+  </ul>
+  <h3>Additional sources used to check this page</h3>
+  <ul>
+    <li><strong>G. F. Knoll (2010)</strong>, Radiation Detection and Measurement, 4th ed., Wiley: gas-filled detectors, ionization chambers, scintillators, solid angle.</li>
+    <li><strong>E. Wilson (2001)</strong>, An Introduction to Particle Accelerators, Oxford University Press; <strong>K. S. Krane (1988)</strong>, Introductory Nuclear Physics, Wiley, ch. 15: accelerators.</li>
+    <li><strong>European Commission, Joint Research Centre</strong>: The JRC Neutron Time-of-Flight Facility (GELINA). <a href="https://joint-research-centre.ec.europa.eu/what-we-do/laboratories/jrc-neutron-time-flight-facility_en" target="_blank" rel="noopener noreferrer">joint-research-centre.ec.europa.eu</a></li>
+    <li><strong>W. Ratynski and F. Käppeler (1988)</strong>, Phys. Rev. C 37, 595: the <sup>7</sup>Li(p,n)<sup>7</sup>Be quasi-Maxwellian spectrum at kT = 25 keV.</li>
+    <li><strong>J. H. Hubbell and S. M. Seltzer</strong>, NIST Standard Reference Database 126: X-ray mass attenuation coefficients. <a href="https://physics.nist.gov/PhysRefData/XrayMassCoef/" target="_blank" rel="noopener noreferrer">physics.nist.gov</a></li>
+    <li><strong>ENSDF / NNDC</strong> (Brookhaven National Laboratory): decay schemes of <sup>137</sup>Cs, <sup>60</sup>Co, <sup>22</sup>Na and calibration sources. <a href="https://www.nndc.bnl.gov/" target="_blank" rel="noopener noreferrer">nndc.bnl.gov</a></li>
+    <li><strong>W. Mannhart</strong>, evaluation of the <sup>252</sup>Cf fission-neutron spectrum (IAEA-TECDOC-410, 1987; ASTM STP 1001, 1989).</li>
+  </ul>
+  <h3>All source notes on this page</h3>
+  <ol class="source-note-index" data-source-note-index></ol>
+  <h3>Original course figures</h3>
+  <ul>
+    <li>Lecture 31 (printed pp. 313, 318, 320): experimental aspects; calibration resonances; neutron beams from a linac and a Van de Graaff.</li>
+    <li>Lecture 32 (printed pp. 323, 325, 326): LUNA target thickness; beam-energy accuracy; targets and backings.</li>
+    <li>Lecture 33 (printed pp. 330, 333, 335): the γ-ray yield example; backings; target preparation.</li>
+    <li>Lecture 34 (printed pp. 338, 341, 344): contaminants; radioactive sources; stopping power.</li>
+    <li>Lecture 35 (printed pp. 346–355): detector types; gas-detector regions; detection efficiency; ionization chambers; spinthariscope; inorganic scintillators; energy resolution; ideal scintillator; organic scintillators; Stokes shift.</li>
+  </ul>
+</section>
+<p class="note">Course source: Prof. Anil Kumar Gourishetty, <em>Nuclear Astrophysics</em>, NPTEL, Module 07, Lectures 31–35. See the <a href="https://nptel.ac.in/courses/115107130" target="_blank" rel="noopener noreferrer">official NPTEL course page</a>.</p>
+</div>
+</main>
+<footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>WEEK 07 · EXPERIMENTAL NUCLEAR ASTROPHYSICS</span></footer>
+<script src="week7.js"></script>
+</body>
+</html>
