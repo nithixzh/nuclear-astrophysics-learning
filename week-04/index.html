@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Week 04 | Non-Resonant and Resonant Charged-Particle Reactions</title><link rel="stylesheet" href="../styles.css">
+<!-- Site icons and link previews (Task 29) -->
+<meta name="description" content="Week 4 of the NPTEL Nuclear Astrophysics course companion: Charged-particle reactions: the Gamow peak and resonances. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta name="theme-color" content="#080d18">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://nithixzh.github.io/nuclear-astrophysics-learning/week-04/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nuclear Astrophysics · NPTEL course companion">
+<meta property="og:title" content="Week 04 | Non-Resonant and Resonant Charged-Particle Reactions"><meta property="og:url" content="https://nithixzh.github.io/nuclear-astrophysics-learning/week-04/">
+<meta property="og:description" content="Week 4 of the NPTEL Nuclear Astrophysics course companion: Charged-particle reactions: the Gamow peak and resonances. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta property="og:image" content="https://nithixzh.github.io/nuclear-astrophysics-learning/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nuclear Astrophysics: an interactive companion to the NPTEL course, with lessons, assignments, a formula handbook, a glossary and a final assessment.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="week2-page week4-page"><a class="skip-link" href="#topic-content">Skip to the lesson</a>
+<header class="site-header"><a class="brand" href="../"><span class="brand-mark">✦</span> NUCLEAR ASTROPHYSICS</a><span class="header-note">WEEK 04 · NPTEL COURSE COMPANION</span><nav class="site-tools" aria-label="Search and glossary"><a class="st-link st-search" href="../search/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="st-label">Search</span></a><a class="st-link st-glossary" href="../glossary/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="st-label">Glossary</span></a></nav></header>
+
+<main class="lesson-wrap lesson-layout"><h1 class="sr-only">Week 04: Charged-particle reactions: the Gamow peak and resonances</h1><nav class="topic-nav" aria-label="Week 4 topics">
+<div class="topic-nav-heading">WEEK 04 CONTENT</div>
+<button class="topic-button active" data-topic-target="overview">Module overview</button>
+<button class="topic-button" data-topic-target="types">Non-resonant and resonant reactions</button>
+<button class="topic-button" data-topic-target="barrier">The Coulomb barrier puzzle</button>
+<button class="topic-button" data-topic-target="tunnel">Tunnelling and the Gamow factor</button>
+<button class="topic-button" data-topic-target="sfactor">The astrophysical S-factor</button>
+<button class="topic-button" data-topic-target="gamow">The Gamow peak</button>
+<button class="topic-button" data-topic-target="peakprops">Centroid, width and height of the peak</button>
+<button class="topic-button" data-topic-target="burning">Coulomb barrier and burning stages</button>
+<button class="topic-button" data-topic-target="tdep">Temperature dependence of the rate</button>
+<button class="topic-button" data-topic-target="screening">Electron screening</button>
+<button class="topic-button" data-topic-target="bw">Resonant reactions and Breit–Wigner</button>
+<button class="topic-button" data-topic-target="resrate">Narrow resonances and their rate</button>
+<button class="topic-button" data-topic-target="saha">Long-lived states and the Saha equation</button>
+<button class="topic-button" data-topic-target="references">References and source notes</button>
+<p class="topic-nav-hint">Choose a topic. Its lesson opens here.</p>
+</nav><div class="topic-content" id="topic-content">
+
+<!-- ============================================================ OVERVIEW -->
+<section class="outcomes topic-panel" data-topic="overview">
+<div class="eyebrow">WEEK 04 · MODULE 04</div>
+<h2 class="module-title">Charged-particle reactions: <span>the Gamow peak and resonances.</span></h2>
+<p>The professor calls this “the actual nuclear astrophysics part” of the course. Two positively charged nuclei repel each other, yet stars fuse them at temperatures far too low to overcome that repulsion classically. This week explains how quantum tunnelling makes it possible, where in energy the reactions really happen (the Gamow peak), why the reaction rate is so sensitive to temperature, and how resonances change the picture.</p>
+<p class="source-tag">SOURCE: PROF. ANIL KUMAR GOURISHETTY · NPTEL COURSE · MODULE 04, LECTURES 16–20 · TRANSCRIPT PRINTED PP. 144–203</p>
+<h2>By the end of this module you should be able to</h2>
+<ul>
+<li>Distinguish non-resonant reactions (σ varies smoothly with energy) from resonant reactions (σ changes suddenly near particular energies).</li>
+<li>Calculate the Coulomb barrier of a reaction and explain why classical physics cannot account for fusion in stars.</li>
+<li>Use the Gamow factor e<sup>−2πη</sup> to estimate the tunnelling probability, and explain why the astrophysical S-factor is used for extrapolation.</li>
+<li>Explain how the Gamow peak arises, and calculate its centroid E<sub>0</sub>, width Δ and height I<sub>max</sub>.</li>
+<li>Relate the Coulomb barrier to the sequence of burning stages in a star.</li>
+<li>Write the analytical reaction rate for non-resonant reactions and its power-law temperature dependence ⟨σv⟩ ∝ T<sup>(τ−2)/3</sup>.</li>
+<li>Estimate the electron-screening enhancement and explain why it is usually negligible.</li>
+<li>Describe a resonant reaction as a two-step process, use the Breit–Wigner formula and the resonance strength ωγ, and explain why low-energy resonances dominate.</li>
+<li>Use the Saha equation for the number of nuclei in a long-lived state, as in the triple-alpha reaction.</li>
+</ul>
+<h2>How to use this page</h2>
+<p>As before, the professor's original wording is <span class="src-flag" data-flag-ref="example">circled like this</span> wherever the transcript or a slide needs correcting or qualifying, with a numbered source note beside it. Material added to help explanation is labelled <span class="supp-tag">SUPPLEMENTARY</span>. The professor asks you to do several derivations and calculations yourself; worked answers are behind <em>Show answer</em> buttons. Most lessons have an animation or an interactive graph: use the <em>Play</em> buttons and sliders.</p>
+<aside class="source-note correction" id="note-example"><span class="source-note-badge">Example</span><div><strong>Correction</strong><p>A note shows what the lecture says, the checked value or formula, and how it was checked. All notes are collected under <em>References and source notes</em>.</p></div></aside>
+</section>
+
+<!-- ============================================================ 1. TYPES -->
+<section class="lesson-card topic-panel" data-topic="types" hidden>
+<div class="source-tag">LECTURE 16 · NON-RESONANT AND RESONANT REACTIONS · PRINTED PP. 144–148</div>
+<h2>1. Why an analytical reaction rate, and two kinds of reactions</h2>
+<p>As a star evolves, gravitational contraction heats it until the thermal energy is enough for nuclear reactions. The energy those reactions release stabilises the star until a particular fuel is used up; then the temperature changes again. Stellar models therefore need the reaction rate</p>
+<div class="equation">⟨σv⟩ = (8/πμ)<sup>1/2</sup> (kT)<sup>−3/2</sup> ∫₀<sup>∞</sup> E σ(E) e<sup>−E/kT</sup> dE</div>
+<p>at many temperatures and for a very large number of reactions. The integral can always be done numerically, but only if σ(E) is known explicitly. At stellar energies it usually is not: those energies are too low for direct measurement in most laboratories, so σ is measured at higher energies and <strong>extrapolated</strong> downwards. If the energy dependence of σ is simple, the rate can be written <strong>analytically</strong> as a function of temperature, and the extrapolation is more reliable. Two cases are distinguished:</p>
+<div class="table-scroll"><table class="data-table">
+<caption>The two types of nuclear reaction treated in this module</caption>
+<thead><tr><th scope="col">Type</th><th scope="col">How σ depends on energy</th><th scope="col">Mechanism</th></tr></thead>
+<tbody>
+<tr><th scope="row">Non-resonant</th><td>Smoothly</td><td>One step, e.g. direct radiative capture; can happen at any projectile energy (Lessons 2–9)</td></tr>
+<tr><th scope="row">Resonant</th><td>Suddenly and strongly, in the vicinity of particular energies</td><td>Two steps, through an excited state of the compound nucleus (Lessons 10–12)</td></tr>
+</tbody></table></div>
+<div class="science-animation" data-xs-types>
+  <div class="animation-heading"><strong>Compare: smooth and resonant cross-sections</strong><span>SCHEMATIC · LOG SCALE</span></div>
+  <p>Switch between the two types. Both curves fall steeply at low energy because of the Coulomb barrier (Lesson 3); the resonant one also has sharp peaks.</p>
+  <div class="calc-presets" role="group" aria-label="Reaction type"><button type="button" data-xs-mode="non" class="active">Non-resonant</button><button type="button" data-xs-mode="res">Resonant</button><button type="button" data-xs-mode="both">Both</button></div>
+  <svg viewBox="0 0 660 280" role="img" aria-labelledby="xs-title" class="chart-svg" data-xs-svg><title id="xs-title">Schematic cross-section versus energy on a logarithmic scale: a smooth curve for a non-resonant reaction and a curve with sharp peaks for a resonant reaction.</title></svg>
+  <div class="animation-readout" data-xs-readout></div>
+</div>
+<figure class="lecture-figure"><img src="01-determination-of-reaction-rates.jpg" alt="Lecture slide: determination of reaction rates, the need for an analytical expression, non-resonant and resonant cases" loading="lazy"><figcaption>Determination of reaction rates and the two cases. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 16 (printed p. 145).</span></figcaption></figure>
+<h3>The questions this module answers</h3>
+<ul>
+<li>Is there a way to avoid the strong energy dependence of σ? (Lesson 4)</li>
+<li>Over which energy range do most reactions take place, and what is the most effective energy? (Lessons 5–6)</li>
+<li>How does the reaction rate depend on temperature: if T changes by 1 %, how much does the rate change? (Lesson 8)</li>
+</ul>
+<div class="recap"><strong>Recap.</strong> Reaction rates are needed at many temperatures for many reactions, so an analytical form is valuable. Non-resonant reactions have a smooth σ(E) and occur in one step; resonant reactions have sharp peaks in σ(E) and occur in two steps.</div>
+</section>
+
+<!-- ============================================================ 2. COULOMB BARRIER -->
+<section class="lesson-card topic-panel" data-topic="barrier" hidden>
+<div class="source-tag">LECTURES 16–17 · THE COULOMB BARRIER AND THE CLASSICAL PUZZLE · PRINTED PP. 148–154</div>
+<h2>2. The Coulomb barrier and the classical puzzle</h2>
+<p>For fusion, two nuclei must first overcome their electric repulsion. The potential between a projectile of charge Z<sub>1</sub>e and a target of charge Z<sub>2</sub>e is the Coulomb potential outside the nuclear radius R<sub>n</sub>, joined to the attractive nuclear (strong-force) well inside:</p>
+<div class="equation">V<sub>c</sub>(r) = Z<sub>1</sub>Z<sub>2</sub>e²/r, &nbsp;&nbsp; e² = 1.44 × 10<sup>−10</sup> keV cm (= 1.44 MeV fm)</div>
+<p>In the lecture the value is read out as <span class="src-flag" data-flag-ref="b1">“10 to the power of −10 keV centimetre”</span>. The height of the barrier is V<sub>c</sub>(R<sub>n</sub>). A projectile with energy E &lt; V<sub>c</sub> is turned back, classically, at the <strong>classical turning point</strong> R<sub>c</sub> = Z<sub>1</sub>Z<sub>2</sub>e²/E, outside the nucleus.</p>
+<aside class="source-note correction" id="note-b1"><span class="source-note-badge">1</span><div><strong>Correction</strong><p>e² = 1.44 × 10<sup>−10</sup> keV cm (1.44 MeV fm), as written on the slide. The spoken value drops the factor 1.44, which would make every Coulomb barrier 31 % too small.</p><p class="source-note-ref">Source: Lecture 16 slide (printed p. 148); CODATA: e²/(4πε<sub>0</sub>) = ħcα = 1.43996 MeV fm.</p></div></aside>
+<div class="science-animation" data-barrier>
+  <div class="animation-heading"><strong>Animation: a projectile meets the Coulomb barrier (classical picture)</strong><span>V(r) = Z<sub>1</sub>Z<sub>2</sub>e²/r · R<sub>n</sub> = 1.3 fm (A<sub>1</sub><sup>1/3</sup> + A<sub>2</sub><sup>1/3</sup>)</span></div>
+  <p>Choose a reaction and the projectile energy, then press <em>Play</em>. Classically, the projectile reaches the nucleus only if E ≥ V<sub>c</sub>; otherwise it bounces back at R<sub>c</sub>.</p>
+  <div class="calc-presets" role="group" aria-label="Reaction"><button type="button" data-bar-rx="pp" class="active">p + p</button><button type="button" data-bar-rx="p14N">p + <sup>14</sup>N</button><button type="button" data-bar-rx="a12C">α + <sup>12</sup>C</button><button type="button" data-bar-rx="O16"><sup>16</sup>O + <sup>16</sup>O</button></div>
+  <svg viewBox="0 0 660 300" role="img" aria-labelledby="bar-title" class="chart-svg" data-bar-svg><title id="bar-title">Potential energy versus distance: a nuclear well inside the nuclear radius and a Coulomb barrier outside, with the projectile energy line and the classical turning point.</title></svg>
+  <div class="animation-controls"><button type="button" data-bar-play>Play</button><label><span>E / V<sub>c</sub></span> <input type="range" min="0.05" max="1.3" step="0.01" value="0.3" data-bar-e><output data-bar-e-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Barrier height V<sub>c</sub></span><strong data-bar-vc></strong></div><div><span>Projectile energy E</span><strong data-bar-en></strong></div><div><span>Turning point R<sub>c</sub></span><strong data-bar-rc></strong></div><div><span>Temperature with kT = V<sub>c</sub></span><strong data-bar-t></strong></div></div>
+  <div class="animation-readout" data-bar-readout></div>
+</div>
+<h3>The puzzle of p + p</h3>
+<p>For p + p, the most important reaction in the universe, V<sub>c</sub> ≈ 550 keV. Setting kT = 550 keV gives T ≈ 6.4 × 10<sup>9</sup> K (T<sub>9</sub> = 6.4). The lecture's argument:</p>
+<ol class="derivation">
+<li>If fusion needed this temperature, nothing would happen while a star contracted and heated up.</li>
+<li>When T<sub>9</sub> = 6.4 was finally reached, all the protons would react at once and the star would explode catastrophically.</li>
+<li>Stars do not do this. So protons must fuse at much lower temperatures: the Sun's core is at about 0.015 GK.</li>
+</ol>
+<p>The lecture describes the required temperature as <span class="src-flag" data-flag-ref="b2">“10 to the power of 9 Kelvins”</span> and then compares it with 0.01 GK as “100 times less”.</p>
+<aside class="source-note clarification" id="note-b2"><span class="source-note-badge">2</span><div><strong>Clarification</strong><p>“10<sup>9</sup> K” is meant as an order of magnitude. The slide gives the precise value: kT = 550 keV corresponds to T = 6.4 × 10<sup>9</sup> K. Compared with T = 0.01 GK, this is a factor of about 640, not 100. The conclusion is unchanged.</p><p class="source-note-ref">Source: Lecture 16 slide (printed p. 148); T = 550 keV/(8.617 × 10<sup>−8</sup> keV K<sup>−1</sup>).</p></div></aside>
+<h3>Can the Maxwell–Boltzmann tail help?</h3>
+<p>One might argue that, even at lower temperature, a few protons in the high-energy tail of the Maxwell–Boltzmann distribution have 550 keV. At T<sub>9</sub> = 0.01, kT = 0.86 keV. The ratio of the distribution at 550 keV to its value at 0.86 keV is about <strong>10<sup>−275</sup></strong>, far too small to account for the energy production of stars. The way out, suggested by Gamow from α decay, is quantum-mechanical tunnelling (Lesson 3).</p>
+<figure class="lecture-figure"><img src="02-coulomb-barrier.jpg" alt="Lecture slide: Coulomb barrier, potential diagram, e squared value and the p plus p barrier of 550 keV" loading="lazy"><figcaption>The Coulomb barrier and the p + p example. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 16 (printed p. 148).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="03-maxwell-boltzmann-tail-and-tunnelling.jpg" alt="Lecture slide: ratio of protons at 550 keV and at kT, ten to the minus 275, and tunnelling probabilities" loading="lazy"><figcaption>The Maxwell–Boltzmann tail is inadequate; tunnelling is sufficient. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 16 (printed p. 150).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>The professor asks: do the 10<sup>−275</sup> calculation yourself. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> The slide uses the Maxwell–Boltzmann velocity distribution P(v) = 4πv²(m/2πkT)<sup>3/2</sup> exp(−mv²/2kT). Since v² ∝ E, the ratio of P at two energies is</p>
+  <ol class="derivation">
+    <li>P(550)/P(0.86) = (550/0.86) × exp[−(550 − 0.86)/0.86].</li>
+    <li>550/0.86 = 640, i.e. 10<sup>2.8</sup>.</li>
+    <li>(550 − 0.86)/0.86 = 638.5, and e<sup>−638.5</sup> = 10<sup>−638.5 × 0.4343</sup> = 10<sup>−277.3</sup>.</li>
+    <li>Product: 10<sup>2.8</sup> × 10<sup>−277.3</sup> ≈ <strong>10<sup>−274.5</sup> ≈ 10<sup>−275</sup></strong>.</li>
+  </ol>
+  <p>Almost all of this comes from the exponential: the tail falls by a factor e for every kT of extra energy, and 550 keV is 640 kT.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> V<sub>c</sub> = Z<sub>1</sub>Z<sub>2</sub>e²/R<sub>n</sub>, with e² = 1.44 × 10<sup>−10</sup> keV cm. For p + p, V<sub>c</sub> ≈ 550 keV, corresponding to 6.4 GK. Stars fuse protons at around 0.01 GK, where the classical high-energy tail gives only ~10<sup>−275</sup>: classical physics cannot explain stellar fusion.</div>
+</section>
+
+<!-- ============================================================ 3. TUNNELLING -->
+<section class="lesson-card topic-panel" data-topic="tunnel" hidden>
+<div class="source-tag">LECTURES 16–17 · QUANTUM TUNNELLING AND THE GAMOW FACTOR · PRINTED PP. 151–156</div>
+<h2>3. Quantum tunnelling and the Gamow factor</h2>
+<p>Quantum mechanically, a particle with E &lt; V<sub>c</sub> has a finite probability of appearing on the other side of the barrier. The tunnelling probability is the ratio of the probability densities at the nuclear radius and at the classical turning point. Solving the Schrödinger equation for the Coulomb potential gives</p>
+<div class="equation">P = |ψ(R<sub>n</sub>)|²/|ψ(R<sub>c</sub>)|² ≈ exp{ −2KR<sub>c</sub> [ arctan((R<sub>c</sub>/R<sub>n</sub> − 1)<sup>1/2</sup>)/(R<sub>c</sub>/R<sub>n</sub> − 1)<sup>1/2</sup> − R<sub>n</sub>/R<sub>c</sub> ] }, &nbsp; K = [2μ(V<sub>c</sub> − E)/ħ²]<sup>1/2</sup></div>
+<p>For p + p this gives 10<sup>−10</sup> at 1 keV, 10<sup>−7</sup> at 2 keV, 10<sup>−4</sup> at 5 keV, 0.35 at 100 keV and 1 at the barrier, 550 keV. Even 10<sup>−10</sup> is enormous compared with 10<sup>−275</sup>, and is adequate to account for energy production in stars.</p>
+<h3>The Gamow factor</h3>
+<p>At low energies, E ≪ V<sub>c</sub> (so R<sub>c</sub> ≫ R<sub>n</sub>), the expression simplifies to the <strong>Gamow factor</strong>:</p>
+<div class="equation">P ≈ exp[ −(2π/ħ)(μ/2E)<sup>1/2</sup> Z<sub>1</sub>Z<sub>2</sub>e² ] = e<sup>−2πη</sup>, &nbsp;&nbsp; 2πη = 31.29 Z<sub>1</sub>Z<sub>2</sub> (μ/E)<sup>1/2</sup> &nbsp;(E in keV, μ in u)</div>
+<p>η is the <strong>Sommerfeld parameter</strong>. The Gamow factor describes the exponential effect of tunnelling at low energies: it falls extremely steeply as E decreases and as the charges Z<sub>1</sub>Z<sub>2</sub> increase.</p>
+<div class="science-animation" data-tunnel>
+  <div class="animation-heading"><strong>Animation: a wave tunnelling through the barrier</strong><span>SCHEMATIC · NOT TO SCALE</span></div>
+  <p>The wave comes in from the right. Inside the barrier it does not oscillate but decays; what is left at the nuclear surface is the tunnelling amplitude. Lower the energy and watch the barrier get thicker and the transmitted wave shrink.</p>
+  <div class="calc-presets" role="group" aria-label="Reaction"><button type="button" data-tn-rx="pp" class="active">p + p</button><button type="button" data-tn-rx="p14N">p + <sup>14</sup>N</button><button type="button" data-tn-rx="a12C">α + <sup>12</sup>C</button><button type="button" data-tn-rx="O16"><sup>16</sup>O + <sup>16</sup>O</button></div>
+  <svg viewBox="0 0 660 200" role="img" aria-labelledby="tnw-title" class="chart-svg" data-tn-wave><title id="tnw-title">Schematic wave: oscillating outside the barrier, decaying exponentially through it, and a much smaller oscillation inside the nucleus.</title></svg>
+  <div class="animation-controls"><button type="button" data-tn-play>Pause</button><label><span>Energy E</span> <input type="range" min="-0.256" max="2.823" step="0.001" value="0" data-tn-e><output data-tn-e-out></output></label></div>
+  <svg viewBox="0 0 660 280" role="img" aria-labelledby="tn-title" class="chart-svg" data-tn-svg><title id="tn-title">Gamow factor e to the minus 2 pi eta versus energy on logarithmic axes, rising steeply with energy.</title></svg>
+  <div class="calc-results" aria-live="polite"><div><span>2πη</span><strong data-tn-eta></strong></div><div><span>Gamow factor e<sup>−2πη</sup></span><strong data-tn-p></strong></div><div><span>E / V<sub>c</sub></span><strong data-tn-ev></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The energy axis runs from V<sub>c</sub>/1000 to just above the barrier of the chosen reaction, and the vertical axis extends as far down as needed. The curve uses the low-energy formula e<sup>−2πη</sup>, which is accurate for E ≪ V<sub>c</sub>. Near the barrier it underestimates the exact tunnelling probability (it gives 0.11 for p + p at 100 keV, where the full formula gives 0.35), and above the barrier it no longer applies. In the animation the wave inside the nucleus is drawn on a compressed (logarithmic) scale, otherwise it would be invisible.</p>
+</div>
+<figure class="lecture-figure"><img src="04-gamow-factor.jpg" alt="Lecture slide: tunnelling probability from the Schrödinger equation, the low-energy Gamow factor and the Sommerfeld parameter" loading="lazy"><figcaption>Tunnelling probability and the Gamow factor. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 17 (printed p. 155).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Where does the number 31.29 come from? Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> Write 2πη = (2π/ħ)(μ/2E)<sup>1/2</sup>Z<sub>1</sub>Z<sub>2</sub>e² in terms of quantities with convenient units:</p>
+  <ol class="derivation">
+    <li>2πη = 2π Z<sub>1</sub>Z<sub>2</sub> (e²/ħc) (μc²/2E)<sup>1/2</sup>, and e²/ħc = α = 1/137.036.</li>
+    <li>With μ in u and E in keV: μc² = 931,494 μ keV, so (μc²/2E)<sup>1/2</sup> = (465,747)<sup>1/2</sup>(μ/E)<sup>1/2</sup> = 682.5 (μ/E)<sup>1/2</sup>.</li>
+    <li>2πη = 2π × 682.5/137.036 × Z<sub>1</sub>Z<sub>2</sub>(μ/E)<sup>1/2</sup> = <strong>31.29</strong> Z<sub>1</sub>Z<sub>2</sub>(μ/E)<sup>1/2</sup>.</li>
+    <li>Check with p + p at 1 keV (μ = 0.504 u): 2πη = 31.29 × 0.710 = 22.2, and e<sup>−22.2</sup> ≈ 2 × 10<sup>−10</sup>, the lecture's 10<sup>−10</sup>.</li>
+  </ol>
+</details>
+<div class="recap"><strong>Recap.</strong> Tunnelling lets charged particles react below the barrier. At low energy the probability is the Gamow factor e<sup>−2πη</sup>, with 2πη = 31.29 Z<sub>1</sub>Z<sub>2</sub>(μ/E)<sup>1/2</sup>; it is about 10<sup>−10</sup> for p + p at 1 keV, adequate for stellar energy production.</div>
+</section>
+
+<!-- ============================================================ 4. S-FACTOR -->
+<section class="lesson-card topic-panel" data-topic="sfactor" hidden>
+<div class="source-tag">LECTURE 17 · THE ASTROPHYSICAL S-FACTOR · PRINTED PP. 145, 156–159</div>
+<h2>4. The astrophysical S-factor</h2>
+<p>Lecture 16 introduces the parameter as the <span class="src-flag" data-flag-ref="s1">“Astrophysical S-factor that is a spectroscopic factor, S stands for spectroscopic factor”</span>.</p>
+<aside class="source-note correction" id="note-s1"><span class="source-note-badge">3</span><div><strong>Correction</strong><p>The astrophysical S-factor is not a spectroscopic factor. It is simply the part of the cross-section left after the two known, strongly energy-dependent factors (1/E and the Gamow factor) are taken out, as defined below and on the slides. A <em>spectroscopic factor</em> is a different quantity in nuclear structure physics (the overlap of a nuclear state with a single-particle configuration).</p><p class="source-note-ref">Source: Lecture 17 slides (printed pp. 156–158); C. E. Rolfs &amp; W. S. Rodney, Cauldrons in the Cosmos (1988), ch. 4; C. Iliadis, Nuclear Physics of Stars (2015), ch. 3.</p></div></aside>
+<p>For charged-particle non-resonant reactions the cross-section is written as a product of three terms:</p>
+<div class="equation">σ(E) = (1/E) · e<sup>−2πη</sup> · S(E)</div>
+<ol class="derivation">
+<li><strong>1/E</strong> comes from πƛ², the quantum-mechanical area (ƛ² ∝ 1/E): the cross-section falls as energy increases.</li>
+<li><strong>e<sup>−2πη</sup></strong>, the Gamow factor, accounts for tunnelling: the cross-section falls steeply as energy decreases below the barrier.</li>
+<li><strong>S(E)</strong>, the astrophysical S-factor, contains all the nuclear effects. For non-resonant reactions it varies only slowly with energy. Its unit is keV b (or MeV b).</li>
+</ol>
+<p>Equivalently S(E) = E σ(E) e<sup>2πη</sup>. Because the strong energy dependence has been removed, S(E) is far easier to extrapolate to stellar energies than σ(E) itself. The lecture's example is <sup>16</sup>O(p,γ)<sup>17</sup>F, whose Coulomb barrier is about 2.2 MeV: σ falls from about 10<sup>−6</sup> b to 10<sup>−11</sup> b over the measured range, while S stays almost constant even on a linear scale.</p>
+<div class="science-animation" data-sfac>
+  <div class="animation-heading"><strong>Explore: extrapolating σ versus extrapolating S</strong><span>ILLUSTRATIVE VALUES · Z<sub>1</sub>Z<sub>2</sub> = 8, μ = 0.948 u (p + <sup>16</sup>O)</span></div>
+  <p>The dots are “measurements” between 0.6 and 2.4 MeV. Move the slider to extrapolate to lower energies. On the S-factor plot the extrapolation is a gentle straight line; on the cross-section plot the same information spans many orders of magnitude.</p>
+  <svg viewBox="0 0 660 250" role="img" aria-labelledby="sf1-title" class="chart-svg" data-sf-sigma><title id="sf1-title">Cross-section versus energy on a logarithmic scale, falling by many orders of magnitude towards low energy.</title></svg>
+  <svg viewBox="0 0 660 230" role="img" aria-labelledby="sf2-title" class="chart-svg" data-sf-s><title id="sf2-title">S-factor versus energy on a linear scale, nearly constant.</title></svg>
+  <div class="calc-grid"><label><span>Extrapolate down to E (MeV)</span> <input type="range" min="0.05" max="0.6" step="0.01" value="0.2" data-sf-e><output data-sf-e-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>σ(E), extrapolated</span><strong data-sf-sig></strong></div><div><span>S(E), extrapolated</span><strong data-sf-sv></strong></div><div><span>Change from 2.4 MeV down to E</span><strong data-sf-ratio></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> The model uses S(E) = 9 keV b × (1 − 0.05 E/MeV) and the low-energy Gamow factor; the numbers are illustrative, not evaluated data for <sup>16</sup>O(p,γ)<sup>17</sup>F.</p>
+</div>
+<figure class="lecture-figure"><img src="05-astrophysical-s-factor.jpg" alt="Lecture slide: cross-section of 16O(p,gamma) on a log scale and its S-factor on a linear scale" loading="lazy"><figcaption>Cross-section (log scale) and S-factor (linear scale) for <sup>16</sup>O(p,γ)<sup>17</sup>F. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 17 (printed p. 157); figure from C. Iliadis, Wiley-VCH.</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> σ(E) = S(E) e<sup>−2πη</sup>/E. The S-factor holds the nuclear physics and varies slowly for non-resonant reactions, so measured S-factors, not cross-sections, are extrapolated to stellar energies.</div>
+</section>
+
+<!-- ============================================================ 5. GAMOW PEAK -->
+<section class="lesson-card topic-panel" data-topic="gamow" hidden>
+<div class="source-tag">LECTURE 17 · THE GAMOW PEAK · PRINTED PP. 159–163</div>
+<h2>5. The Gamow peak</h2>
+<p>Substituting σ(E) = S(E)e<sup>−2πη</sup>/E into the reaction rate, the factor E cancels:</p>
+<div class="equation">⟨σv⟩ = (8/πμ)<sup>1/2</sup> (kT)<sup>−3/2</sup> ∫₀<sup>∞</sup> S(E) e<sup>−2πη</sup> e<sup>−E/kT</sup> dE</div>
+<p>The integrand contains two exponentials pulling in opposite directions:</p>
+<ul>
+<li>e<sup>−E/kT</sup>, from the Maxwell–Boltzmann distribution, approaches zero at <strong>high</strong> energies;</li>
+<li>e<sup>−2πη</sup>, from tunnelling, approaches zero at <strong>low</strong> energies.</li>
+</ul>
+<p>Their product is significant only in a fairly narrow window, where it forms a peak: the <strong>Gamow peak</strong>, with centroid E<sub>0</sub>. This is the energy range over which most nuclear reactions in the star take place. On a linear scale the peak is narrow and close to (but not exactly) a Gaussian.</p>
+<div class="science-animation" data-gamow>
+  <div class="animation-heading"><strong>Animation: building the Gamow peak</strong><span>e<sup>−E/kT</sup> × e<sup>−2πη</sup></span></div>
+  <p>Choose a reaction and temperature, then press <em>Build</em>. The falling Maxwell–Boltzmann factor (gold) and the rising tunnelling factor (cyan) are each scaled to fit; their product (pink, peak scaled to 1) is drawn point by point.</p>
+  <div class="calc-presets" role="group" aria-label="Reaction"><button type="button" data-gp-rx="pp" class="active">p + p</button><button type="button" data-gp-rx="p14N">p + <sup>14</sup>N</button><button type="button" data-gp-rx="a12C">α + <sup>12</sup>C</button><button type="button" data-gp-rx="O16"><sup>16</sup>O + <sup>16</sup>O</button></div>
+  <div class="lc-key"><span><i class="key-line ni"></i>Maxwell–Boltzmann e<sup>−E/kT</sup></span><span><i class="key-line co"></i>tunnelling e<sup>−2πη</sup></span><span><i class="key-line sum"></i>product: the Gamow peak</span></div>
+  <svg viewBox="0 0 660 300" role="img" aria-labelledby="gp-title" class="chart-svg" data-gp-svg><title id="gp-title">The falling Maxwell-Boltzmann factor, the rising tunnelling factor, and their product, a peak at E0 well above kT.</title></svg>
+  <div class="animation-controls"><button type="button" data-gp-play>Build</button><label><span>Temperature T<sub>6</sub> (10<sup>6</sup> K)</span> <input type="range" min="0.7" max="3.5" step="0.005" value="1.176" data-gp-logt><output data-gp-t-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>kT</span><strong data-gp-kt></strong></div><div><span>Gamow peak E<sub>0</sub></span><strong data-gp-e0></strong></div><div><span>Width Δ</span><strong data-gp-d></strong></div><div><span>E<sub>0</sub> / kT</span><strong data-gp-ratio></strong></div></div>
+  <div class="animation-readout" data-gp-readout></div>
+</div>
+<p>The lecture's example is <sup>12</sup>C(α,γ)<sup>16</sup>O at T = 0.2 GK: the maximum of the Maxwell–Boltzmann distribution is at kT = 17 keV, but the Gamow peak lies at E<sub>0</sub> ≈ 0.32 MeV. So for charged-particle non-resonant reactions <strong>E<sub>0</sub> is always greater than kT</strong>: most reactions happen in the high-energy tail of the Maxwell–Boltzmann distribution, not at its maximum. This is also the window in which experiments should measure.</p>
+<figure class="lecture-figure"><img src="06-gamow-peak.jpg" alt="Lecture slide: the Gamow peak from the product of the Maxwell-Boltzmann and tunnelling factors, for 12C(alpha,gamma)16O" loading="lazy"><figcaption>The Gamow peak for <sup>12</sup>C(α,γ)<sup>16</sup>O: (a) logarithmic scale, (b) linear scale, exact (solid) and Gaussian approximation (dotted). <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 17 (printed p. 161); figure from C. Iliadis, Wiley-VCH.</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> The product e<sup>−E/kT</sup>e<sup>−2πη</sup> forms the Gamow peak. Its centroid E<sub>0</sub>, above kT, is the most effective energy for reactions; most reactions occur within a narrow window around it.</div>
+</section>
+
+<!-- ============================================================ 6. PEAK PROPERTIES -->
+<section class="lesson-card topic-panel" data-topic="peakprops" hidden>
+<div class="source-tag">LECTURES 17–18 · CENTROID, WIDTH AND HEIGHT OF THE GAMOW PEAK · PRINTED PP. 163–173</div>
+<h2>6. Centroid, width and height of the Gamow peak</h2>
+<h3>Centroid E<sub>0</sub></h3>
+<p>Taking the first derivative of the integrand and setting it to zero gives the most effective energy:</p>
+<div class="equation">E<sub>0</sub> = [ (π/ħ) Z<sub>1</sub>Z<sub>2</sub>e² (μ/2)<sup>1/2</sup> kT ]<sup>2/3</sup> = 1.22 (Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>6</sub>²)<sup>1/3</sup> keV</div>
+<div class="table-scroll"><table class="data-table">
+<caption>Gamow peak centroid at T = 15 × 10<sup>6</sup> K (lecture slide)</caption>
+<thead><tr><th scope="col">Reaction</th><th scope="col">E<sub>0</sub> (keV)</th></tr></thead>
+<tbody><tr><th scope="row">p + p</th><td>5.9</td></tr><tr><th scope="row">p + <sup>14</sup>N</th><td>26.5</td></tr><tr><th scope="row">α + <sup>12</sup>C</th><td>56.0</td></tr><tr><th scope="row"><sup>16</sup>O + <sup>16</sup>O</th><td>237.0</td></tr></tbody></table></div>
+<p>E<sub>0</sub> increases with the charges of target and projectile. Except at very high temperatures (around 10 GK), E<sub>0</sub> is below the Coulomb barrier: the reactions proceed by tunnelling.</p>
+<h3>Width Δ and the Gaussian approximation</h3>
+<p>Near its maximum, the integrand is approximated by a Gaussian with the same centroid and curvature:</p>
+<div class="equation">exp(−2πη − E/kT) ≈ exp(−3E<sub>0</sub>/kT) · exp[ −((E − E<sub>0</sub>)/(Δ/2))² ] = I<sub>max</sub> exp[ −((E − E<sub>0</sub>)/(Δ/2))² ]</div>
+<p>Matching the second derivatives gives the width (the full width at 1/e of the maximum):</p>
+<div class="equation">Δ = (4/√3) (E<sub>0</sub>kT)<sup>1/2</sup> = 0.749 (Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>6</sub><sup>5</sup>)<sup>1/6</sup> keV</div>
+<ul>
+<li>Δ &lt; E<sub>0</sub>, because kT ≪ E<sub>0</sub>.</li>
+<li>Most reactions occur in the window <strong>E<sub>0</sub> − Δ/2 to E<sub>0</sub> + Δ/2</strong>. This window is usually too low for direct measurement, which is why S(E) is extrapolated.</li>
+<li>As the charges increase, the window shifts to higher energies and becomes broader, but the area under the peak decreases rapidly.</li>
+</ul>
+<h3>Height I<sub>max</sub></h3>
+<p>The height of the peak is I<sub>max</sub> = e<sup>−τ</sup> with τ = 3E<sub>0</sub>/kT. At 15 MK it ranges from about 10<sup>−6</sup> for p + p to 10<sup>−239</sup> for <sup>16</sup>O + <sup>16</sup>O: the height is extremely sensitive to E<sub>0</sub> and therefore to the Coulomb barrier.</p>
+<div class="calc-widget" data-peakcalc>
+  <div class="animation-heading"><strong>Calculator: the Gamow window for any pair of nuclei</strong><span>E<sub>0</sub>, Δ, I<sub>max</sub> = e<sup>−3E<sub>0</sub>/kT</sup></span></div>
+  <div class="calc-grid">
+    <label><span>Projectile</span> <select data-pc-p><option value="1,1">p</option><option value="2,4" >α (⁴He)</option><option value="6,12">¹²C</option><option value="8,16">¹⁶O</option></select></label>
+    <label><span>Target</span> <select data-pc-t><option value="1,1">p</option><option value="2,4">⁴He</option><option value="6,12">¹²C</option><option value="7,14" selected>¹⁴N</option><option value="8,16">¹⁶O</option><option value="10,20">²⁰Ne</option><option value="14,28">²⁸Si</option><option value="20,40">⁴⁰Ca</option></select></label>
+    <label><span>log<sub>10</sub> T<sub>6</sub></span> <input type="range" min="0.7" max="3.7" step="0.005" value="1.176" data-pc-logt><output data-pc-t-out></output></label>
+  </div>
+  <svg viewBox="0 0 660 130" role="img" aria-labelledby="pc-title" class="chart-svg" data-pc-svg><title id="pc-title">Logarithmic energy axis showing kT, the Gamow window from E0 minus half the width to E0 plus half the width, and the Coulomb barrier.</title></svg>
+  <div class="calc-results" aria-live="polite"><div><span>Reduced mass μ</span><strong data-pc-mu></strong></div><div><span>kT</span><strong data-pc-kt></strong></div><div><span>E<sub>0</sub></span><strong data-pc-e0></strong></div><div><span>Δ</span><strong data-pc-d></strong></div><div><span>Window E<sub>0</sub> ± Δ/2</span><strong data-pc-win></strong></div><div><span>I<sub>max</sub> = e<sup>−τ</sup></span><strong data-pc-imax></strong></div><div><span>Coulomb barrier V<sub>c</sub></span><strong data-pc-vc></strong></div><div><span>E<sub>0</sub> / V<sub>c</sub></span><strong data-pc-ev></strong></div></div>
+  <p class="note">Masses are taken as A u (μ = A<sub>1</sub>A<sub>2</sub>/(A<sub>1</sub> + A<sub>2</sub>)); V<sub>c</sub> uses R<sub>n</sub> = 1.3 fm (A<sub>1</sub><sup>1/3</sup> + A<sub>2</sub><sup>1/3</sup>), which reproduces the lecture's barrier values.</p>
+</div>
+<figure class="lecture-figure"><img src="07-gamow-peak-centroid.jpg" alt="Lecture slide: E0 formula, table of E0 values and plot of Gamow peak energy versus temperature" loading="lazy"><figcaption>Centroid of the Gamow peak and its dependence on charge and temperature. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 17 (printed p. 164).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="08-gamow-peaks-and-charge.jpg" alt="Lecture slide: Gamow peaks for p plus p, 12C plus p and 12C plus alpha at 0.03 GK on a log scale" loading="lazy"><figcaption>Gamow peaks at T = 0.03 GK: higher charges shift the peak up in energy and shrink its area. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 18 (printed p. 168).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="10-gamow-peak-width.jpg" alt="Lecture slide: Gamow peak width formula and plot of width versus temperature" loading="lazy"><figcaption>Width of the Gamow peak. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 18 (printed p. 172).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Homework: derive E<sub>0</sub> and Δ. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> Write the exponent as f(E) = −E/kT − bE<sup>−1/2</sup>, where 2πη = bE<sup>−1/2</sup> and b = 31.29 Z<sub>1</sub>Z<sub>2</sub>μ<sup>1/2</sup> keV<sup>1/2</sup>.</p>
+  <ol class="derivation">
+    <li>Maximum: f′(E) = −1/kT + (b/2)E<sup>−3/2</sup> = 0 ⇒ E<sub>0</sub> = (bkT/2)<sup>2/3</sup>.</li>
+    <li>Numerically, kT = 0.08617 T<sub>6</sub> keV: E<sub>0</sub> = (31.29 × 0.08617/2)<sup>2/3</sup>(Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>6</sub>²)<sup>1/3</sup> = (1.348)<sup>2/3</sup>(…)<sup>1/3</sup> = 1.22 (Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>6</sub>²)<sup>1/3</sup> keV.</li>
+    <li>Height: at E<sub>0</sub>, bE<sub>0</sub><sup>−1/2</sup> = 2E<sub>0</sub>/kT (from step 1), so f(E<sub>0</sub>) = −E<sub>0</sub>/kT − 2E<sub>0</sub>/kT = −3E<sub>0</sub>/kT. Hence I<sub>max</sub> = e<sup>−3E<sub>0</sub>/kT</sup> = e<sup>−τ</sup>.</li>
+    <li>Curvature: f″(E<sub>0</sub>) = −(3b/4)E<sub>0</sub><sup>−5/2</sup> = −3/(2E<sub>0</sub>kT).</li>
+    <li>The Gaussian −((E − E<sub>0</sub>)/(Δ/2))² has second derivative −8/Δ². Matching: 8/Δ² = 3/(2E<sub>0</sub>kT) ⇒ Δ² = 16E<sub>0</sub>kT/3 ⇒ <strong>Δ = (4/√3)(E<sub>0</sub>kT)<sup>1/2</sup></strong>.</li>
+    <li>Numerically: Δ = 2.309 × (1.22 × 0.08617)<sup>1/2</sup>(Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>6</sub>⁵)<sup>1/6</sup> = 0.749 (Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>6</sub>⁵)<sup>1/6</sup> keV.</li>
+  </ol>
+</details>
+<div class="recap"><strong>Recap.</strong> E<sub>0</sub> = 1.22(Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>6</sub>²)<sup>1/3</sup> keV, Δ = 0.749(Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>6</sub>⁵)<sup>1/6</sup> keV, I<sub>max</sub> = e<sup>−3E<sub>0</sub>/kT</sup>. kT &lt; Δ &lt; E<sub>0</sub> &lt; V<sub>c</sub> (except at very high T); larger charges push the window up, broaden it and shrink its area.</div>
+</section>
+
+<!-- ============================================================ 7. BURNING STAGES -->
+<section class="lesson-card topic-panel" data-topic="burning" hidden>
+<div class="source-tag">LECTURE 18 · THE COULOMB BARRIER AND BURNING STAGES · PRINTED PP. 168–171</div>
+<h2>7. The Coulomb barrier decides the order of burning</h2>
+<p>Suppose a mixture of nuclei is present in the stellar plasma at a given time. Because the height of the Gamow peak falls so dramatically with the charges (10<sup>−6</sup> to 10<sup>−239</sup> at 15 MK), the reactions with the <strong>smallest Coulomb barrier</strong>:</p>
+<ul>
+<li>dominate the nuclear energy production, and</li>
+<li>consume their nuclei most rapidly.</li>
+</ul>
+<p>This leads to well-defined epochs, the burning stages:</p>
+<ol class="derivation">
+<li>Nuclei with the lowest Coulomb barrier burn first.</li>
+<li>When they are used up, the energy supply stops and gravitational contraction resumes.</li>
+<li>Contraction raises the temperature until the nuclei with the next-lowest barrier ignite.</li>
+<li>The energy from this new stage stabilises the star against further contraction, until that fuel is also exhausted.</li>
+</ol>
+<p>Hydrogen burning, helium burning, carbon burning and the later stages all follow from this mechanism: the reaction rates are extremely sensitive to the Coulomb barrier.</p>
+<div class="science-animation" data-burn>
+  <div class="animation-heading"><strong>Animation: burn, contract, ignite</strong><span>SCHEMATIC · TEMPERATURES ARE TYPICAL VALUES</span></div>
+  <p>Press <em>Play</em> to run through the cycle, or step through it. Watch the core shrink and heat up between stages, and the Coulomb barrier of the fuel grow from stage to stage.</p>
+  <svg viewBox="0 0 660 300" role="img" aria-labelledby="burn-title" class="chart-svg" data-burn-svg><title id="burn-title">A stellar core that contracts and heats up between burning stages, with a temperature gauge and the Coulomb barrier of the current fuel.</title></svg>
+  <div class="animation-controls"><button type="button" data-burn-play>Play</button><button type="button" data-burn-prev>◀ Back</button><button type="button" data-burn-next>Next ▶</button><button type="button" data-burn-reset>Reset</button></div>
+  <div class="animation-readout" data-burn-readout></div>
+  <p class="note anim-caveat"><strong>Please note:</strong> this animation is a simplified illustration of one idea from the lecture, that the fuel with the lowest Coulomb barrier burns first. It is not an accurate picture of how a star evolves: it leaves out, for example, shell burning around the core, the very different paths taken by stars of different masses, mass loss, energy lost to neutrinos and electron degeneracy, and the times are not to scale. For the full stellar picture, refer to C. Iliadis, <em>Nuclear Physics of Stars</em> (2nd ed., Wiley-VCH, 2015), chapters 1 and 5.</p>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Typical core temperatures: hydrogen burning 0.01–0.03 GK, helium burning 0.1–0.2 GK, carbon burning about 0.6–1 GK, oxygen burning about 1.5–2.7 GK. Barriers use R<sub>n</sub> = 1.3 fm (A<sub>1</sub><sup>1/3</sup> + A<sub>2</sub><sup>1/3</sup>). Neon and silicon burning, which proceed largely through photodisintegration and rearrangement, are left out here. Source: C. Iliadis, Nuclear Physics of Stars (2015), ch. 5.</p>
+</div>
+<figure class="lecture-figure"><img src="09-gaussian-approximation-and-imax.jpg" alt="Lecture slide: Gaussian approximation of the Gamow peak, table of Imax and statements about burning stages" loading="lazy"><figcaption>I<sub>max</sub> values and the burning-stage argument. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 18 (printed p. 169).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Lowest Coulomb barrier first: those reactions dominate energy production and consume their fuel; then contraction heats the core until the next-lowest barrier can be overcome. This produces distinct burning stages.</div>
+</section>
+
+<!-- ============================================================ 8. TEMPERATURE DEPENDENCE -->
+<section class="lesson-card topic-panel" data-topic="tdep" hidden>
+<div class="source-tag">LECTURE 18 · TEMPERATURE DEPENDENCE OF THE REACTION RATE · PRINTED PP. 173–177</div>
+<h2>8. The temperature dependence of the reaction rate</h2>
+<p>Two assumptions give an analytical rate: (1) the Gamow peak is replaced by the Gaussian, and (2) the S-factor is constant over the peak, S(E) ≈ S(E<sub>0</sub>) = S<sub>0</sub>, so it comes out of the integral:</p>
+<div class="equation">⟨σv⟩ = (8/πμ)<sup>1/2</sup> (kT)<sup>−3/2</sup> S<sub>0</sub> e<sup>−3E<sub>0</sub>/kT</sup> ∫ exp[ −((E − E<sub>0</sub>)/(Δ/2))² ] dE</div>
+<p>Extending the lower limit from 0 to −∞ changes the integral negligibly, and it becomes Δ√π/2:</p>
+<div class="equation">⟨σv⟩ = (2/μ)<sup>1/2</sup> Δ (kT)<sup>−3/2</sup> S<sub>0</sub> e<sup>−3E<sub>0</sub>/kT</sup> = 7.20 × 10<sup>−19</sup> (1/μZ<sub>1</sub>Z<sub>2</sub>) S<sub>0</sub> τ² e<sup>−τ</sup> &nbsp;cm³ s<sup>−1</sup></div>
+<p>with τ = 3E<sub>0</sub>/kT, S<sub>0</sub> in keV b and μ in u. Near a temperature T<sub>0</sub> the rate behaves as a power law:</p>
+<div class="equation">⟨σv⟩ ∝ τ² e<sup>−τ</sup> ∝ T<sup>ν</sup>, &nbsp;&nbsp; ν = (τ − 2)/3</div>
+<div class="table-scroll"><table class="data-table">
+<caption>Temperature dependence at T = 15 × 10<sup>6</sup> K (lecture slide)</caption>
+<thead><tr><th scope="col">Reaction</th><th scope="col">⟨σv⟩ ∝</th><th scope="col">Coulomb barrier V<sub>c</sub></th></tr></thead>
+<tbody><tr><th scope="row">p + p</th><td>T<sup>3.9</sup></td><td>0.55 MeV</td></tr><tr><th scope="row">p + <sup>14</sup>N</th><td>T<sup>20</sup></td><td>2.27 MeV</td></tr><tr><th scope="row">α + <sup>12</sup>C</th><td>T<sup>42</sup></td><td>3.43 MeV</td></tr><tr><th scope="row"><sup>16</sup>O + <sup>16</sup>O</th><td>T<sup>182</sup></td><td>14.07 MeV</td></tr></tbody></table></div>
+<p>While presenting this table, the lecture describes the barriers as <span class="src-flag" data-flag-ref="t1">“Coulomb barrier almost 1 keV to 14 keV only”</span>.</p>
+<aside class="source-note correction" id="note-t1"><span class="source-note-badge">4</span><div><strong>Correction</strong><p>The Coulomb barriers in the table are in MeV, not keV: from 0.55 MeV (p + p) to 14.07 MeV (<sup>16</sup>O + <sup>16</sup>O), as the slide's column heading V<sub>c</sub> (MeV) shows and as Lesson 2 confirms (550 keV for p + p).</p><p class="source-note-ref">Source: Lecture 18 slide (printed p. 176); V<sub>c</sub> = Z<sub>1</sub>Z<sub>2</sub> × 1.44 MeV fm/[1.3 fm (A<sub>1</sub><sup>1/3</sup> + A<sub>2</sub><sup>1/3</sup>)].</p></div></aside>
+<p>A small change in temperature changes the rate dramatically, and more so the higher the Coulomb barrier. A star can be stable for millions or billions of years only if some mechanism regulates its temperature.</p>
+<div class="science-animation" data-tdep>
+  <div class="animation-heading"><strong>Explore: how steeply does the rate rise with temperature?</strong><span>⟨σv⟩(T)/⟨σv⟩(T<sub>0</sub>) = (τ/τ<sub>0</sub>)² e<sup>−(τ−τ<sub>0</sub>)</sup> · LOG SCALE</span></div>
+  <p>Choose the reference temperature T<sub>0</sub>. Each curve shows how the rate changes when the temperature moves 10 % either side of T<sub>0</sub>.</p>
+  <div class="lc-key"><span><i class="key-line ni"></i>p + p</span><span><i class="key-line co"></i>p + <sup>14</sup>N</span><span><i class="key-line sum"></i>α + <sup>12</sup>C</span><span><i class="key-line ox"></i><sup>16</sup>O + <sup>16</sup>O</span></div>
+  <svg viewBox="0 0 660 300" role="img" aria-labelledby="td-title" class="chart-svg" data-td-svg><title id="td-title">Reaction rate relative to its value at T0 versus temperature, on a logarithmic scale, for four reactions; heavier reactions rise far more steeply.</title></svg>
+  <div class="calc-grid"><label><span>Reference temperature T<sub>0</sub> (10<sup>6</sup> K)</span> <input type="range" min="1" max="2.5" step="0.005" value="1.176" data-td-logt><output data-td-t-out></output></label></div>
+  <div class="table-scroll"><table class="data-table" data-td-table><caption>Power-law index ν = (τ − 2)/3 and the effect of a 1 % and a 10 % temperature rise at T<sub>0</sub></caption><thead><tr><th scope="col">Reaction</th><th scope="col">τ</th><th scope="col">ν</th><th scope="col">T + 1 %</th><th scope="col">T + 10 %</th></tr></thead><tbody></tbody></table></div>
+</div>
+<figure class="lecture-figure"><img src="11-temperature-dependence-of-rate.jpg" alt="Lecture slide: temperature dependence of the reaction rate with the Gaussian approximation and constant S-factor" loading="lazy"><figcaption>Analytical non-resonant reaction rate. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 18 (printed p. 174).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="12-power-law-and-corrections.jpg" alt="Lecture slide: power law dependence of the reaction rate on temperature and two corrections" loading="lazy"><figcaption>Power-law temperature dependence and the two corrections. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 18 (printed p. 176).</span></figcaption></figure>
+<h3>Two corrections</h3>
+<p>In practice the analytical rate needs two corrections: (1) the Gamow peak is slightly asymmetric rather than an exact Gaussian, and (2) S(E) does vary somewhat with energy (much less than σ does).</p>
+<details class="physics-note show-answer"><summary>Homework: derive ν = (τ − 2)/3. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span></p>
+  <ol class="derivation">
+    <li>E<sub>0</sub> ∝ T<sup>2/3</sup>, so τ = 3E<sub>0</sub>/kT ∝ T<sup>2/3</sup>/T = T<sup>−1/3</sup>: dτ/dT = −τ/(3T).</li>
+    <li>ln⟨σv⟩ = 2 ln τ − τ + const.</li>
+    <li>ν = d ln⟨σv⟩/d ln T = T (2/τ − 1) dτ/dT = (2/τ − 1)(−τ/3) = (τ − 2)/3.</li>
+    <li>Check for p + p at 15 MK: τ = 3 × 5.9/1.293 = 13.7, so ν = 3.9, as in the table.</li>
+  </ol>
+  <p>The constant 7.20 × 10<sup>−19</sup> follows from substituting E<sub>0</sub> and Δ into (2/μ)<sup>1/2</sup>Δ(kT)<sup>−3/2</sup>S<sub>0</sub>e<sup>−τ</sup> and converting to cm³ s<sup>−1</sup>.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> With a Gaussian peak and constant S<sub>0</sub>: ⟨σv⟩ = 7.20 × 10<sup>−19</sup>S<sub>0</sub>τ²e<sup>−τ</sup>/(μZ<sub>1</sub>Z<sub>2</sub>) cm³ s<sup>−1</sup> ∝ T<sup>(τ−2)/3</sup>. At 15 MK: T<sup>3.9</sup> for p + p up to T<sup>182</sup> for <sup>16</sup>O + <sup>16</sup>O.</div>
+</section>
+
+<!-- ============================================================ 9. ELECTRON SCREENING -->
+<section class="lesson-card topic-panel" data-topic="screening" hidden>
+<div class="source-tag">LECTURE 18 · ELECTRON SCREENING · PRINTED PP. 177–181</div>
+<h2>9. Electron screening</h2>
+<p>So far the target was a <strong>bare nucleus</strong>. In the laboratory, however, the target nuclei are inside atoms, surrounded by electrons. The electron cloud screens the nuclear charge: the total potential goes to zero outside the atomic radius R<sub>a</sub>, and the projectile sees a slightly reduced Coulomb barrier.</p>
+<div class="equation">Inside the atom: V<sub>tot</sub> ≈ Z<sub>1</sub>Z<sub>2</sub>e²/r − Z<sub>1</sub>Z<sub>2</sub>e²/R<sub>a</sub>, &nbsp;&nbsp; effective barrier E<sub>eff</sub> = Z<sub>1</sub>Z<sub>2</sub>e²/R<sub>n</sub> − Z<sub>1</sub>Z<sub>2</sub>e²/R<sub>a</sub></div>
+<p>The relative reduction of the barrier is only R<sub>n</sub>/R<sub>a</sub> ≈ 10<sup>−5</sup>, so screening is usually negligible. It matters only when the classical turning point is near or outside the atomic radius, i.e. when</p>
+<div class="equation">E ≤ U<sub>e</sub> = Z<sub>1</sub>Z<sub>2</sub>e²/R<sub>a</sub></div>
+<p>Penetration through the screened barrier at energy E<sub>s</sub> is equivalent to penetration through the bare barrier at E = E<sub>s</sub> + U<sub>e</sub>, so the cross-section is enhanced by m = σ(E)/σ(E<sub>s</sub>). For p + p the slide gives 33 % at 1 keV, 2.3 % at 5 keV, 0.21 % at 20 keV and 0.0027 % at 100 keV. The Gamow window lies at higher energies than those where screening matters, so laboratory data can be treated as bare-nucleus data.</p>
+<div class="science-animation" data-screen>
+  <div class="animation-heading"><strong>Explore: how much does screening help?</strong><span>p + p · σ = S e<sup>−2πη</sup>/E · m = σ(E<sub>s</sub> + U<sub>e</sub>)/σ(E<sub>s</sub>) − 1</span></div>
+  <p>The top picture compares the bare and screened potentials (schematic). Move the projectile energy and the atomic radius; the graph shows the enhancement.</p>
+  <svg viewBox="0 0 660 200" role="img" aria-labelledby="scp-title" class="chart-svg" data-sc-pot><title id="scp-title">Bare Coulomb potential and the screened potential, which is lowered by Ue and goes to zero beyond the atomic radius.</title></svg>
+  <svg viewBox="0 0 660 260" role="img" aria-labelledby="sce-title" class="chart-svg" data-sc-svg><title id="sce-title">Enhancement of the cross-section by electron screening versus energy, on logarithmic axes, falling steeply with energy.</title></svg>
+  <div class="calc-grid">
+    <label><span>Projectile energy E<sub>s</sub> (keV)</span> <input type="range" min="0" max="2" step="0.01" value="0" data-sc-e><output data-sc-e-out></output></label>
+    <label><span>Atomic radius R<sub>a</sub> (Å)</span> <input type="range" min="0.3" max="1" step="0.01" value="0.53" data-sc-ra><output data-sc-ra-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>Screening energy U<sub>e</sub></span><strong data-sc-ue></strong></div><div><span>Enhancement m</span><strong data-sc-m></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> With R<sub>a</sub> = 0.53 Å (the Bohr radius), U<sub>e</sub> = 27 eV and the formula gives 31 % at 1 keV, 2.2 % at 5 keV, 0.20 % at 20 keV and 0.003 % at 100 keV, close to the slide's values (dots); the slide's slightly larger low-energy values correspond to a slightly smaller effective radius. Either way the effect is tiny in the Gamow window.</p>
+</div>
+<h3>Screening in stars</h3>
+<p>Inside stars the nuclei are fully ionised, but at very high stellar densities many free electrons cluster around each nucleus and screen it. Penetration then becomes easier and the reaction rate increases: ⟨σv⟩<sub>shielded</sub> = f ⟨σv⟩<sub>bare</sub>, where the screening factor f lies between 1 and 2 and is higher for higher densities.</p>
+<figure class="lecture-figure"><img src="13-electron-screening.jpg" alt="Lecture slide: electron screening, bare and shielded nucleus potentials" loading="lazy"><figcaption>Electron screening of the Coulomb barrier. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 18 (printed p. 177).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="14-screening-enhancement.jpg" alt="Lecture slide: enhancement of the p plus p cross-section by screening at 1, 5, 20 and 100 keV" loading="lazy"><figcaption>Screening enhancement for p + p. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 18 (printed p. 180).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Electrons lower the barrier by U<sub>e</sub> = Z<sub>1</sub>Z<sub>2</sub>e²/R<sub>a</sub>; the enhancement is large only for E ≲ U<sub>e</sub>, well below the Gamow window, so it is usually negligible in the laboratory. In very dense stars the rate is multiplied by a screening factor f between 1 and 2.</div>
+</section>
+
+<!-- ============================================================ 10. RESONANT REACTIONS -->
+<section class="lesson-card topic-panel" data-topic="bw" hidden>
+<div class="source-tag">LECTURES 19–20 · RESONANT REACTIONS AND THE BREIT–WIGNER FORMULA · PRINTED PP. 182–195</div>
+<h2>10. Resonant reactions and the Breit–Wigner formula</h2>
+<p>Many important reactions, such as the triple-alpha reaction through the Hoyle state of <sup>12</sup>C, occur strongly only at particular projectile energies: these are <strong>resonant reactions</strong>.</p>
+<h3>One step or two?</h3>
+<ul>
+<li><strong>Non-resonant</strong> (one step): e.g. direct radiative capture A(x,γ)B goes straight to a state of B at any projectile energy, σ ∝ |⟨B|H<sub>γ</sub>|A + x⟩|². Other one-step examples: stripping, pick-up, charge exchange, Coulomb excitation.</li>
+<li><strong>Resonant</strong> (two steps): σ varies drastically at a few energies. It happens when E<sub>R</sub> + Q equals the energy E<sub>x</sub> of a discrete excited state of the compound nucleus. Step 1: the entrance channel forms the compound nucleus in that state. Step 2: the state decays (by particle or gamma emission).</li>
+</ul>
+<div class="equation">σ<sub>γ</sub> ∝ |⟨B|H<sub>γ</sub>|C⟩|² |⟨C|H<sub>f</sub>|A + x⟩|² ∝ Γ<sub>a</sub>Γ<sub>b</sub></div>
+<p>The two matrix elements are represented by <strong>partial widths</strong>: Γ<sub>a</sub> for the formation of the compound state and Γ<sub>b</sub> for its decay. Because the cross-section changes so strongly, the S-factor of a resonant reaction also varies strongly.</p>
+<h3>Maximum cross-section</h3>
+<p>Picture the projectile with momentum p = ħ/ƛ passing the target at impact parameter b. Its orbital angular momentum is L = bp = lħ, so b = lƛ. The zone between successive rings l and l + 1 has area</p>
+<div class="equation">σ<sub>l,max</sub> = πb<sub>l+1</sub>² − πb<sub>l</sub>² = (2l + 1)πƛ²</div>
+<p>the maximum possible cross-section for that l (all projectiles absorbed). Including the spins, 2l + 1 generalises to the statistical factor ω, and identical particles double the cross-section:</p>
+<div class="equation">σ<sub>max</sub> = πƛ² ω (1 + δ<sub>12</sub>), &nbsp;&nbsp; ω = (2J + 1)/[(2j<sub>1</sub> + 1)(2j<sub>2</sub> + 1)]</div>
+<h3>The damped-oscillator analogy and the Breit–Wigner formula</h3>
+<p>A driven damped oscillator responds strongly only near its eigenfrequency ω<sub>0</sub>; the width of the response is set by the damping. In the nuclear case, the response becomes the cross-section, the oscillator strength becomes Γ<sub>a</sub>Γ<sub>b</sub>, the eigenfrequency becomes the resonance energy E<sub>R</sub>, and the damping becomes the total width Γ = Γ<sub>a</sub> + Γ<sub>b</sub>. The width of the state and its lifetime are linked by Γτ = ħ. The result is the <strong>Breit–Wigner formula</strong>:</p>
+<div class="equation">σ(E) = πƛ² ω (1 + δ<sub>12</sub>) Γ<sub>a</sub>Γ<sub>b</sub> / [ (E − E<sub>R</sub>)² + (Γ/2)² ]</div>
+<div class="science-animation" data-bw>
+  <div class="animation-heading"><strong>Animation: a driven oscillator and a nuclear resonance</strong><span>RESPONSE ∝ (Γ/2)²/[(E − E<sub>R</sub>)² + (Γ/2)²]</span></div>
+  <p>The mass on the spring is driven at a frequency that corresponds to the projectile energy E. Move E through the resonance and watch the amplitude grow; change Γ to see a broad or a narrow resonance.</p>
+  <svg viewBox="0 0 660 170" role="img" aria-labelledby="bwo-title" class="chart-svg" data-bw-osc><title id="bwo-title">A mass on a spring oscillating with an amplitude that depends on how close the driving energy is to the resonance energy.</title></svg>
+  <svg viewBox="0 0 660 260" role="img" aria-labelledby="bw-title" class="chart-svg" data-bw-svg><title id="bw-title">Breit-Wigner resonance curve: cross-section relative to its peak versus energy, with the full width at half maximum equal to Gamma.</title></svg>
+  <div class="animation-controls"><button type="button" data-bw-play>Pause</button><label><span>Projectile energy E (keV)</span> <input type="range" min="0" max="400" step="1" value="150" data-bw-e><output data-bw-e-out></output></label><label><span>Total width Γ (keV)</span> <input type="range" min="2" max="120" step="1" value="30" data-bw-g><output data-bw-g-out></output></label></div>
+  <div class="animation-readout" data-bw-readout></div>
+  <p class="note">Schematic: the resonance energy is fixed at E<sub>R</sub> = 200 keV, and the slow 1/E change of ƛ² across the resonance is ignored.</p>
+</div>
+<p>The Breit–Wigner formula is valid for <strong>isolated</strong> and <strong>narrow</strong> resonances. In the lecture and on the slide, isolated is defined as <span class="src-flag" data-flag-ref="r1">“total width Γ is &gt; separation of nuclear levels”</span>. A narrow resonance has Γ ≪ E<sub>R</sub>, so that Γ is essentially constant over the resonance.</p>
+<aside class="source-note correction" id="note-r1"><span class="source-note-badge">5</span><div><strong>Correction (inequality reversed)</strong><p>An isolated resonance is one whose total width is much <em>smaller</em> than the spacing D to neighbouring levels of the same spin and parity: Γ ≪ D. Only then do the resonances not overlap, so each can be described by its own Breit–Wigner term. If Γ were larger than the level spacing, many resonances would overlap and the single-level formula would not apply.</p><p class="source-note-ref">Source: Lecture 20 slide (printed p. 194) and transcript; C. Iliadis, Nuclear Physics of Stars (2015), ch. 2 and 3; C. E. Rolfs &amp; W. S. Rodney, Cauldrons in the Cosmos (1988), ch. 4.</p></div></aside>
+<figure class="lecture-figure"><img src="15-resonant-reactions.jpg" alt="Lecture slide: non-resonant one-step processes versus resonant two-step reactions with partial widths" loading="lazy"><figcaption>Non-resonant (one-step) and resonant (two-step) reactions. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 19 (printed p. 186).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="16-breit-wigner-formula.jpg" alt="Lecture slide: statistical factor, maximum cross-section, damped oscillator analogy and the Breit-Wigner formula" loading="lazy"><figcaption>From the maximum cross-section to the Breit–Wigner formula. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 19 (printed p. 190).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> A resonant reaction is a two-step process through a discrete state of the compound nucleus at E<sub>R</sub> + Q = E<sub>x</sub>. σ<sub>max</sub> = πƛ²ω(1 + δ<sub>12</sub>), and near the resonance σ(E) = πƛ²ω(1 + δ<sub>12</sub>)Γ<sub>a</sub>Γ<sub>b</sub>/[(E − E<sub>R</sub>)² + (Γ/2)²], valid for isolated (Γ ≪ level spacing) and narrow (Γ ≪ E<sub>R</sub>) resonances.</div>
+</section>
+
+<!-- ============================================================ 11. NARROW RESONANCE RATE -->
+<section class="lesson-card topic-panel" data-topic="resrate" hidden>
+<div class="source-tag">LECTURE 20 · REACTION RATE FOR NARROW RESONANCES · PRINTED PP. 194–201</div>
+<h2>11. The reaction rate for narrow resonances</h2>
+<p>Insert the Breit–Wigner cross-section into the rate integral. For a narrow resonance the Maxwell–Boltzmann factor E e<sup>−E/kT</sup> hardly changes across the resonance, so it is evaluated at E<sub>R</sub> and taken outside:</p>
+<div class="equation">⟨σv⟩ = (8/πμ)<sup>1/2</sup> (kT)<sup>−3/2</sup> E<sub>R</sub> e<sup>−E<sub>R</sub>/kT</sup> ∫₀<sup>∞</sup> σ<sub>BW</sub>(E) dE</div>
+<p>The remaining integral is</p>
+<div class="equation">∫₀<sup>∞</sup> σ<sub>BW</sub>(E) dE = 2π²ƛ²<sub>R</sub> ωΓ<sub>a</sub>Γ<sub>b</sub>/Γ = 2π²ƛ²<sub>R</sub> (ωγ), &nbsp;&nbsp; ωγ = ω Γ<sub>a</sub>Γ<sub>b</sub>/Γ</div>
+<p>ωγ is the <strong>resonance strength</strong>, an experimentally measurable quantity. At the resonance energy the cross-section is σ<sub>R</sub> = 4πƛ<sub>R</sub>²ωΓ<sub>a</sub>Γ<sub>b</sub>/Γ², so the area under the resonance is (π/2)Γσ<sub>R</sub>: total width times height. The final result is</p>
+<div class="equation">⟨σv⟩ = (2π/μkT)<sup>3/2</sup> ħ² (ωγ)<sub>R</sub> e<sup>−E<sub>R</sub>/kT</sup> f</div>
+<p>where f is the electron-screening factor (Lesson 9). No cross-section appears: to know the rate of a narrow resonance one needs only its <strong>energy</strong> E<sub>R</sub> and <strong>strength</strong> ωγ (and its width, to check it is narrow). The Gamow peak is replaced by the resonance: the burning takes place at the narrow resonance. For several narrow resonances, sum their contributions: ⟨σv⟩ = (2π/μkT)<sup>3/2</sup>ħ² Σ<sub>i</sub>(ωγ)<sub>i</sub>e<sup>−E<sub>i</sub>/kT</sup> f.</p>
+<figure class="lecture-figure"><img src="17-resonance-strength.jpg" alt="Lecture slide: integral of the Breit-Wigner cross-section, resonance strength and the narrow-resonance reaction rate" loading="lazy"><figcaption>Resonance strength and the narrow-resonance rate. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 20 (printed p. 196).</span></figcaption></figure>
+<h3>Which resonances matter: the role of the partial widths</h3>
+<p>Take a radiative capture A(x,γ)B. Its gamma width is small, Γ<sub>γ</sub> ≲ 1 eV.</p>
+<ul>
+<li>If E<sub>R</sub> is <strong>near the Coulomb barrier</strong>, the formation width Γ<sub>x</sub> is of the order of MeV ≫ Γ<sub>γ</sub>. Then Γ ≈ Γ<sub>x</sub> and ωγ ≈ ωΓ<sub>γ</sub>: the strength is set by the small gamma width.</li>
+<li>If E<sub>R</sub> is <strong>far below the barrier</strong>, Γ<sub>x</sub> contains the barrier penetration and becomes much smaller than Γ<sub>γ</sub>. Then ωγ ≈ ωΓ<sub>x</sub>, which decreases very rapidly with decreasing E<sub>R</sub>.</li>
+<li>For <strong>neutron</strong> resonances there is no Coulomb barrier in the formation width, so ωγ ≈ ωΓ<sub>γ</sub> holds at nearly all resonance energies.</li>
+</ul>
+<div class="calc-widget" data-strength>
+  <div class="animation-heading"><strong>Explore: which width controls the strength?</strong><span>ωγ = ω Γ<sub>x</sub>Γ<sub>γ</sub>/(Γ<sub>x</sub> + Γ<sub>γ</sub>), ω = 1</span></div>
+  <svg viewBox="0 0 660 260" role="img" aria-labelledby="st-title" class="chart-svg" data-st-svg><title id="st-title">Resonance strength versus formation width on logarithmic axes: it follows the formation width when that is small and levels off at the gamma width when the formation width is large.</title></svg>
+  <div class="calc-grid">
+    <label><span>log<sub>10</sub> Γ<sub>x</sub> (eV)</span> <input type="range" min="-12" max="6" step="0.1" value="-4" data-st-gx><output data-st-gx-out></output></label>
+    <label><span>Γ<sub>γ</sub> (eV)</span> <input type="range" min="0.01" max="1" step="0.01" value="0.5" data-st-gg><output data-st-gg-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>ωγ</span><strong data-st-wg></strong></div><div><span>Controlled by</span><strong data-st-lim></strong></div></div>
+</div>
+<p>From the rate formula, the resonance energy enters only through e<sup>−E<sub>R</sub>/kT</sup>. The lecture concludes that <span class="src-flag" data-flag-ref="r2">“resonances with E<sub>R</sub> near kT dominate the reaction rate”</span>, so at low temperatures it is the locations and strengths of the <strong>low-energy</strong> resonances that matter, not the high-energy ones.</p>
+<aside class="source-note clarification" id="note-r2"><span class="source-note-badge">6</span><div><strong>Clarification</strong><p>The factor e<sup>−E<sub>R</sub>/kT</sup> falls by e for every kT of resonance energy, so the lowest-lying resonances are strongly favoured. But for charged particles their strength ωγ ≈ ωΓ<sub>x</sub> also falls steeply at low energy because of barrier penetration. The resonances that contribute most therefore lie in or near the Gamow window E<sub>0</sub> ± Δ/2, which is above kT. Read “near kT” as “at low energy, near the thermal and Gamow energies”, not literally E<sub>R</sub> ≈ kT. The conclusion that low-energy resonances dominate is correct.</p><p class="source-note-ref">Source: C. Iliadis, Nuclear Physics of Stars (2015), ch. 3; C. E. Rolfs &amp; W. S. Rodney, Cauldrons in the Cosmos (1988), ch. 4.</p></div></aside>
+<div class="science-animation" data-resratio>
+  <div class="animation-heading"><strong>Explore: a low-energy resonance against a high-energy one</strong><span>e<sup>−E<sub>R</sub>/kT</sup> · EQUAL STRENGTHS ASSUMED</span></div>
+  <p>The lecture's example is <sup>14</sup>N(p,γ)<sup>15</sup>O at T<sub>6</sub> = 30 with resonances at 10 keV and 2 MeV. Move the temperature and the two resonance energies.</p>
+  <svg viewBox="0 0 660 260" role="img" aria-labelledby="rr4-title" class="chart-svg" data-rs-svg><title id="rr4-title">The Boltzmann factor e to the minus E over kT versus resonance energy on a logarithmic scale, with two resonance markers.</title></svg>
+  <div class="calc-grid">
+    <label><span>T<sub>6</sub></span> <input type="range" min="10" max="100" step="1" value="30" data-rs-t><output data-rs-t-out></output></label>
+    <label><span>Low resonance E<sub>1</sub> (keV)</span> <input type="range" min="5" max="200" step="1" value="10" data-rs-e1><output data-rs-e1-out></output></label>
+    <label><span>High resonance E<sub>2</sub> (keV)</span> <input type="range" min="200" max="3000" step="10" value="2000" data-rs-e2><output data-rs-e2-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>kT</span><strong data-rs-kt></strong></div><div><span>Rate ratio (low/high), equal ωγ</span><strong data-rs-ratio></strong></div></div>
+</div>
+<figure class="lecture-figure"><img src="18-low-energy-resonances.jpg" alt="Lecture slide: partial widths of a radiative capture and the importance of low-energy resonances" loading="lazy"><figcaption>Why low-energy resonances matter. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 20 (printed p. 199).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>The professor asks: do the 10<sup>312</sup> calculation. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> The ratio of the contributions of two narrow resonances at the same temperature is [(ωγ)<sub>1</sub>/(ωγ)<sub>2</sub>] e<sup>(E<sub>2</sub> − E<sub>1</sub>)/kT</sup>.</p>
+  <ol class="derivation">
+    <li>T<sub>6</sub> = 30: kT = 0.08617 × 30 = 2.585 keV.</li>
+    <li>(E<sub>2</sub> − E<sub>1</sub>)/kT = (2000 − 10)/2.585 = 769.8, and e<sup>769.8</sup> = 10<sup>334</sup>.</li>
+    <li>So with equal strengths the low-energy resonance would win by 10<sup>334</sup>. The value quoted in the lecture, 10<sup>312</sup>, is smaller; it corresponds to the low-energy resonance being about 10<sup>22</sup> times weaker, as expected, since its formation width is suppressed by barrier penetration.</li>
+  </ol>
+  <p>Either way, a resonance at a few kT completely outweighs one at MeV energies. A small shift in the energy of a low-lying resonance changes the reaction rate, the lifetimes of nuclei and the properties of the star dramatically.</p>
+</details>
+<details class="physics-note show-answer"><summary>Homework: evaluate ∫σ<sub>BW</sub>(E) dE. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> For a narrow resonance, treat ƛ² = ƛ<sub>R</sub>² as constant and extend the lower limit to −∞:</p>
+  <ol class="derivation">
+    <li>∫ dE/[(E − E<sub>R</sub>)² + (Γ/2)²] = (1/(Γ/2)) [arctan((E − E<sub>R</sub>)/(Γ/2))]<sub>−∞</sub><sup>∞</sup> = (2/Γ) π.</li>
+    <li>So ∫σ<sub>BW</sub>dE = πƛ<sub>R</sub>²ωΓ<sub>a</sub>Γ<sub>b</sub> × 2π/Γ = 2π²ƛ<sub>R</sub>²ωΓ<sub>a</sub>Γ<sub>b</sub>/Γ.</li>
+    <li>At E = E<sub>R</sub>: σ<sub>R</sub> = πƛ<sub>R</sub>²ωΓ<sub>a</sub>Γ<sub>b</sub>/(Γ/2)² = 4πƛ<sub>R</sub>²ωΓ<sub>a</sub>Γ<sub>b</sub>/Γ², hence ∫σ<sub>BW</sub>dE = (π/2)Γσ<sub>R</sub>.</li>
+    <li>Rate: ƛ<sub>R</sub>² = ħ²/(2μE<sub>R</sub>), so (8/πμ)<sup>1/2</sup>(kT)<sup>−3/2</sup>E<sub>R</sub> × 2π²ħ²ωγ/(2μE<sub>R</sub>) = (2π/μkT)<sup>3/2</sup>ħ²ωγ, times e<sup>−E<sub>R</sub>/kT</sup>.</li>
+  </ol>
+</details>
+<div class="recap"><strong>Recap.</strong> For a narrow resonance, ⟨σv⟩ = (2π/μkT)<sup>3/2</sup>ħ²(ωγ)e<sup>−E<sub>R</sub>/kT</sup>f, with ωγ = ωΓ<sub>a</sub>Γ<sub>b</sub>/Γ. Near the barrier ωγ ≈ ωΓ<sub>γ</sub>; far below it ωγ ≈ ωΓ<sub>x</sub>. Because of e<sup>−E<sub>R</sub>/kT</sup>, low-energy resonances dominate stellar rates.</div>
+</section>
+
+<!-- ============================================================ 12. SAHA -->
+<section class="lesson-card topic-panel" data-topic="saha" hidden>
+<div class="source-tag">LECTURE 20 · LONG-LIVED STATES AND THE SAHA EQUATION · PRINTED PP. 201–203</div>
+<h2>12. Long-lived states and the Saha equation</h2>
+<p>Sometimes the excited state of the compound nucleus lives long enough to react with another nucleus before it decays. How many nuclei N<sub>12</sub> are in that state? Balance production against decay.</p>
+<ol class="derivation">
+<li><strong>Production rate.</strong> At resonance energies where Γ<sub>a</sub> ≫ Γ<sub>b</sub>, Γ ≈ Γ<sub>a</sub> and ωγ ≈ ωΓ<sub>b</sub>: r<sub>12</sub> = N<sub>1</sub>N<sub>2</sub>⟨σv⟩/(1 + δ<sub>12</sub>) = [N<sub>1</sub>N<sub>2</sub>/(1 + δ<sub>12</sub>)] (2π/μkT)<sup>3/2</sup>ħ²ωΓ<sub>b</sub>e<sup>−E<sub>R</sub>/kT</sup>.</li>
+<li><strong>Decay rate.</strong> The state decays with lifetime τ<sub>b</sub>, where Γ<sub>b</sub>τ<sub>b</sub> = ħ: r = N<sub>12</sub>/τ<sub>b</sub> = Γ<sub>b</sub>N<sub>12</sub>/ħ.</li>
+<li><strong>Equilibrium.</strong> Setting the two equal, Γ<sub>b</sub> cancels:</li>
+</ol>
+<div class="equation">N<sub>12</sub> = [N<sub>1</sub>N<sub>2</sub>/(1 + δ<sub>12</sub>)] (2π/μkT)<sup>3/2</sup> ħ³ ω e<sup>−E<sub>R</sub>/kT</sup> &nbsp;&nbsp; (Saha equation)</div>
+<p>It is valid whenever equilibrium between production and decay is established. The famous example is the triple-alpha reaction: α + α ⇄ <sup>8</sup>Be. Although <sup>8</sup>Be is highly unstable, equilibrium gives a ratio N(<sup>8</sup>Be)/N(<sup>4</sup>He) ≈ 10<sup>−10</sup>. Small as it is, this is enough for <sup>8</sup>Be + α → <sup>12</sup>C to bridge the mass gaps at A = 5 and 8 (Week 2).</p>
+<p>The equation is named after Meghnad Saha. The Saha Institute of Nuclear Physics in Kolkata, named after him, hosts FRENA, the Facility for Research in Experimental Nuclear Astrophysics.</p>
+<div class="science-animation" data-saha>
+  <div class="animation-heading"><strong>Animation: production and decay reach equilibrium</strong><span>dN<sub>12</sub>/dt = P − N<sub>12</sub>/τ<sub>b</sub></span></div>
+  <p>Nuclei enter the excited state at a constant production rate P (from the reaction) and leave it with lifetime τ<sub>b</sub>. Press <em>Play</em>: the population grows until decay balances production, at N<sub>12</sub> = Pτ<sub>b</sub>. This balance is what the Saha equation expresses.</p>
+  <svg viewBox="0 0 660 260" role="img" aria-labelledby="sa-title" class="chart-svg" data-sa-svg><title id="sa-title">Population of the excited state versus time, rising and levelling off at the equilibrium value where production equals decay.</title></svg>
+  <div class="animation-controls"><button type="button" data-sa-play>Play</button><label><span>Lifetime τ<sub>b</sub> (arb. units)</span> <input type="range" min="0.5" max="4" step="0.1" value="1.5" data-sa-tau><output data-sa-tau-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Production rate P</span><strong data-sa-p></strong></div><div><span>Decay rate N<sub>12</sub>/τ<sub>b</sub></span><strong data-sa-d></strong></div><div><span>N<sub>12</sub> / N<sub>eq</sub></span><strong data-sa-n></strong></div></div>
+  <div class="animation-readout" data-sa-readout></div>
+</div>
+<figure class="lecture-figure"><img src="19-saha-equation.jpg" alt="Lecture slide: production rate, decay rate and the Saha equation, with the triple-alpha example" loading="lazy"><figcaption>Production and decay of a long-lived state: the Saha equation. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 20 (printed p. 201).</span></figcaption></figure>
+<p class="note">Lecture 20 announces neutron-induced non-resonant reactions, but they are discussed in Lecture 21 (Week 5).</p>
+<div class="recap"><strong>Recap.</strong> When production and decay of a long-lived state balance, N<sub>12</sub> = [N<sub>1</sub>N<sub>2</sub>/(1 + δ<sub>12</sub>)](2π/μkT)<sup>3/2</sup>ħ³ωe<sup>−E<sub>R</sub>/kT</sup> (Saha). For α + α ⇄ <sup>8</sup>Be the ratio is only ~10<sup>−10</sup>, but enough to make carbon.</div>
+</section>
+
+<!-- ============================================================ REFERENCES -->
+<section class="lesson-card topic-panel" data-topic="references" hidden>
+  <div class="source-tag">FURTHER READING · SOURCE NOTES</div>
+  <h2>References and source notes</h2>
+  <h3>Mentioned in the lectures</h3>
+  <ul>
+    <li><strong>★ PROFESSOR RECOMMENDS</strong> · C. E. Rolfs &amp; W. S. Rodney (1988). <em>Cauldrons in the Cosmos: Nuclear Astrophysics.</em> University of Chicago Press. Chapter 4 (thermonuclear reaction rates: non-resonant and resonant reactions, Gamow peak, electron screening). Several slides in Lectures 17–20 cite it.</li>
+    <li><strong>★ PROFESSOR RECOMMENDS</strong> · C. Iliadis (2015). <em>Nuclear Physics of Stars</em>, 2nd edition. Wiley-VCH. Chapters 2–3; source of the S-factor and Gamow peak figures.</li>
+  </ul>
+  <h3>Additional sources used to check this page</h3>
+  <ul>
+    <li><strong>Physical constants</strong>: e²/(4πε<sub>0</sub>) = ħcα = 1.43996 MeV fm, α = 1/137.036, 1 u = 931.494 MeV/c², k = 8.617333 × 10<sup>−5</sup> eV K<sup>−1</sup>. <a href="https://physics.nist.gov/cuu/Constants/" target="_blank" rel="noopener noreferrer">NIST CODATA values</a></li>
+    <li>The numerical formulas for E<sub>0</sub>, Δ, 2πη, τ and ν, and the tables at 15 MK, were recalculated in code; the derivations are shown in the Show answer boxes.</li>
+  </ul>
+  <h3>All source notes on this page</h3>
+  <ol class="source-note-index" data-source-note-index></ol>
+  <h3>Original course figures</h3>
+  <ul>
+    <li>Lecture 16 (printed pp. 145, 148, 150): reaction rates; Coulomb barrier; Maxwell–Boltzmann tail and tunnelling.</li>
+    <li>Lecture 17 (printed pp. 155, 157, 161, 164): Gamow factor; S-factor; Gamow peak; centroid.</li>
+    <li>Lecture 18 (printed pp. 168, 169, 172, 174, 176, 177, 180): Gamow peaks and charge; I<sub>max</sub>; width; temperature dependence; power law; electron screening.</li>
+    <li>Lecture 19 (printed pp. 186, 190): resonant reactions; Breit–Wigner formula.</li>
+    <li>Lecture 20 (printed pp. 196, 199, 201): resonance strength; low-energy resonances; Saha equation.</li>
+  </ul>
+</section>
+<p class="note">Course source: Prof. Anil Kumar Gourishetty, <em>Nuclear Astrophysics</em>, NPTEL, Module 04, Lectures 16–20. See the <a href="https://nptel.ac.in/courses/115107130" target="_blank" rel="noopener noreferrer">official NPTEL course page</a>.</p>
+</div>
+</main>
+<footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>WEEK 04 · NON-RESONANT AND RESONANT CHARGED-PARTICLE REACTIONS</span></footer>
+<script src="week4.js"></script>
+</body>
+</html>

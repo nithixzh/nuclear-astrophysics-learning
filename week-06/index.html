@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Week 06 | Helium Burning, Advanced Burning Stages and Nucleosynthesis Beyond Iron</title><link rel="stylesheet" href="../styles.css">
+<!-- Site icons and link previews (Task 29) -->
+<meta name="description" content="Week 6 of the NPTEL Nuclear Astrophysics course companion: Helium burning, advanced burning stages and nucleosynthesis beyond iron. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta name="theme-color" content="#080d18">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://nithixzh.github.io/nuclear-astrophysics-learning/week-06/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nuclear Astrophysics · NPTEL course companion">
+<meta property="og:title" content="Week 06 | Helium Burning, Advanced Burning Stages and Nucleosynthesis Beyond Iron"><meta property="og:url" content="https://nithixzh.github.io/nuclear-astrophysics-learning/week-06/">
+<meta property="og:description" content="Week 6 of the NPTEL Nuclear Astrophysics course companion: Helium burning, advanced burning stages and nucleosynthesis beyond iron. Lessons with original figures, worked examples and source notes from the lectures.">
+<meta property="og:image" content="https://nithixzh.github.io/nuclear-astrophysics-learning/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nuclear Astrophysics: an interactive companion to the NPTEL course, with lessons, assignments, a formula handbook, a glossary and a final assessment.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="week2-page week4-page week5-page week6-page"><a class="skip-link" href="#topic-content">Skip to the lesson</a>
+<header class="site-header"><a class="brand" href="../"><span class="brand-mark">✦</span> NUCLEAR ASTROPHYSICS</a><span class="header-note">WEEK 06 · NPTEL COURSE COMPANION</span><nav class="site-tools" aria-label="Search and glossary"><a class="st-link st-search" href="../search/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="st-label">Search</span></a><a class="st-link st-glossary" href="../glossary/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="st-label">Glossary</span></a></nav></header>
+
+<main class="lesson-wrap lesson-layout"><h1 class="sr-only">Week 06: Helium burning, advanced burning stages and nucleosynthesis beyond iron</h1><nav class="topic-nav" aria-label="Week 6 topics">
+<div class="topic-nav-heading">WEEK 06 CONTENT</div>
+<button class="topic-button active" data-topic-target="overview">Module overview</button>
+<button class="topic-button" data-topic-target="helium">Helium burning and red giants</button>
+<button class="topic-button" data-topic-target="be8">The mass gaps and ⁸Be</button>
+<button class="topic-button" data-topic-target="hoyle">The Hoyle state and the triple-alpha rate</button>
+<button class="topic-button" data-topic-target="measure">Measuring the triple-alpha process</button>
+<button class="topic-button" data-topic-target="survival">Survival of ¹²C: ¹²C(α,γ)¹⁶O</button>
+<button class="topic-button" data-topic-target="blocking">Blocking of helium burning and other reactions</button>
+<button class="topic-button" data-topic-target="carbon">Advanced burning and carbon burning</button>
+<button class="topic-button" data-topic-target="neon">Neon burning</button>
+<button class="topic-button" data-topic-target="oxysil">Oxygen and silicon burning</button>
+<button class="topic-button" data-topic-target="beyond">Beyond iron: the case for neutrons</button>
+<button class="topic-button" data-topic-target="macs">Neutron capture cross-sections at 30 keV</button>
+<button class="topic-button" data-topic-target="sr">The s- and r-processes</button>
+<button class="topic-button" data-topic-target="chart">Reading the chart: s-only, r-only and p-nuclei</button>
+<button class="topic-button" data-topic-target="references">References and source notes</button>
+<p class="topic-nav-hint">Choose a topic. Its lesson opens here.</p>
+</nav><div class="topic-content" id="topic-content">
+
+<!-- ============================================================ OVERVIEW -->
+<section class="outcomes topic-panel" data-topic="overview">
+<div class="eyebrow">WEEK 06 · MODULE 06</div>
+<h2 class="module-title">Helium burning, advanced burning stages and <span>nucleosynthesis beyond iron.</span></h2>
+<p>When hydrogen is exhausted in the core, helium burns next, and the triple-alpha process bridges the mass gaps at A = 5 and 8 to make carbon. This module follows the creation and survival of <sup>12</sup>C, the later burning stages of massive stars (carbon, neon, oxygen and silicon burning) up to the iron peak, and then the neutron-capture processes that build almost all the elements beyond iron: the s- and r-processes, with a brief look at the p-nuclei.</p>
+<p class="source-tag">SOURCE: PROF. ANIL KUMAR GOURISHETTY · NPTEL COURSE · MODULE 06, LECTURES 26–30 · TRANSCRIPT PRINTED PP. 267–311</p>
+<h2>By the end of this module you should be able to</h2>
+<ul>
+<li>Describe how helium burning starts in the core while hydrogen burns in a shell, and why the star becomes a red (super)giant.</li>
+<li>Explain the mass gaps at A = 5 and 8, why <sup>8</sup>Be is so short-lived, and how a small equilibrium population of <sup>8</sup>Be allows the triple-alpha process.</li>
+<li>Explain Hoyle's prediction of the 0<sup>+</sup> state of <sup>12</sup>C at 7.654 MeV, the resonant triple-alpha rate and its extreme temperature sensitivity.</li>
+<li>Explain why the triple-alpha process and <sup>12</sup>C(α,γ)<sup>16</sup>O cannot be measured directly, and which indirect methods are used.</li>
+<li>Explain why <sup>12</sup>C(α,γ)<sup>16</sup>O must proceed at a moderate rate, the role of sub-threshold resonances, and why helium burning stops at oxygen.</li>
+<li>Describe carbon, neon, oxygen and silicon burning: their main reactions, temperatures and products, and the role of stellar mass.</li>
+<li>Give the evidence that elements beyond iron are made by neutron captures, and explain the Maxwellian-averaged cross-section at kT ≈ 30 keV.</li>
+<li>Distinguish the s- and r-processes, classify nuclides as s-only, r-only, s+r or p, and write the abundance equations.</li>
+</ul>
+<h2>How to use this page</h2>
+<p>As before, the professor's original wording is <span class="src-flag" data-flag-ref="example">circled like this</span> wherever the transcript or a slide needs correcting or qualifying, with a numbered source note beside it. Material added to help explanation is labelled <span class="supp-tag">SUPPLEMENTARY</span>. Worked answers to the professor's questions are behind <em>Show answer</em> buttons. Most lessons have an animation or an interactive graph.</p>
+<aside class="source-note correction" id="note-example"><span class="source-note-badge">Example</span><div><strong>Correction</strong><p>A note shows what the lecture says, the checked value or formula, and how it was checked. All notes are collected under <em>References and source notes</em>.</p></div></aside>
+</section>
+
+<!-- ============================================================ 1. HELIUM BURNING -->
+<section class="lesson-card topic-panel" data-topic="helium" hidden>
+<div class="source-tag">LECTURE 26 · HELIUM BURNING AND RED GIANTS · PRINTED PP. 267–270</div>
+<h2>1. Helium burning and red giants</h2>
+<p>Nuclear reactions have driven the evolution of the universe and the synthesis of the elements since the Big Bang, which the lecture dates to <span class="src-flag" data-flag-ref="a1">“14.7 billion years ago”</span>.</p>
+<aside class="source-note correction" id="note-a1"><span class="source-note-badge">1</span><div><strong>Correction</strong><p>The age of the universe is 13.8 billion years (13.787 ± 0.020 × 10<sup>9</sup> years from the Planck satellite's measurements of the cosmic microwave background).</p><p class="source-note-ref">Source: Planck Collaboration, Astron. Astrophys. 641, A6 (2020).</p></div></aside>
+<p>The ash of hydrogen burning is helium. When hydrogen is exhausted in the core:</p>
+<ul>
+<li>The helium core contracts; its density and temperature rise until helium can burn.</li>
+<li>Hydrogen keeps burning in a <strong>shell</strong> around the core. The two processes go on at the same time.</li>
+<li>The outer layers expand, often to around 50 times the original radius, and the surface cools until its light shifts towards the red: the star becomes a <strong>red giant</strong> (for massive stars, a red supergiant).</li>
+</ul>
+<p>The core is now 98–99 % helium, so α-capture reactions are expected to dominate: α + α → <sup>8</sup>Be, then α + <sup>8</sup>Be → <sup>12</sup>C, and then α + <sup>12</sup>C → <sup>16</sup>O, α + <sup>16</sup>O → <sup>20</sup>Ne, α + <sup>20</sup>Ne → <sup>24</sup>Mg, α + <sup>24</sup>Mg → <sup>28</sup>Si. In reality, helium burning essentially stops at <sup>16</sup>O. The reasons are the subject of Lessons 2–6.</p>
+<figure class="lecture-figure"><img src="01-helium-burning.jpg" alt="Lecture slide: completion of hydrogen burning, initiation of helium burning at the core, hydrogen shell burning, expansion to a red supergiant, triple alpha process" loading="lazy"><figcaption>Helium burning. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 26 (printed p. 268).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> After core hydrogen exhaustion, the helium core contracts and heats until helium burns, while hydrogen burns in a shell and the envelope expands into a red giant. α-captures are expected to build C, O, Ne, Mg and Si, but helium burning in practice ends at oxygen.</div>
+</section>
+
+<!-- ============================================================ 2. MASS GAPS AND 8Be -->
+<section class="lesson-card topic-panel" data-topic="be8" hidden>
+<div class="source-tag">LECTURE 26 · THE MASS GAPS AND ⁸Be · PRINTED PP. 267–271</div>
+<h2>2. The mass gaps and <sup>8</sup>Be</h2>
+<p>There are no stable nuclei with mass number A = 5 or A = 8: these are the <strong>mass (stability) gaps</strong>. How are heavier elements made across them? Salpeter proposed a two-step process that needs no stable nucleus with A = 5 or 8:</p>
+<div class="equation">α + α ⇌ <sup>8</sup>Be &nbsp;&nbsp; then &nbsp;&nbsp; <sup>8</sup>Be + α → <sup>12</sup>C</div>
+<ul>
+<li><sup>8</sup>Be is unbound: its ground state lies only <strong>92 keV above the α + α threshold</strong> (binding energy per nucleon 7073 keV for <sup>4</sup>He and 7062.44 keV for <sup>8</sup>Be). It decays back into two α particles with a lifetime of the order of <strong>10<sup>−16</sup> s</strong>.</li>
+<li>The Gamow energy for α + α is E<sub>G</sub> ≈ 31.4 MeV, and the centroid of the Gamow peak is E<sub>0</sub> ≈ 83 keV × (T/10<sup>8</sup> K)<sup>2/3</sup>. So at T ≳ 10<sup>8</sup> K the Gamow peak reaches the 92 keV resonance and α + α fusion proceeds efficiently.</li>
+<li>At these temperatures the time an α particle takes to pass a <sup>8</sup>Be nucleus is about 10<sup>−19</sup> s, much shorter than the <sup>8</sup>Be lifetime. So before a <sup>8</sup>Be nucleus breaks up, there is a small but real chance that it captures another α. This is the turning point for making <sup>12</sup>C.</li>
+<li>Because formation and decay are both fast, a small <strong>equilibrium</strong> population of <sup>8</sup>Be builds up (the Saha equation of Week 4).</li>
+</ul>
+<div class="calc-widget" data-be8>
+  <div class="animation-heading"><strong>Calculator: how much ⁸Be is there in equilibrium?</strong><span>SAHA EQUATION · PURE HELIUM</span></div>
+  <p>Move the temperature and density of a pure-helium core. The equilibrium ratio of <sup>8</sup>Be to α particles is tiny, but it is enough for the next step.</p>
+  <div class="calc-grid">
+    <label><span>Temperature T (10<sup>8</sup> K)</span> <input type="range" min="0.5" max="3" step="0.01" value="1" data-be-t><output data-be-t-out></output></label>
+    <label><span>Density log<sub>10</sub> ρ (g cm<sup>−3</sup>)</span> <input type="range" min="3" max="7" step="0.05" value="5" data-be-r><output data-be-r-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>α particles per cm³</span><strong data-be-na></strong></div><div><span>Boltzmann factor e<sup>−92 keV/kT</sup></span><strong data-be-bz></strong></div><div><span>N(<sup>8</sup>Be)/N(α)</span><strong data-be-ratio></strong></div><div><span>Gamow peak E<sub>0</sub> (α + α)</span><strong data-be-e0></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> N(<sup>8</sup>Be)/N(α) = N<sub>α</sub>(2πħ²/μkT)<sup>3/2</sup> e<sup>−E<sub>R</sub>/kT</sup>, with μ = 2 u and E<sub>R</sub> = 91.84 keV; for two identical spin-0 α particles the spin and identical-particle factors cancel. At T = 10<sup>8</sup> K and ρ = 10<sup>5</sup> g cm<sup>−3</sup> this gives about 7 × 10<sup>−10</sup>: roughly one <sup>8</sup>Be nucleus per billion α particles. Source: C. E. Rolfs and W. S. Rodney, Cauldrons in the Cosmos, ch. 7.</p>
+</div>
+<figure class="lecture-figure"><img src="02-creation-of-carbon-12.jpg" alt="Lecture slide: creation of carbon-12, mass gaps at A equals 5 and 8, two-step process, beryllium-8 lifetime and ground state 92 keV above the alpha plus alpha threshold" loading="lazy"><figcaption>Creation of <sup>12</sup>C: the mass gaps and <sup>8</sup>Be. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 26 (printed p. 270).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Check the numbers: Gamow energy and Gamow peak for α + α. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span></p>
+  <ol class="derivation">
+    <li>E<sub>G</sub> = 2μc²(παZ<sub>1</sub>Z<sub>2</sub>)², with μc² = 2 × 931.5 MeV = 1863 MeV, α = 1/137.04 and Z<sub>1</sub>Z<sub>2</sub> = 4: παZ<sub>1</sub>Z<sub>2</sub> = 0.0917, so E<sub>G</sub> = 2 × 1863 × 0.00841 = 31.3 MeV.</li>
+    <li>E<sub>0</sub> = 0.122 (Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>9</sub>²)<sup>1/3</sup> MeV. At T<sub>9</sub> = 0.1: (16 × 2 × 0.01)<sup>1/3</sup> = 0.684, so E<sub>0</sub> = 83 keV, scaling as T<sup>2/3</sup>.</li>
+    <li>Width: Δ = 0.2368 (Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>9</sub><sup>5</sup>)<sup>1/6</sup> MeV = 62 keV at T<sub>9</sub> = 0.1. The window 83 ± 31 keV overlaps the 92 keV <sup>8</sup>Be resonance.</li>
+  </ol>
+</details>
+<div class="recap"><strong>Recap.</strong> No stable nuclei exist at A = 5 or 8. <sup>8</sup>Be lies 92 keV above α + α and lives ~10<sup>−16</sup> s, but at T ≳ 10<sup>8</sup> K a small equilibrium population (~10<sup>−9</sup> of the α particles) is maintained, and a <sup>8</sup>Be nucleus can capture a third α before breaking up.</div>
+</section>
+
+<!-- ============================================================ 3. HOYLE STATE -->
+<section class="lesson-card topic-panel" data-topic="hoyle" hidden>
+<div class="source-tag">LECTURE 26 · THE HOYLE STATE AND THE TRIPLE-ALPHA RATE · PRINTED PP. 271–274</div>
+<h2>3. The Hoyle state and the triple-alpha rate</h2>
+<p>The level scheme of <sup>12</sup>C has the 0<sup>+</sup> ground state, the first excited state (2<sup>+</sup>) at 4.44 MeV and a second excited state (0<sup>+</sup>) just above the α + <sup>8</sup>Be threshold, which lies at Q = 7.367 MeV. If <sup>12</sup>C were formed by ordinary non-resonant capture, the calculated carbon abundance would be far below what is observed. Hoyle suggested that agreement requires <sup>12</sup>C to be formed through a <strong>resonance</strong>: a state of <sup>12</sup>C close to the α + <sup>8</sup>Be threshold, at the energy where the Gamow peak of α + <sup>8</sup>Be lies (about 230–280 keV above threshold at the relevant temperatures). The state was then found experimentally. The lecture adds that Hoyle <span class="src-flag" data-flag-ref="b1">“won the noble prize”</span> for this suggestion.</p>
+<aside class="source-note correction" id="note-b1"><span class="source-note-badge">2</span><div><strong>Correction</strong><p>Fred Hoyle did not receive the Nobel Prize. The 1983 Nobel Prize in Physics went to William A. Fowler (whose group confirmed the state experimentally at Caltech, with Hoyle's prediction of 1953) and Subrahmanyan Chandrasekhar. Hoyle's omission is often noted as a famous oversight.</p><p class="source-note-ref">Source: NobelPrize.org, The Nobel Prize in Physics 1983.</p></div></aside>
+<p>This state is now called the <strong>Hoyle state</strong>. The lecture gives its excitation energy as <span class="src-flag" data-flag-ref="b2">“7.644 MeV”</span>.</p>
+<aside class="source-note correction" id="note-b2"><span class="source-note-badge">3</span><div><strong>Correction (value)</strong><p>The Hoyle state lies at 7.654 MeV (7654.07 ± 0.19 keV, the weighted average in the lecture's own table of measurements). It is therefore 7.654 − 7.367 = 0.288 MeV above the α + <sup>8</sup>Be threshold, and 0.379 MeV above the 3α threshold (7.275 MeV).</p><p class="source-note-ref">Source: Lecture 26 slide (printed p. 273); ENSDF evaluation for <sup>12</sup>C.</p></div></aside>
+<h3>The resonant rate</h3>
+<div class="equation">⟨σv⟩<sub><sup>8</sup>Be+α</sub> ∝ ωγ exp(−E<sub>R</sub>/kT), &nbsp;&nbsp; ωγ = ω Γ<sub>α</sub>Γ<sub>rad</sub>/Γ, &nbsp; Γ<sub>rad</sub> = Γ<sub>γ</sub> + Γ<sub>pair</sub>, &nbsp; Γ = Γ<sub>α</sub> + Γ<sub>γ</sub> + Γ<sub>pair</sub></div>
+<ul>
+<li>The Hoyle state is 0<sup>+</sup>, like the ground state, and a single-photon 0<sup>+</sup> → 0<sup>+</sup> transition is forbidden. It de-excites by a γ cascade through the 4.44 MeV state (7.654 → 4.44 → 0), or by emitting an e<sup>+</sup>e<sup>−</sup> pair (Γ<sub>pair</sub>).</li>
+<li>Almost always (Γ<sub>α</sub> ≫ Γ<sub>rad</sub>) the Hoyle state breaks up again into three α particles. There is an equilibrium α + α ⇌ <sup>8</sup>Be, α + <sup>8</sup>Be ⇌ <sup>12</sup>C*(7.654), with a very small leak to the ground state, about <strong>1 in 2500</strong>:</li>
+</ul>
+<div class="equation">3α ⇌ <sup>12</sup>C*(7.654 MeV) → <sup>12</sup>C(g.s.) + γγ (or e<sup>+</sup>e<sup>−</sup>)</div>
+<p>Combining the two Saha equilibria with the stellar rate equation gives the triple-alpha rate:</p>
+<div class="equation">r<sub>3α</sub> = N<sub>8Be</sub> N<sub>α</sub> ⟨σv⟩<sub>8Be+α</sub> = (N<sub>α</sub>³/2) 3<sup>3/2</sup> (2πħ²/M<sub>α</sub>kT)³ (ωγ/ħ) exp(−Q/kT)</div>
+<p>Here Q is the energy of the Hoyle state above three free α particles (379.4 keV) and ωγ ≈ Γ<sub>rad</sub> since Γ<sub>α</sub> ≫ Γ<sub>rad</sub>. The rate rises extremely steeply with temperature: near 10<sup>8</sup> K the energy production varies roughly as <strong>T<sup>41</sup></strong>.</p>
+<div class="science-animation" data-ta>
+  <div class="animation-heading"><strong>Animation: the triple-alpha process step by step</strong><span>SCHEMATIC · NOT TO SCALE IN TIME</span></div>
+  <p>Follow the α particles. <sup>8</sup>Be forms and breaks up again and again; once in a while it catches a third α. The Hoyle state almost always falls apart too; only about 1 in 2500 decays to the ground state of <sup>12</sup>C. The level diagram on the right follows each step.</p>
+  <svg viewBox="0 0 660 300" role="img" aria-label="Alpha particles fuse to beryllium-8, which breaks up and re-forms, captures a third alpha to form carbon-12 in the Hoyle state, which usually breaks up into three alphas but occasionally decays by two gamma rays to the ground state." class="chart-svg" data-ta-svg></svg>
+  <div class="animation-controls"><button type="button" data-ta-play>Play</button><button type="button" data-ta-prev>◀ Back</button><button type="button" data-ta-next>Next ▶</button><button type="button" data-ta-reset>Reset</button></div>
+  <div class="animation-readout" data-ta-readout></div>
+</div>
+<div class="science-animation" data-tw>
+  <div class="animation-heading"><strong>Explore: the Gamow window, the Hoyle resonance and the T<sup>41</sup> law</strong><span>α + ⁸Be · RESONANT RATE ∝ T<sup>−3</sup>e<sup>−Q/kT</sup></span></div>
+  <p>Top: the Gamow window of α + <sup>8</sup>Be and the Hoyle resonance (288 keV above the α + <sup>8</sup>Be threshold). Bottom: how the triple-alpha rate changes with temperature, relative to its value at 10<sup>8</sup> K (log scale).</p>
+  <svg viewBox="0 0 660 220" role="img" aria-label="Gamow window for alpha plus beryllium-8 as a bell curve, with the Hoyle resonance marked as a vertical line at 288 keV." class="chart-svg" data-tw-win></svg>
+  <svg viewBox="0 0 660 240" role="img" aria-label="Logarithm of the triple-alpha rate relative to its value at 100 million kelvin, rising steeply with temperature." class="chart-svg" data-tw-rate></svg>
+  <div class="calc-grid"><label><span>Temperature T (10<sup>8</sup> K)</span> <input type="range" min="0.5" max="3" step="0.01" value="1" data-tw-t><output data-tw-t-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Gamow peak E<sub>0</sub> ± Δ/2</span><strong data-tw-e0></strong></div><div><span>Rate relative to 10<sup>8</sup> K</span><strong data-tw-r></strong></div><div><span>Temperature exponent ν</span><strong data-tw-nu></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> Because the Hoyle resonance is very narrow (Γ ≈ 8.5 eV), its contribution is set by the Boltzmann factor e<sup>−Q/kT</sup> at the resonance energy, wherever the Gamow window lies. From r<sub>3α</sub> ∝ T<sup>−3</sup>e<sup>−Q/kT</sup>, the local exponent is ν = d ln r/d ln T = Q/kT − 3 = 44.0/T<sub>8</sub> − 3, which gives ν ≈ 41 at T<sub>8</sub> = 1. Gamow peak: E<sub>0</sub> = 0.122 (Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>9</sub>²)<sup>1/3</sup> MeV, Δ = 0.2368 (Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>9</sub><sup>5</sup>)<sup>1/6</sup> MeV, with Z<sub>1</sub>Z<sub>2</sub> = 8 and μ = 2.67.</p>
+</div>
+<figure class="lecture-figure"><img src="03-triple-alpha-rate.jpg" alt="Lecture slide: carbon-12 reaction rate from the resonant reaction formalism, resonance strength, total width, level scheme of carbon-12 and the triple alpha rate" loading="lazy"><figcaption>The resonant triple-alpha rate. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 26 (printed p. 271); level scheme after Rolfs and Rodney.</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Carbon forms through the 0<sup>+</sup> Hoyle state at 7.654 MeV, 288 keV above α + <sup>8</sup>Be and 379 keV above 3α. The state nearly always breaks back into 3α; about 1 in 2500 decays to the ground state by a γ cascade or pair emission. The rate is r<sub>3α</sub> ∝ N<sub>α</sub>³ T<sup>−3</sup> ωγ e<sup>−Q/kT</sup>, roughly T<sup>41</sup> near 10<sup>8</sup> K.</div>
+</section>
+
+<!-- ============================================================ 4. MEASUREMENT -->
+<section class="lesson-card topic-panel" data-topic="measure" hidden>
+<div class="source-tag">LECTURE 26 · MEASURING THE TRIPLE-ALPHA PROCESS · PRINTED PP. 273–275</div>
+<h2>4. Measuring the triple-alpha process</h2>
+<p>The quantities to measure are the Q-value (the excitation energy of the Hoyle state relative to three α particles, Q = (M<sub><sup>12</sup>C**</sub> − 3M<sub>α</sub>)c²) and the strength ωγ of the resonance. A direct measurement of <sup>8</sup>Be(α,γ)<sup>12</sup>C is impossible:</p>
+<ul>
+<li>With a lifetime of ~10<sup>−16</sup> s, no <sup>8</sup>Be target can be prepared.</li>
+<li>Even if it could, the direct γ transition from the Hoyle state to the ground state is forbidden (0<sup>+</sup> → 0<sup>+</sup>).</li>
+</ul>
+<p>So indirect measurements are used:</p>
+<ul>
+<li><strong>Inelastic scattering</strong>, for example <sup>12</sup>C(p,p′)<sup>12</sup>C*: a proton beam excites a <sup>12</sup>C target into its excited states, including the Hoyle state, which breaks up into three α particles. These are detected in coincidence with charged-particle detectors (surface-barrier or CsI detectors), and the count rate gives the properties of the triple-alpha process.</li>
+<li><strong>β decay of <sup>12</sup>B implanted in a solid-state detector</strong>: <sup>12</sup>B decays to states of <sup>12</sup>C, including the Hoyle state, and the break-up into three α particles is observed.</li>
+</ul>
+<p>The measured excitation energies, from several laboratories, average to 7654.07 keV; the Q-value relative to three α particles is given in the transcript as <span class="src-flag" data-flag-ref="b3">“379.38 MeV”</span>.</p>
+<aside class="source-note correction" id="note-b3"><span class="source-note-badge">4</span><div><strong>Correction (unit)</strong><p>The Q-value is 379.38 keV (0.379 MeV), as in the table on the slide: 7654.07 keV − 7274.7 keV (the 3α threshold in <sup>12</sup>C) = 379.4 keV. A value of hundreds of MeV is impossible for a light-nucleus resonance.</p><p class="source-note-ref">Source: Lecture 26 slide (printed p. 273), table after Rolfs and Rodney, Cauldrons in the Cosmos, p. 391.</p></div></aside>
+<figure class="lecture-figure"><img src="04-hoyle-state-measurements.jpg" alt="Lecture slide: Q value of the triple alpha process, beryllium-8 target impossible, indirect measurements by inelastic scattering and boron-12 implantation, table of measured excitation energies" loading="lazy"><figcaption>Measuring the Hoyle state. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 26 (printed p. 273).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>The questions that open Lecture 26. Show answer</summary>
+  <p><strong>Can <sup>12</sup>C be formed by helium burning in the ordinary (non-resonant) way, directly into its ground state?</strong> Not fast enough. The observed carbon abundance needs the resonant path through the Hoyle state; the direct capture rate into the ground state is far too small.</p>
+  <p><strong>Who bridges the mass gaps?</strong> The two-step triple-alpha process: an equilibrium population of <sup>8</sup>Be (Salpeter) captures a third α through the Hoyle resonance (Hoyle). No stable A = 5 or 8 nucleus is needed.</p>
+  <p><strong>Can the reaction be studied directly in the laboratory?</strong> No: there is no <sup>8</sup>Be target, and the Hoyle state cannot decay to the ground state by a single γ ray. Indirect methods, such as <sup>12</sup>C(p,p′) inelastic scattering and <sup>12</sup>B β decay, are used instead.</p>
+  <p><strong>Why must it happen in stars and not in the early universe?</strong> In the early universe the density and time available were far too small for the three-body process; the observed carbon must be made in stars.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> The triple-alpha process cannot be measured directly (no <sup>8</sup>Be target; 0<sup>+</sup> → 0<sup>+</sup> forbidden). The Hoyle state is studied indirectly, by <sup>12</sup>C(p,p′) with 3α coincidences and by <sup>12</sup>B β decay; E<sub>x</sub> = 7654.07 keV and Q = 379.4 keV.</div>
+</section>
+
+<!-- ============================================================ 5. SURVIVAL OF 12C -->
+<section class="lesson-card topic-panel" data-topic="survival" hidden>
+<div class="source-tag">LECTURE 27 · SURVIVAL OF ¹²C: ¹²C(α,γ)¹⁶O · PRINTED PP. 276–279</div>
+<h2>5. Survival of <sup>12</sup>C: <sup>12</sup>C(α,γ)<sup>16</sup>O</h2>
+<p><sup>12</sup>C is the fourth most abundant nucleus in the universe and <sup>16</sup>O the third, after hydrogen and helium; the carbon-to-oxygen ratio is about 0.6. Nearly all carbon is made by the triple-alpha process, and helium burning converts part of it into oxygen by <sup>12</sup>C(α,γ)<sup>16</sup>O. For the C/O ratio to come out near 0.6, this reaction must proceed at a <strong>moderate</strong> rate: if it were fast, carbon would be burned away; if it were very slow, almost no oxygen would be made.</p>
+<h3>No resonance in the Gamow window</h3>
+<ul>
+<li>The α + <sup>12</sup>C threshold in <sup>16</sup>O lies at 7.162 MeV. There is no resonance in the Gamow window even up to T<sub>9</sub> ≈ 2 (where E<sub>0</sub> ≈ 1.46 MeV), so there is no resonant enhancement as for <sup>12</sup>C.</li>
+<li>The nearest broad resonance is at E<sub>cm</sub> = 2.42 MeV (the 9.585 MeV, 1<sup>−</sup> state of <sup>16</sup>O, width about 400 keV), far above the Gamow window at helium-burning temperatures.</li>
+<li>Two states lie just <em>below</em> the threshold, by 45 keV (7.117 MeV, 1<sup>−</sup>) and 245 keV (6.917 MeV, 2<sup>+</sup>): <strong>sub-threshold resonances</strong>. Their high-energy tails reach into the Gamow window.</li>
+</ul>
+<p>The capture therefore proceeds by a mixture of mechanisms: non-resonant direct capture, capture into the tails of the sub-threshold resonances and of the broad 2.42 MeV resonance. At stellar energies the cross-section is expected to be about 10<sup>−17</sup> b, impossible to measure directly.</p>
+<div class="science-animation" data-ow>
+  <div class="animation-heading"><strong>Explore: where the Gamow window sits among the levels of ¹⁶O</strong><span>α + ¹²C · Z<sub>1</sub>Z<sub>2</sub> = 12</span></div>
+  <p>Energies are measured from the α + <sup>12</sup>C threshold (E<sub>cm</sub> = 0 at 7.162 MeV in <sup>16</sup>O). Move the temperature: the Gamow window stays far below the broad 2.42 MeV resonance; the dotted curves sketch the high-energy tails of the two sub-threshold states, which reach into the window.</p>
+  <svg viewBox="0 0 660 260" role="img" aria-label="Energy axis with the alpha plus carbon-12 threshold at zero, two sub-threshold levels just below it, a broad resonance at 2.42 MeV, and a Gamow window that moves to higher energies as the temperature rises." class="chart-svg" data-ow-svg></svg>
+  <div class="calc-grid"><label><span>Temperature T<sub>9</sub> (10<sup>9</sup> K)</span> <input type="range" min="0.1" max="2" step="0.01" value="0.2" data-ow-t><output data-ow-t-out></output></label></div>
+  <div class="calc-results" aria-live="polite"><div><span>Gamow peak E<sub>0</sub></span><strong data-ow-e0></strong></div><div><span>Window width Δ</span><strong data-ow-d></strong></div><div><span>Distance to the 2.42 MeV resonance</span><strong data-ow-dist></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> E<sub>0</sub> = 0.122 (Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>9</sub>²)<sup>1/3</sup> MeV and Δ = 0.2368 (Z<sub>1</sub>²Z<sub>2</sub>²μT<sub>9</sub><sup>5</sup>)<sup>1/6</sup> MeV with Z<sub>1</sub>Z<sub>2</sub> = 12 and μ = 3. Typical core helium burning is at T<sub>9</sub> ≈ 0.2, where E<sub>0</sub> ≈ 0.3 MeV. The heights of the curves are schematic.</p>
+</div>
+<h3>Why it is so hard to measure</h3>
+<ul>
+<li>Targets contain some <sup>13</sup>C, and <sup>13</sup>C(α,n)<sup>16</sup>O produces neutrons. The γ-ray background induced by these neutrons is larger than the tiny <sup>12</sup>C(α,γ)<sup>16</sup>O signal.</li>
+<li>Remedies: <strong>swap target and projectile</strong> (a <sup>12</sup>C beam on a helium gas target, inverse kinematics), and use highly enriched (high-purity) <sup>12</sup>C targets.</li>
+</ul>
+<figure class="lecture-figure"><img src="05-survival-of-carbon-12.jpg" alt="Lecture slide: carbon-12 is the fourth most abundant element, C to O ratio 0.6, helium burning of carbon at a moderate rate, no resonance in 12C(alpha,gamma)16O, level scheme of oxygen-16" loading="lazy"><figcaption>Survival of <sup>12</sup>C and the levels of <sup>16</sup>O. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 27 (printed p. 277).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="06-alpha-capture-on-carbon-12.jpg" alt="Lecture slide: other mechanisms, non-resonant direct capture, capture into the tails of nearby resonances, cross-section of about 10 to the minus 17 barn, challenges in measurement" loading="lazy"><figcaption>Mechanisms and measurement challenges for <sup>12</sup>C(α,γ)<sup>16</sup>O. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 27 (printed p. 278).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>At what rate must ¹²C(α,γ)¹⁶O proceed? Show answer</summary>
+  <p>Carbon is made only by the triple-alpha process, at a known rate. The same helium-burning core then destroys some of it by α capture. If <sup>12</sup>C(α,γ)<sup>16</sup>O were very fast (for example, through a resonance in the Gamow window, as for <sup>12</sup>C), nearly all carbon would end up as oxygen and C/O would be ≪ 1. If it were very slow, C/O would be ≫ 1. The observed C/O ≈ 0.6 requires a moderate rate, comparable to the rate at which the triple-alpha process makes carbon. Nature supplies this through the tails of the sub-threshold states rather than through a resonance.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> C/O ≈ 0.6 requires a moderate <sup>12</sup>C(α,γ)<sup>16</sup>O rate. There is no resonance in the Gamow window; the rate comes from direct capture and the tails of sub-threshold states (−45 and −245 keV) and of the 2.42 MeV resonance. σ ~ 10<sup>−17</sup> b at stellar energies; <sup>13</sup>C(α,n) neutron background and inverse kinematics are key experimental issues.</div>
+</section>
+
+<!-- ============================================================ 6. BLOCKING -->
+<section class="lesson-card topic-panel" data-topic="blocking" hidden>
+<div class="source-tag">LECTURE 27 · BLOCKING OF QUIESCENT HELIUM BURNING AND OTHER REACTIONS · PRINTED PP. 279–283</div>
+<h2>6. Blocking of helium burning and other reactions</h2>
+<h3>Why helium burning stops at oxygen</h3>
+<p>The next α capture, <sup>16</sup>O(α,γ)<sup>20</sup>Ne, has a low Q-value of 4.73 MeV. There is a state of <sup>20</sup>Ne at 4.97 MeV, just above the threshold, but it has spin and parity 2<sup>−</sup>, an <strong>unnatural parity</strong>: α + <sup>16</sup>O (both 0<sup>+</sup>) can only form states with parity (−1)<sup>J</sup>, so this state cannot be formed as a resonance. The other levels give resonances that are too weak or too narrow at the relevant energies, and direct capture has a cross-section below a nanobarn. There are no experimental data at stellar energies, and network calculations rely on theory. At higher temperatures (in very massive stars) this reaction becomes important; the slide states that at T<sub>9</sub> = 0.3 its rate exceeds that of <sup>12</sup>C(α,γ)<sup>16</sup>O.</p>
+<p>This is the <strong>blocking of quiescent helium burning</strong>: it is caused by the properties of the energy levels of <sup>20</sup>Ne.</p>
+<h3>Other helium-burning reactions</h3>
+<ul>
+<li><sup>14</sup>N, the main residue of the CNO cycle, makes up 1–2 % of the helium-burning core. <sup>14</sup>N(α,γ)<sup>18</sup>F was suggested as a trigger of helium flashes, but there is no evidence for this. It is important for making <sup>18</sup>O through the positron decay of <sup>18</sup>F.</li>
+<li>The fate of <sup>18</sup>O: <sup>18</sup>O(α,γ)<sup>22</sup>Ne (Q = 9.67 MeV) dominates at low temperature, the neutron-producing <sup>18</sup>O(α,n)<sup>21</sup>Ne (Q = −0.7 MeV) at high temperature.</li>
+<li><strong>Neutron sources</strong> for the s-process: <sup>13</sup>C(α,n)<sup>16</sup>O (Q = 2.21 MeV), with <sup>13</sup>C from <sup>12</sup>C(p,γ)<sup>13</sup>N(e<sup>+</sup>ν)<sup>13</sup>C, and <sup>22</sup>Ne(α,n)<sup>25</sup>Mg, the most attractive s-process neutron source among theorists, with <sup>22</sup>Ne from <sup>14</sup>N(α,γ)<sup>18</sup>F(e<sup>+</sup>ν)<sup>18</sup>O(α,γ)<sup>22</sup>Ne.</li>
+<li>Abundant <sup>14</sup>N may be a <strong>neutron poison</strong>: <sup>14</sup>N(n,p)<sup>14</sup>C (Q = 0.63 MeV) absorbs neutrons, and <sup>14</sup>C β-decays back to <sup>14</sup>N, which can absorb neutrons again.</li>
+</ul>
+<h3>Perspectives on helium burning</h3>
+<p>Three accidents of nuclear structure shape helium burning and our universe: the very small energy difference (92 keV) between <sup>8</sup>Be and two α particles; the Hoyle resonance in <sup>12</sup>C just above the α + <sup>8</sup>Be threshold; and the parity (and isospin) properties of the levels of <sup>20</sup>Ne, which block further α capture. Change either of the first two, and very little carbon or oxygen would be made.</p>
+<figure class="lecture-figure"><img src="07-blocking-of-helium-burning.jpg" alt="Lecture slide: blocking of quiescent helium burning, 16O(alpha,gamma)20Ne Q value 4.73 MeV, 4.97 MeV state of unnatural parity 2 minus, direct capture below nanobarns" loading="lazy"><figcaption>Blocking of quiescent helium burning. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 27 (printed p. 279).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="08-other-helium-burning-reactions.jpg" alt="Lecture slide: other helium burning reactions involving nitrogen-14, fluorine-18, oxygen-18, carbon-13 and neon-22" loading="lazy"><figcaption>Other helium-burning reactions. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 27 (printed p. 280).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="09-neutron-sources-in-helium-burning.jpg" alt="Lecture slide: neutron producer or neutron consumer, neon-22 alpha n reaction as the most attractive s-process neutron source" loading="lazy"><figcaption>Neutron producer or neutron consumer? <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 27 (printed p. 282).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="10-perspectives-on-helium-burning.jpg" alt="Lecture slide: perspectives on helium burning reactions, the small mass difference between two alphas and beryllium-8, the resonant state in carbon-12, parity and isospin" loading="lazy"><figcaption>Perspectives on helium burning. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 27 (printed p. 282).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Is ¹⁴N a neutron producer or a neutron consumer? Show answer</summary>
+  <p>Both, in different ways. Through <sup>14</sup>N(α,γ)<sup>18</sup>F(e<sup>+</sup>ν)<sup>18</sup>O(α,γ)<sup>22</sup>Ne it supplies the <sup>22</sup>Ne that later releases neutrons by <sup>22</sup>Ne(α,n)<sup>25</sup>Mg, so it is the raw material of a neutron source. But <sup>14</sup>N itself has a large cross-section for <sup>14</sup>N(n,p)<sup>14</sup>C, and <sup>14</sup>C decays back to <sup>14</sup>N, so wherever <sup>14</sup>N is abundant it keeps absorbing neutrons. This is why, before calling a reaction a major neutron source, one must check that the same environment does not absorb the neutrons again.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> <sup>16</sup>O(α,γ)<sup>20</sup>Ne is slow: low Q, the 4.97 MeV 2<sup>−</sup> state has unnatural parity, and direct capture is tiny; so helium burning stops at oxygen. <sup>14</sup>N leads to <sup>18</sup>O and <sup>22</sup>Ne; <sup>13</sup>C(α,n) and <sup>22</sup>Ne(α,n) are s-process neutron sources; <sup>14</sup>N(n,p) is a neutron poison.</div>
+</section>
+
+<!-- ============================================================ 7. CARBON BURNING -->
+<section class="lesson-card topic-panel" data-topic="carbon" hidden>
+<div class="source-tag">LECTURE 28 · ADVANCED BURNING STAGES AND CARBON BURNING · PRINTED PP. 284–290</div>
+<h2>7. Advanced burning and carbon burning</h2>
+<p>Nuclear astrophysics serves two goals: explaining stellar energy production and the synthesis of the elements. After hydrogen and helium burning come the <strong>advanced burning stages</strong>: carbon, neon, oxygen and silicon burning, all below the iron peak.</p>
+<ul>
+<li>Each burning stage turns the core into heavier, more tightly bound nuclei, and the nuclear energy released balances gravity.</li>
+<li>When a fuel is exhausted, thermal pressure no longer balances gravity; the core contracts, its density and temperature rise, and the ashes of the previous stage ignite.</li>
+<li>Whether a stage happens at all is decided by the <strong>mass</strong> of the star.</li>
+<li>The advanced stages are much shorter than hydrogen and helium burning, because of large energy losses to <strong>neutrinos</strong>, which grow with temperature.</li>
+<li>In the end the star either contracts to a white dwarf or explodes as a supernova, which ejects the heavy elements into interstellar space, where they mix into new stars.</li>
+</ul>
+<div class="science-animation" data-onion>
+  <div class="animation-heading"><strong>Animation: the burning stages of a 25 M<sub>☉</sub> star</strong><span>SCHEMATIC · LAYERS NOT TO SCALE</span></div>
+  <p>Step through the life of a massive star. Each time the core runs out of fuel it contracts, heats up and ignites the ash of the previous stage, while the old fuel keeps burning in a shell around it. Watch the temperatures rise and the durations shrink.</p>
+  <svg viewBox="0 0 660 330" role="img" aria-label="Cross-section of a massive star with concentric layers: hydrogen envelope, helium, carbon and oxygen, oxygen neon and magnesium, silicon and sulfur, and an iron core, built up stage by stage." class="chart-svg" data-onion-svg></svg>
+  <div class="animation-controls"><button type="button" data-onion-play>Play</button><button type="button" data-onion-prev>◀ Back</button><button type="button" data-onion-next>Next ▶</button><button type="button" data-onion-reset>Reset</button></div>
+  <div class="calc-results" aria-live="polite"><div><span>Stage</span><strong data-onion-stage></strong></div><div><span>Core temperature</span><strong data-onion-t></strong></div><div><span>Duration</span><strong data-onion-dur></strong></div></div>
+  <div class="animation-readout" data-onion-readout></div>
+  <p class="note anim-caveat"><strong>Please note:</strong> this animation is a simplified illustration, not an accurate stellar model. The layer sizes are not to scale (the real cores of the late stages are tiny compared with the envelope), and it leaves out, for example, convection and mixing, mass loss, shell flashes and how the sequence changes with stellar mass. Temperatures and durations are those of a 25 M<sub>☉</sub> model (LBNL Nuclear Science Wall Chart, after Woosley and Weaver). For the full picture, refer to C. Iliadis, <em>Nuclear Physics of Stars</em> (2nd ed., Wiley-VCH, 2015), chapter 5.</p>
+</div>
+<h3>Carbon burning</h3>
+<p>After helium burning the core consists of <sup>12</sup>C and <sup>16</sup>O, surrounded by a helium shell and envelope, and further out by hydrogen. Of the possible fusions C + C, C + O and O + O, <sup>12</sup>C + <sup>12</sup>C has the lowest Coulomb barrier, so carbon burns first. This is also the first fusion between two heavy nuclei in a star's life; the C/O ratio at this point decides much of the star's future.</p>
+<p>The compound nucleus <sup>24</sup>Mg is formed at an excitation energy of about 14 MeV (13.93 MeV), where there are many overlapping states. It decays through several channels:</p>
+<div class="table-scroll"><table class="data-table"><caption>Exit channels of ¹²C + ¹²C (Q-values from the slide and AME2020)</caption><thead><tr><th scope="col">Reaction</th><th scope="col">Q (keV)</th></tr></thead><tbody>
+<tr><th scope="row"><sup>12</sup>C(<sup>12</sup>C,p)<sup>23</sup>Na</th><td>2241</td></tr><tr><th scope="row"><sup>12</sup>C(<sup>12</sup>C,α)<sup>20</sup>Ne</th><td>4617</td></tr><tr><th scope="row"><sup>12</sup>C(<sup>12</sup>C,n)<sup>23</sup>Mg</th><td>−2599</td></tr><tr><th scope="row"><sup>12</sup>C(<sup>12</sup>C,γ)<sup>24</sup>Mg</th><td>13 933</td></tr><tr><th scope="row"><sup>12</sup>C(<sup>12</sup>C,<sup>8</sup>Be)<sup>16</sup>O</th><td>−205</td></tr></tbody></table></div>
+<p>The p and α channels dominate and release protons and α particles that react further; the neutron channel needs 2.6 MeV. Carbon burning takes place at T<sub>9</sub> ≈ 0.6–1.0 (depending on the mass of the star); explosive carbon burning at T<sub>9</sub> ≈ 1.8–2.5.</p>
+<h3>Which stars burn carbon?</h3>
+<p>The lecture connects this to the <span class="src-flag" data-flag-ref="c1">“Chandrasekhar limit … if mass of the star is less than 1.4 times that of mass of Sun … then the central core does not have enough temperature to ignite the carbon”</span>. Then the core keeps contracting, electron degeneracy pressure halts the collapse, and the star becomes a white dwarf, eventually cooling to a black dwarf. For stars above about 8–10 M<sub>☉</sub> the contracting core remains non-degenerate, and at T<sub>9</sub> ≈ 0.6 and ρ ≈ 3 × 10<sup>6</sup> g cm<sup>−3</sup> carbon ignites.</p>
+<aside class="source-note clarification" id="note-c1"><span class="source-note-badge">5</span><div><strong>Clarification</strong><p>The Chandrasekhar limit (≈ 1.4 M<sub>☉</sub>) is the maximum mass of a white dwarf supported by electron degeneracy pressure; it refers to the mass of the <em>core</em> (or white dwarf), not of the whole star. Stars of initial mass up to about 8 M<sub>☉</sub> lose their envelopes and leave carbon–oxygen white dwarfs below this limit, without igniting carbon; stars above about 8–10 M<sub>☉</sub> go on to burn carbon and the later fuels. The lecture's 8–10 M<sub>☉</sub> threshold is the one that applies to whole stars.</p><p class="source-note-ref">Source: R. Kippenhahn, A. Weigert and A. Weiss, Stellar Structure and Evolution, 2nd ed., Springer (2012).</p></div></aside>
+<figure class="lecture-figure"><img src="11-advanced-burning-stages.jpg" alt="Lecture slide: advanced burning stages background, prevention of collapse by nuclear energy, contraction and ignition of ashes, role of mass, neutrino emission, supernova" loading="lazy"><figcaption>Advanced burning stages: background. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 28 (printed p. 285).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="12-carbon-burning.jpg" alt="Lecture slide: carbon burning, concentric shells, carbon-oxygen ratio, first fusion between heavy nuclei, 12C plus 12C to 24Mg star, exit channels with Q values" loading="lazy"><figcaption>Carbon burning. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 28 (printed p. 287).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="13-carbon-burning-and-stellar-mass.jpg" alt="Lecture slide: carbon burning temperatures, explosive carbon burning, mass dependence and the Chandrasekhar limit, white dwarfs, non-degenerate cores above 8 to 10 solar masses" loading="lazy"><figcaption>Carbon burning and stellar mass. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 28 (printed p. 289).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Exhausted fuel → core contraction → ignition of the ashes, as long as the mass is large enough. <sup>12</sup>C + <sup>12</sup>C (lowest barrier) burns first via <sup>24</sup>Mg* (≈ 14 MeV), mainly to <sup>23</sup>Na + p and <sup>20</sup>Ne + α, at T<sub>9</sub> ≈ 0.6–1.0. Stars below ~8 M<sub>☉</sub> end as white dwarfs without carbon burning.</div>
+</section>
+
+<!-- ============================================================ 8. NEON BURNING -->
+<section class="lesson-card topic-panel" data-topic="neon" hidden>
+<div class="source-tag">LECTURE 28 · NEON BURNING · PRINTED PP. 290–291</div>
+<h2>8. Neon burning</h2>
+<p>At the end of core carbon burning, the core consists mainly of <sup>16</sup>O, <sup>20</sup>Ne, <sup>23</sup>Na and <sup>24</sup>Mg. One might expect oxygen to burn next, but neon does. At these temperatures either photodisintegration or the capture of light particles must start, and among these nuclei <sup>20</sup>Ne is the exception: it has a relatively small α-particle separation energy, <strong>4.73 MeV</strong>, while the others are inert against photodisintegration even at high temperatures.</p>
+<div class="equation"><sup>20</sup>Ne(γ,α)<sup>16</sup>O &nbsp;(Q = −4730 keV)</div>
+<p>The photodisintegration rate is hard to measure directly. Instead, one measures the reverse reaction, <sup>16</sup>O(α,γ)<sup>20</sup>Ne, for which α beams are easy to produce, and applies the <strong>reciprocity theorem</strong>. The slide gives the decay constant λ<sub>γ</sub>(<sup>20</sup>Ne) = 1.5 × 10<sup>−6</sup> s<sup>−1</sup>. The released α particles are captured at once:</p>
+<div class="equation eq-left"><sup>20</sup>Ne(α,γ)<sup>24</sup>Mg(α,γ)<sup>28</sup>Si &nbsp; (Q = 9316 keV and 9984 keV)<br><sup>23</sup>Na(α,p)<sup>26</sup>Mg(α,n)<sup>29</sup>Si &nbsp; (Q = 1821 keV and 34 keV)</div>
+<p>The net effect is a rearrangement: two <sup>20</sup>Ne become <sup>16</sup>O + <sup>24</sup>Mg, releasing energy. Neon burning takes place at T<sub>9</sub> ≈ 1.2–1.8; explosive neon burning at T<sub>9</sub> ≈ 2.5–3.</p>
+<figure class="lecture-figure"><img src="14-neon-burning.jpg" alt="Lecture slide: neon burning, photodisintegration of neon-20 with alpha separation energy 4.73 MeV, decay constant, alpha captures on neon-20 and magnesium-24, sodium-23 reactions, temperatures" loading="lazy"><figcaption>Neon burning. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 28 (printed p. 290); mass-fraction figure from C. Iliadis, Wiley-VCH.</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Neon burns before oxygen because <sup>20</sup>Ne has the smallest α separation energy (4.73 MeV): <sup>20</sup>Ne(γ,α)<sup>16</sup>O, then <sup>20</sup>Ne(α,γ)<sup>24</sup>Mg(α,γ)<sup>28</sup>Si. The photodisintegration rate comes from the reverse reaction through reciprocity. T<sub>9</sub> ≈ 1.2–1.8.</div>
+</section>
+
+<!-- ============================================================ 9. OXYGEN AND SILICON -->
+<section class="lesson-card topic-panel" data-topic="oxysil" hidden>
+<div class="source-tag">LECTURE 28 · OXYGEN AND SILICON BURNING · PRINTED PP. 291–293</div>
+<h2>9. Oxygen and silicon burning</h2>
+<h3>Oxygen burning</h3>
+<p>Near the end of core neon burning, the most abundant nuclei are <sup>16</sup>O, <sup>24</sup>Mg and <sup>28</sup>Si. The Coulomb barriers for <sup>16</sup>O + <sup>16</sup>O, <sup>16</sup>O + <sup>24</sup>Mg and <sup>16</sup>O + <sup>28</sup>Si are about 15, 21 and 24 MeV, so <sup>16</sup>O + <sup>16</sup>O burns next. The compound nucleus <sup>32</sup>S is formed at 16.5 MeV excitation, with many overlapping levels and many exit channels:</p>
+<div class="table-scroll"><table class="data-table"><caption>Exit channels of ¹⁶O + ¹⁶O (lecture slide)</caption><thead><tr><th scope="col">Reaction</th><th scope="col">Q (keV)</th></tr></thead><tbody>
+<tr><th scope="row"><sup>16</sup>O(<sup>16</sup>O,p)<sup>31</sup>P</th><td>7678</td></tr><tr><th scope="row"><sup>16</sup>O(<sup>16</sup>O,2p)<sup>30</sup>Si</th><td>381</td></tr><tr><th scope="row"><sup>16</sup>O(<sup>16</sup>O,α)<sup>28</sup>Si</th><td>9594</td></tr><tr><th scope="row"><sup>16</sup>O(<sup>16</sup>O,2α)<sup>24</sup>Mg</th><td>−390</td></tr><tr><th scope="row"><sup>16</sup>O(<sup>16</sup>O,d)<sup>30</sup>P</th><td>−2409</td></tr><tr><th scope="row"><sup>16</sup>O(<sup>16</sup>O,n)<sup>31</sup>S</th><td>1499</td></tr></tbody></table></div>
+<p>Neutrons are released directly by the (<sup>16</sup>O,n) channel and by photodisintegration of the deuterons from the (<sup>16</sup>O,d) channel, d(γ,n)p. Neutrons matter because they are the agents that build the elements beyond iron (Lessons 10–13). Oxygen burning takes place at T<sub>9</sub> ≈ 1.5–2.7; explosive oxygen burning at T<sub>9</sub> ≈ 3–4.</p>
+<h3>Silicon burning</h3>
+<p>The ashes of core oxygen burning are mainly <sup>28</sup>Si and <sup>32</sup>S. Direct fusion, <sup>28</sup>Si + <sup>28</sup>Si or <sup>28</sup>Si + <sup>32</sup>S, is far too unlikely: the Coulomb barriers are 38.7 MeV and 43.3 MeV. Instead, as in neon burning but on a much larger scale, a <strong>photodisintegration rearrangement</strong> takes place: photons knock out protons, neutrons and α particles, which are captured by other nuclei, gradually building up the most tightly bound nuclei around the <strong>iron peak</strong>. Silicon burning takes place at T<sub>9</sub> ≈ 2.8–4.1; explosive silicon burning at T<sub>9</sub> ≈ 4–5.</p>
+<div class="table-scroll"><table class="data-table"><caption>Summary of the advanced burning stages (temperatures from the lecture slides)</caption><thead><tr><th scope="col">Stage</th><th scope="col">Main process</th><th scope="col">Main products</th><th scope="col">T<sub>9</sub> (hydrostatic)</th><th scope="col">T<sub>9</sub> (explosive)</th></tr></thead><tbody>
+<tr><th scope="row">Carbon</th><td><sup>12</sup>C + <sup>12</sup>C</td><td><sup>20</sup>Ne, <sup>23</sup>Na, <sup>24</sup>Mg</td><td>0.6–1.0</td><td>1.8–2.5</td></tr>
+<tr><th scope="row">Neon</th><td><sup>20</sup>Ne(γ,α), then α captures</td><td><sup>16</sup>O, <sup>24</sup>Mg, <sup>28</sup>Si</td><td>1.2–1.8</td><td>2.5–3</td></tr>
+<tr><th scope="row">Oxygen</th><td><sup>16</sup>O + <sup>16</sup>O</td><td><sup>28</sup>Si, <sup>32</sup>S</td><td>1.5–2.7</td><td>3–4</td></tr>
+<tr><th scope="row">Silicon</th><td>Photodisintegration rearrangement</td><td>Iron-peak nuclei</td><td>2.8–4.1</td><td>4–5</td></tr>
+</tbody></table></div>
+<figure class="lecture-figure"><img src="15-oxygen-burning.jpg" alt="Lecture slide: oxygen burning, most abundant nuclei and Coulomb barriers, 16O plus 16O to sulfur-32 star at 16.5 MeV, exit channels with Q values, temperatures" loading="lazy"><figcaption>Oxygen burning. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 28 (printed p. 291); mass-fraction figure from C. Iliadis, Wiley-VCH.</span></figcaption></figure>
+<figure class="lecture-figure"><img src="16-silicon-burning.jpg" alt="Lecture slide: silicon burning, Coulomb barriers 38.7 and 43.27 MeV, photodisintegration rearrangement, temperatures" loading="lazy"><figcaption>Silicon burning. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 28 (printed p. 293); figure from C. Iliadis, Nuclear Physics of Stars.</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Check the Coulomb barriers for heavy-ion burning. Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> The lecture's values follow from V<sub>c</sub> = Z<sub>1</sub>Z<sub>2</sub>e²/R with e² = 1.44 MeV fm and R = 1.2 fm × (A<sub>1</sub><sup>1/3</sup> + A<sub>2</sub><sup>1/3</sup>):</p>
+  <ul>
+    <li><sup>16</sup>O + <sup>16</sup>O: R = 1.2 × 2 × 2.520 = 6.05 fm; V<sub>c</sub> = 64 × 1.44/6.05 = 15.2 MeV.</li>
+    <li><sup>28</sup>Si + <sup>28</sup>Si: R = 1.2 × 2 × 3.037 = 7.29 fm; V<sub>c</sub> = 196 × 1.44/7.29 = 38.7 MeV.</li>
+    <li><sup>28</sup>Si + <sup>32</sup>S: R = 1.2 × (3.037 + 3.175) = 7.45 fm; V<sub>c</sub> = 224 × 1.44/7.45 = 43.3 MeV.</li>
+  </ul>
+  <p>(Week 4 used 1.3 fm for light nuclei; the radius parameter is a convention, so barrier heights quoted in different sources can differ by about 10 %.)</p>
+</details>
+<div class="recap"><strong>Recap.</strong> <sup>16</sup>O + <sup>16</sup>O → <sup>32</sup>S* (16.5 MeV) with many channels, mainly <sup>28</sup>Si + α and <sup>31</sup>P + p, at T<sub>9</sub> ≈ 1.5–2.7; it also releases neutrons. Silicon burning is a photodisintegration rearrangement (Si + Si barriers ~39 MeV are too high) that ends at the iron peak, at T<sub>9</sub> ≈ 2.8–4.1.</div>
+</section>
+
+<!-- ============================================================ 10. BEYOND IRON -->
+<section class="lesson-card topic-panel" data-topic="beyond" hidden>
+<div class="source-tag">LECTURE 29 · NUCLEOSYNTHESIS BEYOND IRON: THE CASE FOR NEUTRONS · PRINTED PP. 294–299</div>
+<h2>10. Beyond iron: the case for neutrons</h2>
+<p>If charged-particle reactions and photodisintegration continued beyond the iron peak, the rising Coulomb barriers would make the abundance curve fall ever more steeply. Instead the observed abundances beyond iron fall <strong>much more slowly</strong> and are much higher than expected. So a different process must make them.</p>
+<ul>
+<li>The abundance data compiled by <strong>Suess and Urey</strong> (1956) show double peaks, labelled r and s, associated with the magic neutron numbers <strong>N = 50, 82 and 126</strong> (closed neutron shells of the shell model).</li>
+<li>These were explained in the classic 1957 papers of <strong>Burbidge, Burbidge, Fowler and Hoyle (B<sup>2</sup>FH)</strong> and, independently, of <strong>Cameron</strong>.</li>
+<li>Iron and other intermediate-mass nuclei act as <strong>seeds</strong>. Neutrons are captured one mass unit at a time, either slowly (s-process) or rapidly (r-process).</li>
+</ul>
+<h3>Five pieces of evidence for neutron captures</h3>
+<ol>
+<li>The structure of the abundance curve beyond iron (including the peaks at magic neutron numbers) cannot be explained without neutron captures.</li>
+<li>Large neutron fluxes are produced in stars (for example by <sup>13</sup>C(α,n) and <sup>22</sup>Ne(α,n)).</li>
+<li>Only a small fraction of the iron-peak nuclei (about 3 % according to the lecture) is needed as seeds, and these are available.</li>
+<li>Technetium, which has no stable isotope, is observed in red giant stars: it must be made there. The lecture places the <span class="src-flag" data-flag-ref="d1">“discovery of technetium in 1952”</span>.</li>
+<li>The heavy nuclei beyond iron have high neutron capture cross-sections, so they readily capture neutrons.</li>
+</ol>
+<aside class="source-note correction" id="note-d1"><span class="source-note-badge">6</span><div><strong>Correction</strong><p>Technetium was discovered in 1937 by C. Perrier and E. Segrè, in molybdenum irradiated in a cyclotron: it was the first artificially produced element. 1952 is the year P. W. Merrill identified technetium lines in the spectra of red giant (S-type) stars. That stellar detection is what supports neutron-capture nucleosynthesis: even the longest-lived technetium isotopes have half-lives of a few million years, far shorter than the ages of these stars, so the technetium must have been made inside them.</p><p class="source-note-ref">Source: C. Perrier and E. Segrè, J. Chem. Phys. 5, 712 (1937); P. W. Merrill, Science 115, 484 (1952).</p></div></aside>
+<p>Technetium on Earth: the lecture notes that, although textbooks say technetium does not occur naturally on Earth, P. K. Kuroda predicted in 1956 that natural nuclear reactors might once have operated, and later found traces of technetium (about 2 × 10<sup>−10</sup>) in African pitchblende. According to the lecture, <span class="src-flag" data-flag-ref="d2">“in 1962, a team of French scientists have confirmed the prediction of Kuroda … in the republic of Gabon”</span>. Today <sup>99m</sup>Tc (from the decay of <sup>99</sup>Mo) is widely used in medical diagnosis: its 6-hour half-life is long enough for preparation and injection, and short enough to give measurable activity with a brief radiation exposure.</p>
+<aside class="source-note correction" id="note-d2"><span class="source-note-badge">7</span><div><strong>Correction</strong><p>The natural nuclear reactors at Oklo, Gabon, were discovered in 1972, when French scientists of the Commissariat à l'énergie atomique found an unexplained deficit of <sup>235</sup>U in ore from the Oklo mine. They operated about 2 billion years ago. Kuroda's prediction dates from 1956; trace technetium in pitchblende was reported in 1961.</p><p class="source-note-ref">Source: P. K. Kuroda, J. Chem. Phys. 25, 781 (1956); IAEA, “Meet Oklo, the Earth's Two-billion-year-old only Known Natural Nuclear Reactor” (2018).</p></div></aside>
+<figure class="lecture-figure"><img src="17-abundance-curve-beyond-iron.jpg" alt="Lecture slide: abundance curve with expected steeper decline, observed slower decrease, Suess and Urey data, double r and s peaks at magic neutron numbers 50, 82 and 126" loading="lazy"><figcaption>The abundance curve beyond iron. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 29 (printed p. 295).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="18-neutron-capture-hypothesis.jpg" alt="Lecture slide: intermediate mass nuclei as seeds, steps of one mass unit, slow or rapid rate, features supporting the hypothesis including technetium" loading="lazy"><figcaption>The neutron-capture hypothesis and its evidence. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 29 (printed p. 297).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Beyond iron the abundances fall far more slowly than charged-particle reactions could explain. Neutron captures on iron seeds, slow (s) or rapid (r), explain the curve, including the double peaks at N = 50, 82, 126 (B<sup>2</sup>FH and Cameron, 1957). Evidence: abundance structure, stellar neutron sources, available seeds, technetium in red giants, large capture cross-sections.</div>
+</section>
+
+<!-- ============================================================ 11. MACS -->
+<section class="lesson-card topic-panel" data-topic="macs" hidden>
+<div class="source-tag">LECTURE 29 · NEUTRON CAPTURE CROSS-SECTIONS AT 30 keV · PRINTED PP. 299–302</div>
+<h2>11. Neutron capture cross-sections at 30 keV</h2>
+<p>To describe neutron-capture nucleosynthesis quantitatively we need the capture cross-sections, the reaction mechanisms and time scales, the temperatures, the neutron sources and fluxes, and the astrophysical sites.</p>
+<ul>
+<li>Neutrons released with various energies are thermalised by elastic scattering in about 10<sup>−11</sup> s and then follow the Maxwell–Boltzmann distribution (Week 5).</li>
+<li>For σ ∝ 1/v, σv is constant: σv = σ<sub>T</sub>v<sub>T</sub>, where v<sub>T</sub> = (2kT/μ)<sup>1/2</sup> is the thermal velocity and σ<sub>T</sub> the cross-section at that velocity. Then ⟨σv⟩ = ⟨σ⟩v<sub>T</sub>, with an averaged cross-section ⟨σ⟩ = σ<sub>T</sub>.</li>
+<li>This also holds approximately for σ ∝ 1/v², for which ⟨σ⟩ = 1.13 σ<sub>T</sub>.</li>
+<li>For the s-process, T<sub>9</sub> ≈ 0.1–0.6 and kT ≈ 30 keV. The energy-averaged capture cross-section is found to be relatively independent of temperature between 10 and 100 keV, so <strong>30 keV</strong> became the standard energy at which capture cross-sections are quoted.</li>
+</ul>
+<p>For a wider temperature range (the r-process) σ(E) must be measured over a wide energy range and folded numerically with the Maxwell–Boltzmann distribution, giving the <strong>Maxwellian-averaged cross-section</strong> (MACS):</p>
+<div class="equation">⟨σ⟩ = ⟨σv⟩/v<sub>T</sub> = (2/√π) (kT)<sup>−2</sup> ∫₀<sup>∞</sup> σ(E) E exp(−E/kT) dE</div>
+<h3>Measurements for the s-process</h3>
+<p>Neutron energies from about 1 to 300 keV are needed. The most widely used facilities are LINACs (electron linear accelerators) and Van de Graaff accelerators. A neutron beam cannot be accelerated directly; at a LINAC a pulsed, high-power electron beam strikes a heavy-metal target, producing bremsstrahlung photons that release neutrons by (γ,n) reactions.</p>
+<figure class="lecture-figure"><img src="19-neutron-capture-cross-section.jpg" alt="Lecture slide: neutron capture cross section, thermalization, Maxwell-Boltzmann distribution, 1 over v dependence, s-process temperatures and 30 keV, averaged cross section 1.13 sigma T" loading="lazy"><figcaption>Neutron capture cross-sections. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 29 (printed p. 300).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="20-maxwellian-averaged-cross-section.jpg" alt="Lecture slide: Maxwellian averaged cross section folded with the Maxwell-Boltzmann distribution, measurements for the s-process with LINAC and Van de Graaff accelerators" loading="lazy"><figcaption>Maxwellian-averaged cross-section and s-process measurements. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 29 (printed p. 301).</span></figcaption></figure>
+<details class="physics-note show-answer"><summary>Why 30 keV, and where does 1.13 come from? Show answer</summary>
+  <p><span class="supp-tag">SUPPLEMENTARY</span> <strong>Why 30 keV.</strong> s-process temperatures (T<sub>9</sub> ≈ 0.1–0.6) correspond to kT ≈ 8–50 keV. Since the averaged cross-section changes little between 10 and 100 keV, a single, convenient reference energy, kT = 30 keV (T ≈ 3.5 × 10<sup>8</sup> K), is used to tabulate and compare capture cross-sections.</p>
+  <p><strong>The factor 1.13.</strong> For σ = C/v², σv = C/v, so ⟨σv⟩ = C⟨1/v⟩. For a Maxwell–Boltzmann distribution, ⟨1/v⟩ = (2/√π)/v<sub>T</sub>. Then ⟨σ⟩ = ⟨σv⟩/v<sub>T</sub> = (2/√π) C/v<sub>T</sub>² = (2/√π)σ<sub>T</sub> = 1.128 σ<sub>T</sub>. For σ = C/v, ⟨σv⟩ = C exactly, so ⟨σ⟩ = σ<sub>T</sub>.</p>
+</details>
+<div class="recap"><strong>Recap.</strong> For thermalised neutrons with σ ∝ 1/v, ⟨σv⟩ = σ<sub>T</sub>v<sub>T</sub>; even for 1/v², ⟨σ⟩ ≈ 1.13σ<sub>T</sub>. Capture cross-sections are quoted as Maxwellian averages at kT = 30 keV, typical of the s-process; they are measured at LINACs, using (γ,n) neutron production, and at Van de Graaff accelerators.</div>
+</section>
+
+<!-- ============================================================ 12. S AND R -->
+<section class="lesson-card topic-panel" data-topic="sr" hidden>
+<div class="source-tag">LECTURE 30 · THE s- AND r-PROCESSES · PRINTED PP. 303–306, 309–310</div>
+<h2>12. The s- and r-processes</h2>
+<p>Proton captures on light nuclei produce proton-rich nuclei; neutron captures produce neutron-rich nuclei. In an (n,γ) reaction a nucleus (Z, A) becomes (Z, A + 1). If (Z, A + 1) is stable, it captures another neutron; if it is unstable, what happens next depends on two quantities: the <strong>neutron flux</strong> and the <strong>lifetime of the unstable nucleus</strong>.</p>
+<h3>The s-process (slow)</h3>
+<ul>
+<li>τ<sub>nγ</sub> ≫ τ<sub>β</sub> (λ<sub>nγ</sub> ≪ λ<sub>β</sub>): an unstable nucleus β-decays before it can capture another neutron. The path follows the <strong>valley of β stability</strong>.</li>
+<li>It makes more than half of the elements beyond iron. Site: <strong>AGB stars</strong>, the late phase of low- and intermediate-mass stars (about 0.6–10 M<sub>☉</sub>).</li>
+<li>It starts from <sup>56</sup>Fe seeds and ends at <sup>209</sup>Bi: beyond it, the unstable nuclei formed decay by α emission (<sup>209</sup>Bi(n,γ)<sup>210</sup>Bi → <sup>210</sup>Po → <sup>206</sup>Pb + α), sending material back.</li>
+</ul>
+<h3>The r-process (rapid)</h3>
+<ul>
+<li>τ<sub>nγ</sub> ≪ τ<sub>β</sub> (λ<sub>nγ</sub> ≫ λ<sub>β</sub>): with a very high neutron flux, unstable nuclei capture neutrons before they can decay. The path runs towards the <strong>neutron drip line</strong>.</li>
+<li>Conditions: T &gt; 1 GK and N<sub>n</sub> ≳ 10<sup>21</sup> cm<sup>−3</sup> (slide). When the neutron flux ends, the very neutron-rich nuclei undergo successive β<sup>−</sup> decays along isobaric chains until they reach the first stable isobar: these are the r-nuclei.</li>
+<li>Sites: low-mass supernovae, type II (core-collapse) supernovae and neutron-star mergers.</li>
+</ul>
+<div class="calc-widget" data-branch>
+  <div class="animation-heading"><strong>Calculator: capture or decay?</strong><span>λ<sub>nγ</sub> = N<sub>n</sub>⟨σ⟩v<sub>T</sub> · λ<sub>β</sub> = ln 2/T<sub>1/2</sub></span></div>
+  <p>An unstable nucleus can either capture another neutron or β-decay. Choose the nucleus and the neutron density and see which wins.</p>
+  <div class="calc-presets" role="group" aria-label="Unstable nucleus"><button type="button" data-br-nuc="i128" class="active"><sup>128</sup>I (25 min)</button><button type="button" data-br-nuc="gd159"><sup>159</sup>Gd (18.5 h)</button><button type="button" data-br-nuc="tb160"><sup>160</sup>Tb (72 d)</button><button type="button" data-br-nuc="tc99"><sup>99</sup>Tc (2.1 × 10<sup>5</sup> yr)</button></div>
+  <div class="calc-grid">
+    <label><span>Neutron density log<sub>10</sub> N<sub>n</sub> (cm<sup>−3</sup>)</span> <input type="range" min="6" max="24" step="0.1" value="8" data-br-n><output data-br-n-out></output></label>
+    <label><span>Capture cross-section ⟨σ⟩ at 30 keV (b)</span> <input type="range" min="0.01" max="3" step="0.01" value="1" data-br-s><output data-br-s-out></output></label>
+  </div>
+  <div class="calc-results" aria-live="polite"><div><span>Mean time to capture a neutron</span><strong data-br-tn></strong></div><div><span>Mean β-decay lifetime</span><strong data-br-tb></strong></div><div><span>Fraction that captures</span><strong data-br-f></strong></div><div><span>Behaviour</span><strong data-br-v></strong></div></div>
+  <p class="note"><span class="supp-tag">SUPPLEMENTARY</span> v<sub>T</sub> = (2kT/m<sub>n</sub>)<sup>1/2</sup> = 2.40 × 10<sup>8</sup> cm s<sup>−1</sup> at kT = 30 keV. Typical s-process neutron densities are about 10<sup>7</sup>–10<sup>11</sup> cm<sup>−3</sup>; r-process densities exceed 10<sup>20</sup> cm<sup>−3</sup>. The cross-section slider sets the same ⟨σ⟩ for every nucleus; real values differ from nucleus to nucleus. Half-lives from ENSDF.</p>
+</div>
+<h3>Abundance equations</h3>
+<p>s-process: the abundance N<sub>s</sub>(A) of an s-nucleus is destroyed by neutron capture and fed by capture on its lighter neighbour:</p>
+<div class="equation">dN<sub>s</sub>(A)/dt = −N<sub>n</sub>N<sub>s</sub>(A)⟨σv⟩<sub>A</sub> + N<sub>n</sub>N<sub>s</sub>(A − 1)⟨σv⟩<sub>A−1</sub></div>
+<p>r-process (T &gt; 1 GK, N<sub>n</sub> ≳ 10<sup>21</sup> cm<sup>−3</sup>): the slide writes</p>
+<div class="equation">dN(Z,A)/dt = −N<sub>n</sub>N(Z,A)⟨σv⟩<sub>Z,A</sub> + N(Z,A+1)λ<sub>γ</sub>(Z,A+1)</div>
+<p>where λ<sub>γ</sub>(Z,A+1) is the photodisintegration constant of the nucleus (Z,A+1). The slide's equation is <span class="src-flag" data-flag-ref="e1">a shortened form</span>.</p>
+<aside class="source-note clarification" id="note-e1"><span class="source-note-badge">8</span><div><strong>Clarification</strong><p>The complete equation also contains production by neutron capture on (Z, A − 1) and destruction by photodisintegration of (Z, A) itself, plus β decay terms:</p><p>dN(Z,A)/dt = N<sub>n</sub>N(Z,A−1)⟨σv⟩<sub>Z,A−1</sub> − N<sub>n</sub>N(Z,A)⟨σv⟩<sub>Z,A</sub> + N(Z,A+1)λ<sub>γ</sub>(Z,A+1) − N(Z,A)λ<sub>γ</sub>(Z,A) + β-decay terms.</p><p>At the high temperatures and neutron densities of the r-process, (n,γ) and (γ,n) reach equilibrium along each isotopic chain, and the path waits at nuclei where β decay must occur (“waiting points”), often at magic neutron numbers.</p><p class="source-note-ref">Source: C. Iliadis, Nuclear Physics of Stars, 2nd ed. (2015), ch. 5.6; C. E. Rolfs and W. S. Rodney, Cauldrons in the Cosmos, ch. 9.</p></div></aside>
+<figure class="lecture-figure"><img src="21-s-process.jpg" alt="Lecture slide: s-process, capture of neutrons produces neutron-rich nuclei, neutron flux and lifetime decide, tau n gamma much greater than tau beta follows the valley of beta stability, AGB stars" loading="lazy"><figcaption>The s-process. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 30 (printed p. 304).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="22-r-process.jpg" alt="Lecture slide: r-process when tau n gamma much less than tau beta, towards the neutron drip line, successive beta decays along isobaric chains, astrophysical sites" loading="lazy"><figcaption>The r-process. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 30 (printed p. 305).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="25-abundance-evolution.jpg" alt="Lecture slide: abundance evolution equations for the s-process and the r-process" loading="lazy"><figcaption>Abundance evolution for the s- and r-processes. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 30 (printed p. 309).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> Neutron flux and β lifetime decide the path. s-process: τ<sub>nγ</sub> ≫ τ<sub>β</sub>, along the valley of stability, <sup>56</sup>Fe → <sup>209</sup>Bi, in AGB stars. r-process: τ<sub>nγ</sub> ≪ τ<sub>β</sub>, T &gt; 1 GK, very high N<sub>n</sub>, towards the drip line, then β<sup>−</sup> decays to stable r-nuclei; supernovae and neutron-star mergers.</div>
+</section>
+
+<!-- ============================================================ 13. CHART -->
+<section class="lesson-card topic-panel" data-topic="chart" hidden>
+<div class="source-tag">LECTURE 30 · READING THE CHART: s-ONLY, r-ONLY AND p-NUCLEI · PRINTED PP. 305–310</div>
+<h2>13. Reading the chart: s-only, r-only and p-nuclei</h2>
+<p>On the chart of nuclides (Z upwards, N to the right) an (n,γ) reaction moves one step right, and a β<sup>−</sup> decay one step up and one step left (Z + 1, N − 1), along a line of constant A.</p>
+<h3>An s-path: from iodine to caesium</h3>
+<p><sup>127</sup>I (stable) captures a neutron to give <sup>128</sup>I, which β-decays to <sup>128</sup>Xe. The stable xenon isotopes then capture neutrons one after another (<sup>128</sup>Xe → <sup>129</sup>Xe → <sup>130</sup>Xe → <sup>131</sup>Xe → <sup>132</sup>Xe) until <sup>133</sup>Xe, which β-decays to <sup>133</sup>Cs. Nuclei with very long half-lives behave like stable ones here, because they also have time to capture neutrons.</p>
+<h3>Classifying nuclides: the gadolinium–terbium–dysprosium example</h3>
+<p>The lecture's example begins with gadolinium, which it describes as <span class="src-flag" data-flag-ref="f1">“Gadolinium-156. It has extremely high neutron capture cross sections”</span>, used in thermal-neutron detectors.</p>
+<aside class="source-note correction" id="note-f1"><span class="source-note-badge">9</span><div><strong>Correction</strong><p>The very large thermal-neutron capture cross-sections belong to <sup>157</sup>Gd (about 254 000 b, the largest of any stable nucleus) and <sup>155</sup>Gd (about 61 000 b). <sup>156</sup>Gd captures thermal neutrons only weakly (about 2 b). Natural gadolinium, dominated by the <sup>157</sup>Gd contribution, is what makes Gd-based detectors and Gd-doped scintillators effective.</p><p class="source-note-ref">Source: S. F. Mughabghab, Atlas of Neutron Resonances, 6th ed. (2018); IAEA/NNDC thermal cross-section data.</p></div></aside>
+<ul>
+<li><strong>s-path:</strong> <sup>156</sup>Gd → <sup>157</sup>Gd → <sup>158</sup>Gd → <sup>159</sup>Gd, which β-decays (18.5 h) to <sup>159</sup>Tb → <sup>160</sup>Tb, which β-decays to <sup>160</sup>Dy → <sup>161</sup>Dy → <sup>162</sup>Dy → …</li>
+<li><strong>r-decays:</strong> after the r-process, β<sup>−</sup> decays along each isobar stop at the first stable nucleus they reach: A = 156, 157, 158 stop at Gd; A = 159 at <sup>159</sup>Tb; A = 160 at <sup>160</sup>Gd; A = 161 and 162 at <sup>161</sup>Dy and <sup>162</sup>Dy.</li>
+<li><strong><sup>160</sup>Gd is r-only:</strong> the s-path cannot reach it, because the unstable <sup>159</sup>Gd decays before it can capture a neutron.</li>
+<li><strong><sup>160</sup>Dy is s-only:</strong> it is <em>shielded</em> from the r-process by the stable isobar <sup>160</sup>Gd, at which the A = 160 decay chain stops.</li>
+<li><strong><sup>158</sup>Dy is neither s nor r:</strong> it lies on the neutron-deficient side, is shielded by <sup>158</sup>Gd, and the s-path does not pass through it. Such nuclei are <strong>p-nuclei</strong>.</li>
+</ul>
+<div class="science-animation" data-chart>
+  <div class="animation-heading"><strong>Animation: the s-path and the r-decays on the chart of nuclides</strong><span>Gd · Tb · Dy · N = 91–98</span></div>
+  <p>Stable nuclei are solid boxes; unstable ones are dashed. Play the s-process: the nucleus moves right by neutron capture and up-left by β<sup>−</sup> decay. Then play the r-process decays: neutron-rich nuclei arrive from the lower right and decay along their isobars until they hit a stable nucleus. Finally, show the classification.</p>
+  <div class="calc-presets" role="group" aria-label="Process"><button type="button" data-ch-mode="s" class="active">s-process path</button><button type="button" data-ch-mode="r">r-process decays</button><button type="button" data-ch-mode="class">Classification</button></div>
+  <svg viewBox="0 0 660 330" role="img" aria-label="Section of the chart of nuclides for gadolinium, terbium and dysprosium. The s-process path moves right by neutron capture and up-left by beta decay; r-process decays arrive diagonally from the lower right and stop at the first stable isobar." class="chart-svg" data-ch-svg></svg>
+  <div class="animation-controls"><button type="button" data-ch-play>Play</button><button type="button" data-ch-reset>Reset</button></div>
+  <div class="animation-readout" data-ch-readout></div>
+</div>
+<h3>p-nuclei</h3>
+<p>About 35 neutron-deficient nuclides cannot be made by either the s- or the r-process. Cameron called them “excluded” nuclides (1957); today they are called <strong>p-nuclei</strong>. The lecture says they lie <span class="src-flag" data-flag-ref="f2">“between 28 and 60 in terms of atomic number”</span>, as the neutron-deficient isotopes of the elements from selenium to mercury.</p>
+<aside class="source-note correction" id="note-f2"><span class="source-note-badge">10</span><div><strong>Correction</strong><p>Selenium to mercury means atomic numbers <strong>Z = 34 to 80</strong>: the 35 p-nuclei run from <sup>74</sup>Se to <sup>196</sup>Hg. (The slide's “Z = 28 to Z = 80” and the transcript's “28 and 60” both disagree with this range.)</p><p class="source-note-ref">Source: M. Arnould and S. Goriely, Phys. Rep. 384, 1 (2003), “The p-process of stellar nucleosynthesis: astrophysics and nuclear physics status”.</p></div></aside>
+<p>Their abundances are about 10–1000 times lower than those of the neighbouring s- and r-nuclei. Their origin is still not fully understood; the main site is thought to be type II supernovae. They matter little for energy production but are important for nucleosynthesis.</p>
+<figure class="lecture-figure"><img src="23-s-and-r-paths.jpg" alt="Lecture slide: chart of nuclides with the s-process path along the valley of stability and the r-process path near the neutron drip line" loading="lazy"><figcaption>The s- and r-process paths on the chart of nuclides. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 30 (printed p. 306).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="24-s-and-r-designation.jpg" alt="Lecture slide with handwritten notes: designation of gadolinium, terbium and dysprosium isotopes as s, r or p nuclei" loading="lazy"><figcaption>Designating nuclides as s, r or p. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 30 (printed p. 307).</span></figcaption></figure>
+<figure class="lecture-figure"><img src="26-p-process.jpg" alt="Lecture slide: p-process, excluded isotopes, neutron-deficient isotopes from selenium to mercury, 35 p-nuclei" loading="lazy"><figcaption>The p-nuclei. <span>Source: Prof. Anil Kumar Gourishetty, NPTEL Nuclear Astrophysics, Lecture 30 (printed p. 310).</span></figcaption></figure>
+<div class="recap"><strong>Recap.</strong> (n,γ) moves right, β<sup>−</sup> up-left. A stable nucleus reached only by r-decays and bypassed by the s-path is r-only (<sup>160</sup>Gd); one shielded from r-decays by a stable isobar but on the s-path is s-only (<sup>160</sup>Dy); neutron-deficient nuclei reached by neither are p-nuclei (<sup>158</sup>Dy; 35 in all, <sup>74</sup>Se–<sup>196</sup>Hg). Next week: experimental techniques.</div>
+</section>
+
+<!-- ============================================================ REFERENCES -->
+<section class="lesson-card topic-panel" data-topic="references" hidden>
+  <div class="source-tag">FURTHER READING · SOURCE NOTES</div>
+  <h2>References and source notes</h2>
+  <h3>Mentioned in the lectures</h3>
+  <ul>
+    <li><strong>★ PROFESSOR RECOMMENDS</strong> · E. M. Burbidge, G. R. Burbidge, W. A. Fowler and F. Hoyle (1957). “Synthesis of the Elements in Stars.” <em>Rev. Mod. Phys.</em> 29, 547. <a href="https://doi.org/10.1103/RevModPhys.29.547" target="_blank" rel="noopener noreferrer">DOI: 10.1103/RevModPhys.29.547</a></li>
+    <li><strong>★ PROFESSOR RECOMMENDS</strong> · A. G. W. Cameron (1957). “Nuclear Reactions in Stars and Nucleogenesis.” <em>Publ. Astron. Soc. Pac.</em> 69, 201. <a href="https://doi.org/10.1086/127051" target="_blank" rel="noopener noreferrer">DOI: 10.1086/127051</a></li>
+    <li>C. E. Rolfs &amp; W. S. Rodney (1988). <em>Cauldrons in the Cosmos: Nuclear Astrophysics.</em> University of Chicago Press. Chapters 7–9 (helium burning, advanced burning, neutron-capture processes); source of the Hoyle-state table.</li>
+    <li>C. Iliadis (2015). <em>Nuclear Physics of Stars</em>, 2nd edition. Wiley-VCH. Chapter 5; source of the advanced-burning figures.</li>
+  </ul>
+  <h3>Additional sources used to check this page</h3>
+  <ul>
+    <li><strong>Planck Collaboration (2020)</strong>, Astron. Astrophys. 641, A6: age of the universe.</li>
+    <li><strong>NobelPrize.org</strong>: The Nobel Prize in Physics 1983. <a href="https://www.nobelprize.org/prizes/physics/1983/summary/" target="_blank" rel="noopener noreferrer">nobelprize.org</a></li>
+    <li><strong>LBNL Nuclear Science Wall Chart</strong>, “The ABC's of Nuclear Science”, ch. 10, Table 10-1: burning stages of a 25 M<sub>☉</sub> star. <a href="https://www2.lbl.gov/abc/wallchart/chapters/10/2.html" target="_blank" rel="noopener noreferrer">www2.lbl.gov</a></li>
+    <li><strong>R. Kippenhahn, A. Weigert and A. Weiss (2012)</strong>, Stellar Structure and Evolution, 2nd ed., Springer: white dwarfs and the Chandrasekhar mass.</li>
+    <li><strong>M. Arnould and S. Goriely (2003)</strong>, Phys. Rep. 384, 1: the p-nuclei.</li>
+    <li><strong>ENSDF / NNDC</strong> (Brookhaven National Laboratory): level energies and half-lives. <a href="https://www.nndc.bnl.gov/" target="_blank" rel="noopener noreferrer">nndc.bnl.gov</a></li>
+  </ul>
+  <h3>All source notes on this page</h3>
+  <ol class="source-note-index" data-source-note-index></ol>
+  <h3>Original course figures</h3>
+  <ul>
+    <li>Lecture 26 (printed pp. 268, 270, 271, 273): helium burning; creation of <sup>12</sup>C; triple-alpha rate; measurements of the Hoyle state.</li>
+    <li>Lecture 27 (printed pp. 277, 278, 279, 280, 282): survival of <sup>12</sup>C; <sup>12</sup>C(α,γ)<sup>16</sup>O; blocking of helium burning; other helium-burning reactions; neutron sources; perspectives.</li>
+    <li>Lecture 28 (printed pp. 285, 287, 289, 290, 291, 293): advanced burning stages; carbon, neon, oxygen and silicon burning.</li>
+    <li>Lecture 29 (printed pp. 295, 297, 300, 301): abundance curve beyond iron; neutron-capture hypothesis; capture cross-sections; Maxwellian average.</li>
+    <li>Lecture 30 (printed pp. 304, 305, 306, 307, 309, 310): s-process; r-process; s- and r-paths; nuclide designation; abundance equations; p-nuclei.</li>
+  </ul>
+</section>
+<p class="note">Course source: Prof. Anil Kumar Gourishetty, <em>Nuclear Astrophysics</em>, NPTEL, Module 06, Lectures 26–30. See the <a href="https://nptel.ac.in/courses/115107130" target="_blank" rel="noopener noreferrer">official NPTEL course page</a>.</p>
+</div>
+</main>
+<footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>WEEK 06 · HELIUM BURNING AND BEYOND IRON</span></footer>
+<script src="week6.js"></script>
+</body>
+</html>
