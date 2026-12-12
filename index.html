@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive NPTEL course companion for nuclear astrophysics, based on the lectures by Prof. Anil Kumar Gourishetty.">
+  <title>Nuclear Astrophysics | Interactive Learning Repository</title>
+  <link rel="stylesheet" href="styles.css">
+<!-- Site icons and link previews (Task 29) -->
+<meta name="theme-color" content="#080d18">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://nithixzh.github.io/nuclear-astrophysics-learning/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nuclear Astrophysics · NPTEL course companion">
+<meta property="og:title" content="Nuclear Astrophysics | Interactive Learning Repository"><meta property="og:url" content="https://nithixzh.github.io/nuclear-astrophysics-learning/">
+<meta property="og:description" content="An interactive NPTEL course companion for nuclear astrophysics, based on the lectures by Prof. Anil Kumar Gourishetty.">
+<meta property="og:image" content="https://nithixzh.github.io/nuclear-astrophysics-learning/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nuclear Astrophysics: an interactive companion to the NPTEL course, with lessons, assignments, a formula handbook, a glossary and a final assessment.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="home-page"><a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="./"><span class="brand-mark">✦</span> NUCLEAR ASTROPHYSICS</a>
+    <span class="header-note">NPTEL COURSE COMPANION</span><nav class="site-tools" aria-label="Search and glossary"><a class="st-link st-search" href="search/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="st-label">Search</span></a><a class="st-link st-glossary" href="glossary/"><svg class="st-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 17a3 3 0 0 1 3-3h11" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="st-label">Glossary</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero cinematic-hero">
+      <canvas class="cosmos-canvas" id="cosmos-canvas" aria-hidden="true"></canvas>
+      <div class="hero-nebula hero-nebula-one" aria-hidden="true"></div>
+      <div class="hero-nebula hero-nebula-two" aria-hidden="true"></div>
+      <div class="hero-copy-wrap">
+        <div class="eyebrow hero-reveal">FROM NUCLEI TO THE COSMOS <span class="eyebrow-spark">✦</span></div>
+        <h1 class="hero-reveal">Explore the physics<br><span>behind the universe.</span></h1>
+        <p class="hero-copy hero-reveal">An interactive companion to the NPTEL Nuclear Astrophysics course, with lecture-based notes, original figures and visual explorations.</p>
+        <p class="attribution hero-reveal">Based on the course by <strong>Prof. Anil Kumar Gourishetty</strong><br>Department of Physics · Indian Institute of Technology Roorkee</p>
+        <a class="primary-link hero-reveal" href="week-01/">Begin Week 01 <span aria-hidden="true">↗</span></a>
+        <a class="primary-link hero-reveal cm-home-link" href="concept-map/">Explore the concept map <span aria-hidden="true">↗</span></a>
+        <br>
+        <a class="primary-link hero-reveal hb-home-link" href="handbook/">Open the formula handbook <span aria-hidden="true">↗</span></a>
+        <a class="primary-link hero-reveal fa-home-link" href="final/assignment-final.html">Take the final assessment <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="hero-art hero-art-star" aria-labelledby="hero-art-caption">
+        <svg viewBox="0 0 600 600" role="img" aria-labelledby="hero-art-title">
+          <title id="hero-art-title">Schematic cutaway of a Sun-like star: core, radiative zone and convective zone, with a zoomed view of hydrogen burning in the core: the net result of a multi-step chain converts four hydrogen nuclei into one helium-4 nucleus.</title>
+          <defs>
+            <radialGradient id="ha-star" cx="45%" cy="42%" r="62%"><stop offset="0" stop-color="#ffe9b8"/><stop offset=".45" stop-color="#f6b45c"/><stop offset=".8" stop-color="#d9733a"/><stop offset="1" stop-color="#9c4325"/></radialGradient>
+            <radialGradient id="ha-core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#fff1c4"/><stop offset="1" stop-color="#ffcf7a"/></radialGradient>
+            <radialGradient id="ha-halo" cx="50%" cy="50%" r="50%"><stop offset=".55" stop-color="rgba(246,180,92,.28)"/><stop offset="1" stop-color="rgba(246,180,92,0)"/></radialGradient>
+            <clipPath id="ha-wedge"><path d="M260,350 L260,190 A160,160 0 0 1 420,350 Z"/></clipPath>
+          </defs>
+          <circle class="ha-halo" cx="260" cy="350" r="235" fill="url(#ha-halo)"/>
+          <circle cx="260" cy="350" r="160" fill="url(#ha-star)"/>
+          <g clip-path="url(#ha-wedge)">
+            <circle cx="260" cy="350" r="160" fill="#7d2f1c"/>
+            <circle cx="260" cy="350" r="114" fill="#c9672f"/>
+            <circle class="ha-core" cx="260" cy="350" r="40" fill="url(#ha-core)"/>
+          </g>
+          <path class="ha-wedge-edge" d="M260,350 L260,190 M260,350 L420,350"/>
+          <path class="ha-zone-line" d="M260,236 A114,114 0 0 1 374,350"/>
+          <g class="ha-labels">
+            <line x1="282" y1="346" x2="440" y2="404"/><text x="446" y="408">CORE</text>
+            <line x1="340" y1="346" x2="440" y2="432"/><text x="446" y="436">RADIATIVE ZONE</text>
+            <line x1="398" y1="346" x2="440" y2="460"/><text x="446" y="464">CONVECTIVE ZONE</text>
+          </g>
+          <line class="ha-zoom-line" x1="282" y1="330" x2="440" y2="166"/>
+          <g class="ha-inset" transform="translate(370,20)">
+            <circle cx="120" cy="120" r="78"/>
+            <g class="ha-proton ha-p1"><circle cx="72" cy="80" r="8"/></g>
+            <g class="ha-proton ha-p2"><circle cx="168" cy="80" r="8"/></g>
+            <g class="ha-proton ha-p3"><circle cx="72" cy="160" r="8"/></g>
+            <g class="ha-proton ha-p4"><circle cx="168" cy="160" r="8"/></g>
+            <g class="ha-helium">
+              <circle class="ha-p" cx="113" cy="113" r="8"/><circle class="ha-n" cx="127" cy="113" r="8"/>
+              <circle class="ha-n" cx="113" cy="127" r="8"/><circle class="ha-p" cx="127" cy="127" r="8"/>
+            </g>
+            <text class="ha-inset-label" x="120" y="222">4 ¹H → ⁴He + 2e⁺ + 2νₑ</text>
+          </g>
+        </svg>
+        <figcaption id="hero-art-caption"><span class="key-dot key-p"></span>proton <span class="key-dot key-n"></span>neutron · Net result of hydrogen burning in the core of a Sun-like star (the real process is a multi-step chain). Schematic, not to scale.</figcaption>
+      </figure>
+      <div class="hero-bottom-note"><span class="scroll-line"></span> SCROLL TO EXPLORE</div>
+    </section>
+    <section class="module-section learning-path">
+      <div class="section-kicker">THE LEARNING PATH</div>
+      <h2>Start with the foundations.</h2>
+      <p class="section-copy">Each module combines clear notes, worked explanations, visual explorations and a practice assignment. Submit your answers and review detailed worked solutions after evaluation.</p>
+      <article class="week-card">
+        <div class="week-number">01</div>
+        <div class="week-info">
+          <span class="status">AVAILABLE NOW</span>
+          <h3>Introduction to Nuclear Astrophysics</h3>
+          <p>The goals of nuclear astrophysics, the Coulomb barrier and tunnelling, how we observe the cosmos, the Sun, stars, nebulae and galaxies, the solar-system abundance curve, and the evidence from technetium and aluminium-26 that elements are still being made.</p>
+          <p class="week-assignment-meta"><strong>Practice assignment:</strong> 25 questions · MCQs, MSQs and numerical problems · Automatic percentage scoring.</p>
+          <div class="week-links">
+            <a href="week-01/">Explore Week 01 <span aria-hidden="true">→</span></a>
+            <a href="week-01/assignment-01.html">Attempt Week 01 Assignment <span aria-hidden="true">→</span></a>
+          </div>
+          <details class="lesson-menu">
+            <summary>Choose a lesson <span class="lesson-menu-count">13 lessons</span></summary>
+            <ol>
+              <li><a href="week-01/#why">What nuclear astrophysics is about</a></li>
+              <li><a href="week-01/#history">How the field began</a></li>
+              <li><a href="week-01/#observe">Observing the universe</a></li>
+              <li><a href="week-01/#sun">The Sun and the stars in numbers</a></li>
+              <li><a href="week-01/#metal">Metallicity and stellar populations</a></li>
+              <li><a href="week-01/#binary">Binary stars, unusual stars and interstellar space</a></li>
+              <li><a href="week-01/#galaxy">The Milky Way, the universe and four signposts</a></li>
+              <li><a href="week-01/#nebulae">Nebulae: where stars are born</a></li>
+              <li><a href="week-01/#abund">The solar-system abundance curve</a></li>
+              <li><a href="week-01/#libeb">Lithium, beryllium, boron and spallation</a></li>
+              <li><a href="week-01/#cycle">Cycling of matter and the origins of the elements</a></li>
+              <li><a href="week-01/#tc">Technetium: nucleosynthesis is still happening</a></li>
+              <li><a href="week-01/#al26">Aluminium-26 and the 1809 keV sky</a></li>
+            </ol>
+          </details>
+        </div>
+        <div class="card-art" aria-hidden="true">☼</div>
+      </article>
+      <article class="week-card">
+        <div class="week-number">02</div>
+        <div class="week-info">
+          <span class="status">AVAILABLE NOW</span>
+          <h3>Stellar Properties and Reaction Fundamentals</h3>
+          <p>Neutrinos and supernova light curves as evidence, the mass gaps at A = 5 and 8, the H-R diagram, Hubble's law, and the first tools of nuclear astrophysics: Q-values, cross-sections and reaction rates.</p>
+          <p class="week-assignment-meta"><strong>Practice assignment:</strong> 20 questions · MCQs, MSQs and numerical problems · Automatic percentage scoring.</p>
+          <div class="week-links">
+            <a href="week-02/">Explore Week 02 <span aria-hidden="true">→</span></a>
+            <a href="week-02/assignment-02.html">Attempt Week 02 Assignment <span aria-hidden="true">→</span></a>
+          </div>
+          <details class="lesson-menu">
+            <summary>Choose a lesson <span class="lesson-menu-count">10 lessons</span></summary>
+            <ol>
+              <li><a href="week-02/#neutrinos">Neutrinos as evidence</a></li>
+              <li><a href="week-02/#supernova">Supernova light curves</a></li>
+              <li><a href="week-02/#mass-gaps">Mass gaps and triple-alpha</a></li>
+              <li><a href="week-02/#hr">The H-R diagram</a></li>
+              <li><a href="week-02/#mass-luminosity">Mass–luminosity relation</a></li>
+              <li><a href="week-02/#hubble">Hubble's law and the CMB</a></li>
+              <li><a href="week-02/#thermonuclear">Thermonuclear reactions</a></li>
+              <li><a href="week-02/#q-value">Q-value of a reaction</a></li>
+              <li><a href="week-02/#cross-section">Reaction cross-section</a></li>
+              <li><a href="week-02/#reaction-rate">Reaction rate</a></li>
+            </ol>
+          </details>
+        </div>
+        <div class="card-art" aria-hidden="true">✦</div>
+      </article>
+      <article class="week-card">
+        <div class="week-number">03</div>
+        <div class="week-info">
+          <span class="status">AVAILABLE NOW</span>
+          <h3>Reaction Rates, Inverse Reactions and Abundance Evolution</h3>
+          <p>Reaction rates for neutrons and photons, inverse reactions and photodisintegration, energy production in stars, the mean lifetime of a nucleus and how abundances evolve in time.</p>
+          <p class="week-assignment-meta"><strong>Practice assignment:</strong> 20 questions · MCQs, MSQs and numerical problems · Automatic percentage scoring.</p>
+          <div class="week-links">
+            <a href="week-03/">Explore Week 03 <span aria-hidden="true">→</span></a>
+            <a href="week-03/assignment-03.html">Attempt Week 03 Assignment <span aria-hidden="true">→</span></a>
+          </div>
+          <details class="lesson-menu">
+            <summary>Choose a lesson <span class="lesson-menu-count">10 lessons</span></summary>
+            <ol>
+              <li><a href="week-03/#rate-practice">The reaction rate in practice</a></li>
+              <li><a href="week-03/#neutron">Neutron-induced reactions</a></li>
+              <li><a href="week-03/#photon">Photon-induced reactions</a></li>
+              <li><a href="week-03/#mass-fraction">Mass fraction and Maxwell–Boltzmann</a></li>
+              <li><a href="week-03/#inverse-xs">Inverse reactions: cross-sections</a></li>
+              <li><a href="week-03/#inverse-rate">Inverse reactions: rate ratio</a></li>
+              <li><a href="week-03/#photodis">Photodisintegration</a></li>
+              <li><a href="week-03/#energy">Energy production in stars</a></li>
+              <li><a href="week-03/#lifetime">Mean lifetime of a nucleus</a></li>
+              <li><a href="week-03/#abundance">Abundance evolution</a></li>
+            </ol>
+          </details>
+        </div>
+        <div class="card-art" aria-hidden="true">⇄</div>
+      </article>
+      <article class="week-card">
+        <div class="week-number">04</div>
+        <div class="week-info">
+          <span class="status">AVAILABLE NOW</span>
+          <h3>Non-Resonant and Resonant Charged-Particle Reactions</h3>
+          <p>The Coulomb barrier and quantum tunnelling, the astrophysical S-factor, the Gamow peak, the temperature sensitivity of reaction rates, electron screening, and resonant reactions with the Breit–Wigner formula and the Saha equation.</p>
+          <p class="week-assignment-meta"><strong>Practice assignment:</strong> 25 questions · MCQs, MSQs and numerical problems · Automatic percentage scoring.</p>
+          <div class="week-links">
+            <a href="week-04/">Explore Week 04 <span aria-hidden="true">→</span></a>
+            <a href="week-04/assignment-04.html">Attempt Week 04 Assignment <span aria-hidden="true">→</span></a>
+          </div>
+          <details class="lesson-menu">
+            <summary>Choose a lesson <span class="lesson-menu-count">12 lessons</span></summary>
+            <ol>
+              <li><a href="week-04/#types">Non-resonant and resonant reactions</a></li>
+              <li><a href="week-04/#barrier">The Coulomb barrier puzzle</a></li>
+              <li><a href="week-04/#tunnel">Tunnelling and the Gamow factor</a></li>
+              <li><a href="week-04/#sfactor">The astrophysical S-factor</a></li>
+              <li><a href="week-04/#gamow">The Gamow peak</a></li>
+              <li><a href="week-04/#peakprops">Centroid, width and height of the peak</a></li>
+              <li><a href="week-04/#burning">Coulomb barrier and burning stages</a></li>
+              <li><a href="week-04/#tdep">Temperature dependence of the rate</a></li>
+              <li><a href="week-04/#screening">Electron screening</a></li>
+              <li><a href="week-04/#bw">Resonant reactions and Breit–Wigner</a></li>
+              <li><a href="week-04/#resrate">Narrow resonances and their rate</a></li>
+              <li><a href="week-04/#saha">Long-lived states and the Saha equation</a></li>
+            </ol>
+          </details>
+        </div>
+        <div class="card-art" aria-hidden="true">✺</div>
+      </article>
+      <article class="week-card">
+        <div class="week-number">05</div>
+        <div class="week-info">
+          <span class="status">AVAILABLE NOW</span>
+          <h3>Neutron Reactions and Hydrogen Burning</h3>
+          <p>Neutron-induced reactions and the 1/v law, the nuclear burning stages of stars, the p + p reaction and the age of the Sun, the pp chains, the CNO, hot CNO, NeNa and MgAl cycles, and gamma-decay selection rules.</p>
+          <p class="week-assignment-meta"><strong>Practice assignment:</strong> 25 questions · MCQs, MSQs and numerical problems · Automatic percentage scoring.</p>
+          <div class="week-links">
+            <a href="week-05/">Explore Week 05 <span aria-hidden="true">→</span></a>
+            <a href="week-05/assignment-05.html">Attempt Week 05 Assignment <span aria-hidden="true">→</span></a>
+          </div>
+          <details class="lesson-menu">
+            <summary>Choose a lesson <span class="lesson-menu-count">13 lessons</span></summary>
+            <ol>
+              <li><a href="week-05/#neutrons">Neutron-induced reactions and the 1/v law</a></li>
+              <li><a href="week-05/#partialwaves">Higher partial waves and the energy window</a></li>
+              <li><a href="week-05/#stages">Nuclear burning stages</a></li>
+              <li><a href="week-05/#pp">Hydrogen burning and the p + p reaction</a></li>
+              <li><a href="week-05/#sunage">The p + p rate and the age of the Sun</a></li>
+              <li><a href="week-05/#deuterium">Deuterium burning</a></li>
+              <li><a href="week-05/#he3">³He burning and the pp-I chain</a></li>
+              <li><a href="week-05/#tdep">Temperature: pp chain versus CNO</a></li>
+              <li><a href="week-05/#chains">The three pp chains</a></li>
+              <li><a href="week-05/#cn">The CN cycle</a></li>
+              <li><a href="week-05/#cno">CNO bi-cycle and further cycles</a></li>
+              <li><a href="week-05/#hot">Hot CNO, NeNa and MgAl cycles</a></li>
+              <li><a href="week-05/#gamma">Shell model and gamma decay</a></li>
+            </ol>
+          </details>
+        </div>
+        <div class="card-art" aria-hidden="true">☉</div>
+      </article>
+      <article class="week-card">
+        <div class="week-number">06</div>
+        <div class="week-info">
+          <span class="status">AVAILABLE NOW</span>
+          <h3>Helium Burning, Advanced Burning and Nucleosynthesis Beyond Iron</h3>
+          <p>The triple-alpha process and the Hoyle state, the survival of carbon, carbon, neon, oxygen and silicon burning, and the s-, r- and p-processes that build the elements beyond iron.</p>
+          <p class="week-assignment-meta"><strong>Practice assignment:</strong> 20 questions · MCQs, MSQs and numerical problems · Automatic percentage scoring.</p>
+          <div class="week-links">
+            <a href="week-06/">Explore Week 06 <span aria-hidden="true">→</span></a>
+            <a href="week-06/assignment-06.html">Attempt Week 06 Assignment <span aria-hidden="true">→</span></a>
+          </div>
+          <details class="lesson-menu">
+            <summary>Choose a lesson <span class="lesson-menu-count">13 lessons</span></summary>
+            <ol>
+              <li><a href="week-06/#helium">Helium burning and red giants</a></li>
+              <li><a href="week-06/#be8">The mass gaps and ⁸Be</a></li>
+              <li><a href="week-06/#hoyle">The Hoyle state and the triple-alpha rate</a></li>
+              <li><a href="week-06/#measure">Measuring the triple-alpha process</a></li>
+              <li><a href="week-06/#survival">Survival of ¹²C: ¹²C(α,γ)¹⁶O</a></li>
+              <li><a href="week-06/#blocking">Blocking of helium burning and other reactions</a></li>
+              <li><a href="week-06/#carbon">Advanced burning and carbon burning</a></li>
+              <li><a href="week-06/#neon">Neon burning</a></li>
+              <li><a href="week-06/#oxysil">Oxygen and silicon burning</a></li>
+              <li><a href="week-06/#beyond">Beyond iron: the case for neutrons</a></li>
+              <li><a href="week-06/#macs">Neutron capture cross-sections at 30 keV</a></li>
+              <li><a href="week-06/#sr">The s- and r-processes</a></li>
+              <li><a href="week-06/#chart">Reading the chart: s-only, r-only and p-nuclei</a></li>
+            </ol>
+          </details>
+        </div>
+        <div class="card-art" aria-hidden="true">⚛</div>
+      </article>
+      <article class="week-card">
+        <div class="week-number">07</div>
+        <div class="week-info">
+          <span class="status">AVAILABLE NOW</span>
+          <h3>Experimental Nuclear Astrophysics: Beams, Targets and Detectors</h3>
+          <p>Direct and indirect measurements, charged-particle and neutron beams, accelerators, targets and backings, contaminants, radioactive sources for detector tests, and gas-filled detectors, ionization chambers and scintillators.</p>
+          <p class="week-assignment-meta"><strong>Practice assignment:</strong> 20 questions · MCQs, MSQs and numerical problems · Automatic percentage scoring.</p>
+          <div class="week-links">
+            <a href="week-07/">Explore Week 07 <span aria-hidden="true">→</span></a>
+            <a href="week-07/assignment-07.html">Attempt Week 07 Assignment <span aria-hidden="true">→</span></a>
+          </div>
+          <details class="lesson-menu">
+            <summary>Choose a lesson <span class="lesson-menu-count">14 lessons</span></summary>
+            <ol>
+              <li><a href="week-07/#experiments">Direct and indirect measurements</a></li>
+              <li><a href="week-07/#beams">Charged-particle beams and energy calibration</a></li>
+              <li><a href="week-07/#accelerators">Accelerators</a></li>
+              <li><a href="week-07/#neutrons">Neutron beams</a></li>
+              <li><a href="week-07/#accuracy">How accurate must the beam energy be?</a></li>
+              <li><a href="week-07/#targets">Targets and backing materials</a></li>
+              <li><a href="week-07/#yield">Counting γ rays: the thin-target yield</a></li>
+              <li><a href="week-07/#contaminants">Target preparation and contaminants</a></li>
+              <li><a href="week-07/#sources">Radioactive sources for testing detectors</a></li>
+              <li><a href="week-07/#matter">Charged particles in matter</a></li>
+              <li><a href="week-07/#gasdet">Radiation detectors and gas-filled counters</a></li>
+              <li><a href="week-07/#efficiency">Detection efficiency and solid angle</a></li>
+              <li><a href="week-07/#ionchamber">Ionization chambers</a></li>
+              <li><a href="week-07/#scintillators">Scintillation detectors</a></li>
+            </ol>
+          </details>
+        </div>
+        <div class="card-art" aria-hidden="true">◎</div>
+      </article>
+      <article class="week-card">
+        <div class="week-number">08</div>
+        <div class="week-info">
+          <span class="status">AVAILABLE NOW</span>
+          <h3>Detectors, Measurement Techniques and Reaction Kinematics</h3>
+          <p>Inorganic scintillators and photomultipliers, the response of γ-ray and neutron detectors, energy resolution and semiconductor detectors, the activation method, reaction kinematics in the laboratory and centre-of-mass frames, the time-of-flight method and indirect methods.</p>
+          <p class="week-assignment-meta"><strong>Practice assignment:</strong> 25 questions · MCQs, MSQs and numerical problems · Automatic percentage scoring.</p>
+          <div class="week-links">
+            <a href="week-08/">Explore Week 08 <span aria-hidden="true">→</span></a>
+            <a href="week-08/assignment-08.html">Attempt Week 08 Assignment <span aria-hidden="true">→</span></a>
+          </div>
+          <details class="lesson-menu">
+            <summary>Choose a lesson <span class="lesson-menu-count">13 lessons</span></summary>
+            <ol>
+              <li><a href="week-08/#inorganic">Inorganic scintillators and photomultipliers</a></li>
+              <li><a href="week-08/#halides">NaI(Tl), lanthanum halides and the choice of crystal</a></li>
+              <li><a href="week-08/#gammaint">How γ rays interact in a detector</a></li>
+              <li><a href="week-08/#response">The response of a γ-ray detector</a></li>
+              <li><a href="week-08/#neutrondet">Detecting neutrons</a></li>
+              <li><a href="week-08/#resolution">Energy resolution and the Fano factor</a></li>
+              <li><a href="week-08/#semicond">Semiconductor detectors and the choice of detector</a></li>
+              <li><a href="week-08/#activation">The activation method</a></li>
+              <li><a href="week-08/#kinlab">Reaction kinematics in the laboratory</a></li>
+              <li><a href="week-08/#capture">Radiative capture: the γ-ray energy</a></li>
+              <li><a href="week-08/#labcm">Laboratory and centre-of-mass frames</a></li>
+              <li><a href="week-08/#tof">The time-of-flight method</a></li>
+              <li><a href="week-08/#indirect">Indirect methods and facilities</a></li>
+            </ol>
+          </details>
+        </div>
+        <div class="card-art" aria-hidden="true">⌖</div>
+      </article>
+      <article class="week-card final-card">
+        <div class="week-number">FA</div>
+        <div class="week-info">
+          <span class="status">AVAILABLE NOW</span>
+          <h3>Final Course Assessment</h3>
+          <p>One assessment for the whole course: five questions from each week and ten that combine ideas from several weeks. After you submit, it shows your marks for each week, full solutions, and links back to the lessons and the formula handbook.</p>
+          <p class="week-assignment-meta"><strong>Final assessment:</strong> 50 questions · MCQs, MSQs and numerical problems · Automatic percentage scoring.</p>
+          <div class="week-links">
+            <a href="final/assignment-final.html">Take the Final Assessment <span aria-hidden="true">→</span></a>
+            <a href="handbook/">Revise with the formula handbook <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="card-art" aria-hidden="true">✪</div>
+      </article>
+    </section>
+    <section class="module-section course-resources">
+      <div class="section-kicker">OFFICIAL COURSE RESOURCES</div>
+      <h2>Study alongside the original course.</h2>
+      <p class="section-copy">Access the official NPTEL course pages for the current SWAYAM offering and the archived course materials.</p>
+      <div class="resource-links">
+        <article class="resource-card">
+          <span class="status">SWAYAM CENTRAL · CURRENT COURSE</span>
+          <h3>NPTEL Nuclear Astrophysics</h3>
+          <p>Open the course page on SWAYAM Central.</p>
+          <a href="https://onlinecourses.nptel.ac.in/e-learning/course/noc26_ph31" target="_blank" rel="noopener noreferrer">Visit SWAYAM course <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="resource-card">
+          <span class="status">NPTEL ARCHIVE</span>
+          <h3>Nuclear Astrophysics</h3>
+          <p>Access the archived NPTEL course page and its materials.</p>
+          <a href="https://nptel.ac.in/courses/115107130" target="_blank" rel="noopener noreferrer">Visit NPTEL archive <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><span>NUCLEAR ASTROPHYSICS LEARNING REPOSITORY</span><span>Built for curious minds · NPTEL Course Companion · <a class="cr-footer-link" href="credits/">Credits</a></span></footer>
+  <script src="home.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+Nuclear Astrophysics: an interactive companion to the NPTEL course
+https://nithixzh.github.io/nuclear-astrophysics-learning/
+Copyright (c) 2026 Nithish Kumar S
+
+This repository holds two kinds of material, under different terms.
+
+
+1. Lesson material adapted from the NPTEL course: CC BY-NC-SA 4.0
+
+The NPTEL course "Nuclear Astrophysics" (NPTEL course 115107130), taught by
+Prof. Anil Kumar Gourishetty, Department of Physics, Indian Institute of
+Technology Roorkee (https://nptel.ac.in/courses/115107130), is distributed by
+NPTEL under the Creative Commons Attribution-NonCommercial-ShareAlike licence
+(CC BY-NC-SA).
+
+The following material is adapted from that course:
+
+  - the lecture slide images in the week-01 to week-08 folders;
+  - the content of the lessons, practice assignments, final assessment,
+    formula handbook, glossary, concept map and search index (their text,
+    equations, figures, examples, questions and solutions).
+
+The creator's contributions to this adapted material are licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+licence (CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+You may share and adapt this material for non-commercial purposes only, if
+you give credit to NPTEL, IIT Roorkee and Prof. Anil Kumar Gourishetty for the
+course and to Nithish Kumar S for this companion, link to the licence,
+indicate any changes, and share your adaptations under the same licence.
+
+
+2. Everything else: all rights reserved
+
+Everything in this repository that is not listed in part 1 is
+Copyright (c) 2026 Nithish Kumar S. All rights reserved. This includes:
+
+  - the source code (HTML structure, CSS and JavaScript, including the
+    interactive widgets, animations, search and marking code);
+  - the site's design, layout, illustrations, icons and preview image;
+  - all documentation of how this site is built and maintained.
+
+No permission is given to copy, modify, publish, distribute or reuse this
+material, in whole or in part, without the written permission of the
+copyright holder, except where the law allows it. Viewing and forking this
+repository on GitHub, as GitHub's Terms of Service allow for public
+repositories, are not restricted, but they give no permission to reuse the
+material elsewhere.
+
+
+3. Third-party material
+
+  - Fonts: Manrope and DM Mono, loaded from Google Fonts, under the SIL Open
+    Font License 1.1.
+  - Isotope abundance data (week-01/isotope-abundances-lodders-2025.csv):
+    K. Lodders, M. Bergemann and H. Palme (2025), Space Science Reviews 221,
+    23. Cite that paper when using the data.
+  - Textbooks and papers are cited where they are used; none is reproduced.
+
+
+This site is not an official NPTEL page. Contact: Nithish Kumar S,
+nithishkumars112007@gmail.com
